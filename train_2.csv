@@ -1,0 +1,1255 @@
+Name,pIC50,Training.Test,SMILES
+H1-antihistamine (10e),6.031517051,Training,Fc1ccc(cc1)Cn1c(nc2c1cccc2)[C@H]1CNCCS1
+CHEMBL3422009,5.853871964,Training,C[C@@H]1c2nnc(-c3csc(-c4ccc(F)cc4F)n3)n2CCN1C(=O)c1ccc(-c2cccs2)cc1
+DPP-IV inhibitor (15d),4.0,Training,N[C@H](C(=O)N1CCCC1)C1CCC(CC1)NS(=O)(=O)c1ccc(cc1)NC(=O)N(C)C
+CHEMBL2380438,5.552841969,Training,CC1(c2cccc(-c3cccnc3)c2)N=C(N)c2ccccc2O1
+nAChR antagonist (21),4.200659451,Training,COc1cc(ccc1c1nnc(o1)NCCCCN1CCOCC1)NC(=O)c1ccccc1F
+Histamine H3 agonist (5b),5.0,Training,Cc1nc2ccc(cc2c(=O)n1c1ccc(cc1)OC1CCN(CC1)C1CCC1)F
+CHEMBL2180018,4.777283529,Training,COc1cccc(-c2cccc(C3(C)N=C(C)C(N)=N3)c2)c1
+CHEMBL3237559,5.100000128,Training,CC(C)c1cccc(Nc2cc(N[C@@H]3CCCC[C@@H]3N)nnc2C(N)=O)n1
+CHEMBL556927,5.393618635,Training,O=C(NC1CCN(Cc2ccn(-c3ccc(C(F)(F)F)cc3)c2)CC1)NC(Cn1cccn1)c1ccccc1
+NRI (11i),5.655607726,Training,O=C(c1ccccc1C1CCCC1)N(C1CCNC1)CC1CCC1
+Topoisomerase inhibitor 6,4.603800653,Training,COc1ccc2c(c1)c(ccn2)[C@H](CC[C@@H]1CCN(C[C@@H]1C(=O)O)C1CC(C1)c1ccccc1)O
+CHEMBL12780,8.15490196,Training,O=C1NCCN1CCN1CCC(c2cn(-c3ccc(F)cc3)c3ccccc23)CC1
+nNOS inhibitor (28),4.638272164,Training,CCNC1CCC(CC1)c1c[nH]c2c1cc(cc2)NC(=N)c1cccs1
+Nelfinavir,4.939,Training,Cc1c(O)cccc1C(=O)NC(CSc2ccccc2)C(O)CN4CC3CCCCC3CC4C(=O)NC(C)(C)C
+CHEMBL394144,4.700000069,Training,C[C@@H]1CCCN1CCCOc1ccc(N2CCN(C(=O)c3ccc(F)cc3)CC2=O)cc1.O=CO
+Doxorubicin,3.522878745,Training,OCC(=O)[C@@]1(O)C[C@H](O[C@H]2C[C@H](N)[C@@H]([C@@H](O2)C)O)c2c(C1)c(O)c1c(c2O)C(=O)c2c(C1=O)cccc2OC
+CHEMBL4066256,4.759450752,Training,Cc1c([C@@H](O)CN2CCC3(CC2)CC(=O)N(c2ccc(S(C)(=O)=O)cn2)C3)ccc2c1COC2=O
+mChAR agonist (5),4.560667306,Training,CC(OC(=O)N1CCC(CC1)(C)CN1CCC2(CC1)CN(c1c2cccn1)S(=O)(=O)C)C
+BACE-1 inhibitor 1c,4.777283529,Training,COc1cccc(c1)c1cccc(c1)C1(C)N=C(C(=N1)C)N
+AKT kinase inhibitor (14c),4.982966661,Training,N[C@@H](Cc1c[nH]c2c1cccc2)COc1cc(c2cnc3c(n2)[nH]nc3C)c(nc1N)c1ccoc1C
+h5-HT2A antagonist 6,7.096910013,Training,c1ccc(cc1)CCN1CCC(CC1)c1c([nH]c2c1cccc2)c1ccccc1
+Opiod receptor agonist (20),4.958607315,Training,COC(=O)Nc1cccc(c1)[C@@H](c1ccc(cc1)C(=O)N(CC)CC)N1CCN(CC1)Cc1cccnc1
+GPR119 agonists (22),4.958607315,Training,C[C@@H]1CN(CCN1c1ncc(cn1)OCc1ccc(cc1F)S(=O)(=O)C)C(=O)OC1(COC1)C(F)(F)F
+NMDA receptor antagonist (4c),4.795880017,Training,COc1cc(F)ccc1c1cncc(n1)CNC1CCCC1
+Histone deacylase inhibitor (16m),4.522878745,Training,ONC(=O)C=Cc1ccc2c(c1)CN(C2)S(=O)(=O)c1ccc(cc1)C(F)(F)F
+CHEMBL492449,6.42136079,Training,FC(F)(F)c1ccc(C2=CC3(CCNCC3)Oc3ccccc32)cc1
+DPP4 inhibitor (4),4.0,Training,FC1CCN(C1)C(=O)C(C(C1CCC(CC1)NC(=O)C)C)N
+E-4031 derivative 17,7.552841969,Training,Cc1ccc(cc1)C(=O)C1CCN(CC1)CCc1ccccc1
+Syk inhibitor (42),4.522878745,Training,COc1cc(nc(c1)C)Nc1cc(cnc1C(=O)N)N[C@@H]1CS(=O)(=O)CC[C@@H]1N
+Opioid receptor antagonist (38),5.853871964,Training,Fc1cc(ccc1O[C@@H]1C[C@@H]2CC[C@H](C1)N2Cc1ccccc1)C(=O)N
+Histamine H3 agonist (6f),5.22184875,Training,CC1CCCN1CCCOc1ccc(cc1)n1c(C)nc2c(c1=O)cccc2
+CHEMBL1734,5.800000875,Training,O=C(O[C@H]1CN2CCC1CC2)N1CCc2ccccc2[C@@H]1c1ccccc1
+CHEMBL561344,4.679853714,Training,CC(C)C(Cn1ccnc1)NC(=O)NC1CCN(Cc2ccn(-c3ccc(C(F)(F)F)cc3)c2)CC1
+5-HT2A receptor antagonist (68),5.886056648,Training,O=C(c1nc(n(c1C)c1ccccc1)c1ccccc1)NCCCN1CCN(CC1)c1cccc(c1C)Cl
+CB1 antagonist (12a),4.522878745,Training,Clc1ccc(cc1)c1cc2C(NC(=O)c3ccccc3O)CC(Oc2nc1c1ccc(cc1Cl)Cl)(C)C
+Calcium channel blocker (30b),5.823908741,Training,N#CC1(CCN(CC1)Cc1cccc(c1)OC)CNC(=O)c1nn(c(c1)CC(C)C)c1ccccc1
+CHEMBL454642,5.102372909,Training,Cn1c(-c2ccc(OC3CCN(C4CCC4)CC3)cc2)nc2c(F)cccc2c1=O
+CHEMBL522793,6.30980392,Training,CC[C@@H]1NC(c2cc(C#N)ccn2)=NC1(c1ccc(F)cc1)c1ccc(F)cc1
+CSF-1R kinase inhibitor (20e),5.301029996,Training,CCOc1cc2nnc(c(c2cc1N1CCN(CC1)C)Nc1cccc(c1Cl)Cl)C(=O)N
+CHEMBL1289283,5.602059991,Training,O=c1cc(OCc2ccccc2)ccn1-c1ccc2c(cnn2CCN2CCCC2)c1
+CHEMBL4170169,5.568636236,Training,CCCC[C@@H](CCO)Nc1nc(N)nc2ccccc12
+Gamma-secretase inhibitor (10),5.886056648,Training,O=C1[C@@H](CCc2c(N1CC(F)(F)F)cccc2F)n1nnc(c1)c1ccc(c(c1)OCC(F)(F)F)n1cnc(c1)C
+CHEMBL2059306,5.13667714,Training,O=C1CCc2ccccc2N1CCCN1CCC(n2c(=O)[nH]c3ccccc32)CC1
+CHEMBL3609641,5.058488567,Training,COc1cc(-c2cn(C3CCc4cccnc4N(CC(F)(F)F)C3=O)nn2)ccc1-n1cnc(C)c1
+5-LO inhibitor (2i),4.698970004,Training,CNC(=O)c1sc2c(c1c1ccccc1)ccc(c2)Cn1nnc(c1)C(C(F)(F)F)(CC)O
+CSF-1R kinase inhibitor (17),4.638272164,Training,CCOc1cc2ncc(c(c2cc1N1CCN(CC1)C)Nc1ccc(cc1F)F)C(=O)N
+Topoisomerase inhibitor (48f),4.0,Training,COc1cnc2c(n1)c(c(cc2)F)[C@@H]([C@@H]([C@@H]1CC[C@H](CO1)NCc1nnc2c(c1)SCCO2)O)O
+CCR2 antagonist 14p,5.119186408,Training,CCn1nc(c2c1ccc(c2)C(F)(F)F)NCC(=O)NC1CN(C1)C1CCC(CC1)C(=O)OCC
+NBTI (79),5.118615343,Training,O=C1COc2c(N1)nc(cc2)CNC12CCC(CC1)(OC2)CCc1ccnc2c1nc(cc2C)S(=O)(=O)C
+CHEMBL4206313,5.515700161,Training,Cl.Cl.FCCOc1ccc(CCN2CCN(CCc3ccccc3)CC2)cc1
+Leukotrien A1 hydrolase inhibitor (11b),5.0,Training,NC(=O)C1CCN(CC1)CCc1ccc(cc1)Oc1nc2c(s1)cccn2
+CHEMBL4204909,5.22184875,Training,CCO/N=C1\CCc2cc(OCCCCCN3CCN(c4ccnc(N)c4)S3(=O)=O)ccc21
+CHEMBL3612805,5.657577319,Training,COc1cc(C(O)CN2CCN(CCc3ccc4c(c3C)COC4=O)CC2)ccc1C#N
+CHEMBL2164042,4.619788758,Training,O=C(NCc1cccc(OC(F)(F)F)c1)C1c2ccccc2C(=O)N1CCc1ncc(F)cn1
+CHEMBL3942279,6.397940009,Training,C[C@H]1C[C@H]2CSC(N)=N[C@@]2(c2nc(NC(=O)c3ccc(OC(F)F)cn3)ccc2F)CO1
+CHEMBL2158827,4.499999953,Training,O=C(O)Cc1ccc(N2CCC(CN3CCC(Oc4ccc(Cl)c(Cl)c4)CC3)CC2)cc1
+CHEMBL2177303,5.508638306,Training,CC#Cc1cncc(-c2cccc([C@@]3(c4cc(C)c(=O)n(CC)c4)N=C(N)c4c(F)cc(F)cc43)c2)c1
+CHEMBL1813015,5.420216403,Training,CC(=O)Nc1cccc(Nc2ncnc(N3CCc4ccccc4C3)n2)c1
+NMDA antagonist 15d,5.0,Training,O=C(NC1CCC(CC1)c1ccc(c(c1)F)O)CCc1ccccc1
+Akt 1/2 inhibitor (8),5.0,Training,O=c1[nH]ccc2c1cc(c1ccccc1)c(n2)c1ccc(cc1)CN1CCC(CC1)c1nnc([nH]1)c1ncccn1
+Antiviral HPV agent (39),4.698970004,Training,Clc1ccc2c(c1)c1CCCC(c1[nH]2)NC(=O)c1ccccc1F
+Tyrosine kinase inhibitor (27),5.091514981,Training,COc1cc(ccc1Nc1ncc(c(n1)c1cnc2n1cccc2)Cl)N1CCN(CC1)C(=O)C(O)C
+MCHR1 inhibitor (97),4.602059991,Training,COc1ccc(cc1)c1nnc(o1)C(=O)N1CC(C1)Oc1ccc(cc1)CN1CCOCCC1
+Neuronal nicotinic receptor ligand (18a),5.0,Training,CN1CC2CC1CN2c1ccc(cn1)c1ccccc1
+CHEMBL2177308,5.259637311,Training,NC1=NC(c2cccc(-c3cncnc3)c2)(c2ccnc(C(F)(F)F)c2)c2ccccc21
+Antipsychotic (12a),6.053056729,Training,CC(=O)NC1CCc2c1cc(CCN1CCN(CC1)c1nsc3c1cccc3)cc2
+Antimalarial agent (37),5.698970004,Training,CNc1nc(NCCCN(C)C)c2c(n1)cc(s2)c1ccc2c(c1)non2
+CHEMBL3099953,6.22184875,Training,O=c1ccc2cccc(OC[C@@H](O)CN3CCC4(CC3)Cc3cc(Cl)ccc3O4)c2[nH]1
+CHEMBL1280,6.698970004,Training,COc1ccc(CCN(C)CCCC(C#N)(c2ccc(OC)c(OC)c2)C(C)C)cc1OC.Cl
+Adenosine A(2A) receptor antagonist (1h),4.22184875,Training,COc1cccc2c1nc(N)n1c2nc(n1)CN1CCN(C[C@H]1C)c1ncccn1
+CHEMBL2031978,6.15490196,Training,O=C(NCC1CCN(C(=O)CCCCC(c2ccc(F)cc2)c2ccc(F)cc2)C1)c1cc(C(F)(F)F)cc(C(F)(F)F)c1
+CHEMBL3775667,7.0,Training,Cn1c(SCCCN2CC3CCN(c4cccc(C#N)c4)C3C2)nnc1-c1cnccn1
+CDK inhibitor (9c),5.522878745,Training,CN(C(=O)c1ccc(cc1F)Nc1nccc(n1)c1cnc(n1C(C)C)C)C
+MCH-R1 antagonist (27),4.500312917,Training,O=C(NC(c1ccc[n+](c1)[O-])c1ccc(cc1)F)CC1CCN(CC1)Cc1ccn(c1)c1ccc(cc1)C(F)(F)F
+Kv1.15 blocker 4i,4.48148606,Training,COCCOc1ccc(cc1)C1CN(C(=O)N1CCc1ccc(cc1)OC)NS(=O)(=O)C
+Histamine H3 antagonist (37j),4.200659451,Training,O=C(c1ccc(cc1)C(=O)N1CCC1)N1CCN(C(=O)C1)c1ccc(cc1)OC1CCN(CC1)C1CCC1
+Histamine H3 agonist (4a),5.096910013,Training,Cc1nc2ccccc2c(=O)n1c1ccc(cc1)OC1CCC(CC1)N1CCCC1
+Kv1.15 blocker 4a,4.801342913,Training,COc1ccc(cc1)CCN1C(CN(C1=O)NS(=O)(=O)C)c1ccc(c(c1)C)C
+CHEMBL556247,5.420216403,Training,CN1C[C@H]2[C@@H](C1)[C@@H]2CN(Cc1cccc(OC(F)(F)F)c1)C(=O)c1cn(C)cn1
+CHEMBL560921,5.795880017,Training,CCc1oc(CCc2cc(N3CCOCC3)cc(NCCC#N)n2)nc1C
+5-HT2A ligand (25),6.522878745,Training,Cc1ccc(cc1)C1=CC(=NCCN1)NC(Cc1ccccc1)(C)C
+CHEMBL4079636,4.920818754,Training,c1cncc(C(Cc2ccccc2-c2cncc3ccccc23)c2cccnc2)c1
+MCHR1 antagonist (4e),6.351639989,Training,Clc1ccc2c(c1)c(NC1CCN(CC1)Cc1ccc3c(c1)OCO3)nc(=O)n2CC(F)(F)F
+Checkpoint kinase (CHK1) inhibitor (30),4.251811973,Training,N#Cc1cnc(cn1)Nc1ncc(c(c1)NC[C@H]1CNCCO1)c1ncc(s1)C
+CHEMBL1760243,7.795880017,Training,COc1ccc([C@H]2CN(CCc3ccc(OC)c(OC)c3)C[C@@H]2CCc2nc3ccc(Cl)cc3[nH]2)cc1
+CHEMBL2326689,4.823908741,Training,CN1CC=CCC(c2cc3ccccc3o2)C1
+h5-HT2A antagonist 24,5.522878745,Training,FC1CCNCC1c1c([nH]c2c1cccc2F)c1ccccc1
+PDE4 inhibitor (10b),6.13076828,Training,O=C(c1cn(c2cccc(c2)c2cccc(c2)C(=O)C)c2c(c1=O)cccn2)Nc1nccc(c1Cl)Cl
+Dual reuptake inhibitor (15),5.488116639,Training,CN[C@@H]1CCN(c2c1cccc2)c1ccc(c(c1)Cl)Cl
+Smoothened antagonist (18),5.236572006,Training,O=C(N1CCC(CC1)c1onc(n1)c1ccc2c(n1)cccc2)NCC1(CCCC1)N1CCCCC1
+Calcium channel blocker (29d),6.337242168,Training,COC(=O)C1(CCN(CC1)Cc1ccccc1C(F)(F)F)CNC(=O)c1cc(Cl)cc(c1)Cl
+CHEMBL1271520,5.494850022,Training,O=C(N[C@@H]1CN2CCC1CC2)c1cccc2oc(N3CCOCC3)nc12
+CHEMBL3775967,6.0,Training,Cc1ncoc1-c1nnc(SCCCN2CC3CCN(c4c(F)cccc4F)C3C2)n1C
+Histamine H1 receptor antagonist (11),5.899629455,Training,CN1CCC[C@H]1Cn1nc(Cc2ccc(cc2)Cl)c2c(c1=O)cncc2
+mGlu2 agonist (26),6.522878745,Training,N#Cc1c(ccn(c1=O)CC1CC1)N1CCC(CC1)c1ccc(cc1)Cl
+Napelline,4.13667714,Training,CCN1C[C@]2(C)CC[C@@H](C34C1C(C[C@H]23)C12[C@H]4C[C@@H]([C@H](C1)C(=C)[C@H]2O)O)O
+Histamine H3 antagonist (37i),4.200659451,Training,Fc1ccc(c(c1)F)C(=O)N1CCN(C(=O)C1)c1ccc(cc1)OC1CCN(CC1)C1CCC1
+PDE4 inhibitor (10c),5.568636236,Training,CCOc1cccc(c1)c1cccc(c1)n1cc(C(=O)NC(C)C)c(=O)c2c1nccc2
+CB1 agonist (38),6.0,Training,OCCN(C(C)C)Cc1csc(n1)c1cn(c2c1cccc2Cl)CC1CCOCC1
+HIP-PHD inhibitor (6s),6.0,Training,O=C1N(c2ccc(cc2)C2CCCCC2)C(=O)C2(N1c1nc[nH]c(=O)c1)CCN(CC2)Cc1ncccc1C
+Clotrimazole,5.444,Training,ClC1=CC=CC=C1C(N1C=CN=C1)(C1=CC=CC=C1)C1=CC=CC=C1
+CHEMBL1957287,6.099999035,Training,Fc1ccccc1-c1nc2ccn(Cc3ccc(-c4ccc(C(F)(F)F)cc4C(F)(F)F)nn3)cc-2n1
+Class III antiarrhythmic agent (S-18),6.420216403,Training,Fc1ccc(c(c1)F)C1N=C(CCc2ccc(cc2)NS(=O)(=O)C)N(Cc2c1cccc2)C
+AMPA modulator (23),4.200659451,Training,CN1C[C@@H]([C@H](C1)c1ccc(cc1)c1cscc1)NS(=O)(=O)C(C)C
+Terfenadine derivete (11),6.337242168,Training,OC(c1ccc(cc1)C(O)(C)C)CCCN1CCC(CC1)C(c1ccccc1)(c1ccccc1)O
+CHEMBL2031988,5.301029996,Training,COc1c(C(C)(C)C)cc(C(=O)NC[C@H]2CCN(C(=O)CCCCC(c3ccc(F)cc3)c3ccc(F)cc3)C2)cc1C(C)(C)C
+CHEMBL492438,6.13667714,Training,CS(=O)(=O)Nc1ccc(OC[C@@H](O)CNCCc2ccc(Cl)c(Cl)c2)cc1
+Gamma-secretase inhibitor (3),5.539102157,Training,COc1cc(ccc1n1cnc(c1)C)c1nnn(c1)[C@@H]1CCc2c(N(C1=O)CC(F)(F)F)cccc2F
+CHEMBL1404,4.872895202,Training,COc1ccccc1OCC(O)CN1CCN(CC(=O)Nc2c(C)cccc2C)CC1
+Adenosine A(2A) receptor antagonist (1c),4.657577319,Training,COc1cccc2c1nc(N)n1c2nc(n1)CN1CCN(C[C@H]1C)c1ccc(cn1)F
+BACE1 inhibitor (6),4.823908741,Training,NC1=N[C@@]2(CO1)c1cc(ccc1Oc1c2cc(nc1F)c1cccnc1)c1cccnc1F
+KDR kinase inhibitor (14),6.886056648,Training,CS(=O)(=O)N1CCN(CC1)Cc1ccnc(c1)Nc1ncc(s1)c1ccccc1
+Histone deacetylase inhibitor 29,5.0,Training,O=C(c1cnc2c(n1)cccc2)Nc1ccccc1c1cn2c(n1)scc2CN1CCNCC1
+CHEMBL3220877,4.73754891,Training,NCC(=O)N1CCN(c2cnc3cc(C(F)(F)F)cc(NCc4cccc([N+](=O)[O-])c4)c3c2)CC1
+Delta opiod receptor agonist 36,4.366531544,Training,CCN(C(=O)c1ccc(c(c1)O)C1=CC2(CCNCC2)Oc2c1cccc2)CC
+Histamine H3 receptro agonist (5a),5.552841969,Training,Cn1c(nc2c(c1=O)cccc2)c1ccc(cc1)OCCCN1CCCCC1
+FXR agonist (7x),5.0,Training,O=C(C(n1c(nc2c1cc(F)c(c2)F)c1ccc(cc1)Cl)C1CCCCC1)Nc1ccc(cc1F)c1nnn[nH]1
+CHEMBL243474,6.399996913,Training,Cc1cc(-c2ccc3c(c2)CCN(CCCSc2nnc(C(C)(C)C)n2C)CC3)no1
+Nicotinic receptor antagonist (12),5.749579998,Training,Fc1ccncc1c1ccccc1OC1CC2CC1CNC2
+Na(v) 1.7 inhibitor (59),5.744727495,Training,Fc1ccccc1Cn1ccc2c1ncnc2OC1CCN(CC1)Cc1ccccn1
+CHEMBL2324250,5.793713956,Training,c1ccc(CCc2cccc(CCc3ccccc3)n2)cc1
+Acetyl-CoA carboxylase inhibitor (40),4.853871964,Training,CN(CCC1CCN(CC1)c1nc2ccccc2c(c1)C(=O)NCC1CCC(CC1)CNC(=O)OCC(C)(C)C)C
+Histamine H3 antagonist (29),4.0,Training,O=C(NS(=O)(=O)c1ccc(cc1)OCCN1CCCCC1)Nc1ccc(cc1)C(F)(F)F
+mTOR kinase inhibitor (30),4.537602002,Training,CS(=O)(=O)Cc1nc(nc(c1)N1CCOCC1)c1ccc(cc1)NS(=O)(=O)C
+Histamine H3 receptor antagonist (cov4t),5.017728767,Training,CC1CCCN1CCc1ccc(cc1)c1ccc(cc1)S(=O)(=O)N1CCS(=O)(=O)CC1
+MCHR1 inhibitor (81),5.065501549,Training,CN(Cc1ccc(c(c1)C)OC1CN(C1)C(=O)c1nnc(o1)c1ccccc1)C
+Opioid receptor antagonist (32),6.180456064,Training,Cc1cc(O[C@@H]2C[C@@H]3CC[C@H](C2)N3Cc2ccccc2)cc(c1)C(=O)N
+Nav1.7 inhibitor (34),7.0,Training,Nc1ccnc(n1)Nc1ccc(cc1)Oc1ccc(cc1)OC(F)(F)F
+CHEMBL2059310,5.200659451,Training,O=C1CCc2cccnc2N1CCCN1CCC(n2c(=O)[nH]c3ccccc32)CC1
+Akt 1/2 inhibitor (10),5.0,Training,Nc1ccc(cn1)c1nnc([nH]1)C1CCN(CC1)Cc1ccc(cc1)c1nc2cc[nH]c(=O)c2cc1c1ccccc1
+CHEMBL4070003,4.910094889,Training,Cc1c([C@@H](O)CN2CCC3(CC2)CCN(c2ncns2)C3=O)ccc2c1COC2=O
+Chloroquine derivative (6w),6.397940009,Training,CN(CCCN/C(=N\c1ccnc2c1ccc(c2)Cl)/c1ccc(cc1)Cl)C
+ORL1 antagonist (5a),5.004364805,Training,CCN1CCN(C(C1)C)c1cc2[nH]c(nc2cc1Cl)SC(C)(C)C
+PF-3409409 (NRI 11 e),4.698970004,Training,O=C(c1ccccc1C(F)(F)F)N(C1CNCC1)CC1CCC1
+CHEMBL1829612,5.522878745,Training,COc1ccc([C@H]2CC[C@H](N3CC(NC(=O)CNC(=O)c4cccc(C(F)(F)F)c4)C3)CC2)cc1
+Raf/Mek1 inhibitor (1),4.301029996,Training,CNS(=O)(=O)Nc1nccc(c1F)Cc1c(=O)oc2c(c1C)ccc(c2)Oc1ncccn1
+Serotonin receptor (5-HT) antagonist (25),6.698970004,Training,Cc1ccc2c(n1)cccc2N1CCN(CC1)CCc1cccc2c1OCc1n2cnc1C(=O)NCC1CC1
+CHEMBL561882,5.166916666,Training,CC(C)N(C(=O)c1ccc(C2=CC3(CCNCC3)Oc3ccccc32)cc1)C(C)C
+Prolyl hydrolase inhibitor (11c),4.657577319,Training,Cc1nccc(n1)N1C(=O)N(C(=O)C21CCN(CC2)Cc1ncccc1C)c1ccc(cc1)c1ccc(cc1C)C(=O)O
+Compound 1 (Cavalli set),5.554395797,Training,c1ccc(cc1)CCNCCC(c1ccccc1)c1ccccc1
+CHEMBL466112,5.522878745,Training,CCN1CCN(c2cc3[nH]c(C(=O)[C@]4(C)CC[C@@H](NC(=O)OC)CC4)nc3cc2C)CC1
+CHEMBL3233058,5.0,Training,Cc1cccc(Nc2cc(N[C@@H]3CCCC[C@@H]3N)nnc2C(N)=O)n1
+Histamine H3 receptor antagonist (49),5.13076828,Training,CCNC(=O)c1ccc(cc1)c1ccc2c(c1)CCN(C2=O)CCN1CCCC1C
+CHEMBL562663,5.494850022,Training,Cc1nc(CNC2CCCC2)n(C(C)C)c1-c1ccc(Cl)cc1
+ROMK channel blocker (29),4.721246399,Training,COc1c(ccc2c1COC2=O)[C@@H](CN1CCN(CC1)C(=O)Cc1ccc(nc1)n1cnnn1)O
+CHEMBL3422759,5.974694135,Training,COc1ccc2ncc(C)c(CCC34CCC(NCc5ccc6c(n5)NC(=O)CO6)(CC3)CO4)c2n1
+CHEMBL533,8.0,Training,CCCCCCCN(CC)CCCC(O)c1ccc(NS(C)(=O)=O)cc1
+Antihistamine 21,6.080921908,Training,CNC1CN(C1)c1nc(N)nc2c1ccc(c2)C1CCCC1
+Mesoridazine,6.26,Training,CN1CCCC[C@H]1CCN1c2ccccc2Sc2ccc(cc12)S(C)=O
+Dopamine D3 antagonist 38,5.600326279,Training,Cc1cc(n(n1)C)c1ccc2c(c1)CCN(CC2)CCCSc1nnc(n1C)c1ocnc1C
+Dopamine agonist (22),6.042392713,Training,O=C1NCc2c1cc(OCCCN1CCN(CC1)c1cccc3c1cc(F)c(c3)F)cc2
+H1-antihistamine (9m),5.0,Training,CCOCCn1c(nc2c1cccc2)C1CCCN(C1)C1CCCCC1
+CHEMBL3925332,4.399999968,Training,O=C(O)c1cc(N2CCN(CCc3ccc(OCCCN4CCCCCC4)cc3)CC2)c2ncccc2c1
+c-Met inhibitor (24),5.795880017,Training,COc1cnc2c(c1)nccc2NCc1nnc2n1nc(cc2)c1snc(c1)C
+Dauricine,5.455931956,Training,COc1cc2c(cc1OC)CCN([C@@H]2Cc1ccc(cc1)Oc1cc(ccc1O)C[C@H]1N(C)CCc2c1cc(OC)c(c2)OC)C
+CHEMBL301454,6.173925197,Training,Cc1cccc(C)c1C(=O)N1CCC(C)(N2CCC(N(Cc3ccccc3)c3ccccc3)CC2)CC1
+SRI inhibitor (33),5.096910013,Training,CC(=O)N(C1CNCC1)Cc1ccc2c(c1)cccc2
+Oxazolidinone type antibacterial (10b),4.094743951,Training,O=C1CC2C(C1)CN(C2)c1ccc(cc1F)N1C[C@@H](OC1=O)Cn1nncc1
+CHEMBL3975087,5.32330639,Training,FC(F)c1cc(-c2cnn(Cc3cc[nH]n3)c2)ccc1Cl
+Azithromycin,2.943095149,Training,CC[C@H]1OC(=O)[C@H](C)[C@@H](O[C@@H]2O[C@@H](C)[C@@H]([C@](C2)(C)OC)O)[C@H](C)[C@@H](O[C@@H]2O[C@H](C)C[C@@H]([C@H]2O)N(C)C)[C@](C[C@H](CN([C@@H]([C@H]([C@]1(C)O)O)C)C)C)(C)O
+CHEMBL244086,6.900008766,Training,Cc1cc(-c2ccc3c(c2)CCN(CCCSc2nnc(-c4cccs4)n2C)CC3)no1
+CCR5 antagonist (41a),8.0,Training,CC(=O)NC(c1cccc(c1)F)CCN1C2CCC1CC(C2)n1c(C)nc2c1CCN(C2)c1ccncn1
+MCH-R1 antagonist (4b),5.435333936,Training,CCO/N=C(\c1ccc(c(c1)F)F)/c1ccc(cn1)CN1CC[C@]2(CC1)OCc1c2cc(=O)n(c1)C
+MCH-R1 antagonist (26),5.663540266,Training,O=C(NC(c1ccc(cc1)F)c1cccnc1)CC1CCN(CC1)Cc1ccn(c1)c1ccc(cc1)C(F)(F)F
+DPP-IV inhibitor (12f),6.045757491,Training,N#Cc1cnc2c(c1Cn1c(=O)c3n(CC=C(C)C)c(c(c3n(c1=O)C)C#N)N1CCNCCC1)cccc2
+nNOS inhibitor (43),5.346787486,Training,CCN(CCN1CCCc2c1ccc(c2)NC(=N)c1cccs1)CC
+CHEMBL1927165,5.301029996,Training,COc1ccc2ncc(F)c([C@@H](O)CN3CCC(NCc4cc5c(cn4)OCCO5)CC3)c2n1
+NRI (3),4.950781977,Training,CNCc1cnc(cc1Oc1ccccc1Oc1ccccc1)C
+Histamine H3 antagonist (38i),4.602059991,Training,Fc1ccc(c(c1)F)C(=O)N1CCN(C(=O)C1)c1ccc(cc1)OC1CCN(CC1)C1CCCC1
+CHEMBL3966599,5.092588639,Training,Cn1ccc(Cn2cc(-c3ccc(Cl)c(OC(F)F)c3)cn2)n1
+Neuropeptide Y receptor antagonist (1c),5.761953897,Training,N#Cc1ccnc(c1)C1=NC(C(N1)C)(c1ccc(cc1)F)c1ccc(cc1)F
+CHEMBL3609623,5.391473966,Training,COc1cc(-c2cn(C3CCc4ccccc4N(C)C3=O)nn2)ccc1-n1cnc(C)c1
+CETP inhibitor (6f),4.522878745,Training,N#Cc1cc(C(C)C)c2c(c1)nc(o2)c1ccc(cc1)C(=O)NCC1OC(=O)N(C1)c1ccc(cn1)c1cc(C)ccc1OC(C)C
+CHEMBL4632807,6.065501549,Training,CC(C)Oc1cncc(-c2ccc3[nH]nc(C(=O)NCC4CCOCC4)c3c2)c1
+Neuronal nicotinic receptor ligand (14e),4.853871964,Training,CN1CC2CC1CN2c1ncc(nc1)c1ccc2c(c1)cc[nH]2
+Class III antiarrhythmic agent (22),5.397940009,Training,Clc1cc(cc(c1)Cl)CC(=O)NC1N=C(c2ccccc2)c2c(N(C1=O)CC(F)(F)F)cccc2
+Antihistamine 58,4.0,Training,CNC1CN(C1)c1nc(N)nc2c1ncc(c2)C1CCCC1
+CHEMBL3093954,5.728623128,Training,CCCCN(CC)C/C=C/CCc1ccc(Cl)cc1
+CCR5 antagonist (19),4.924453039,Training,CCCCC1CN(CC2CCOCC2)C(=O)OC21CCN(CC2)C1(C)CCN(CC1)C(=O)c1c(C)ncnc1C
+Carboline (24),5.698970004,Training,CCCS(=O)(=O)n1c2CCN(Cc2c2c1ccc(c2)C(=O)N1CCC(CC1)C)C1CCOCC1
+Opioid receptor antagonist (9e),5.022276395,Training,NC(=O)c1cccc(c1)OC1CC2CCC(C1)N2C1CCCCC1
+CHEMBL1800770,5.823908741,Training,Cc1ccc(Nc2c(-c3ccc(F)cc3)nc3n2CCN(C(=O)C(C)(C)N)C3)cc1
+JMC20081730_4,5.38,Training,CN1CCC(CC1)CC(=O)Nc1cc(nc(n1)-c1ccc(C)o1)-n1nc(C)cc1C
+CHEMBL4084050,5.080921908,Training,CCc1ccn2ccnc2c1N1CCCN([C@@H](CC(N)=O)C2CCN(C(=O)[C@H]3C[C@@H]4CC[C@H]3O4)CC2)CC1
+CHEMBL3609626,5.448550002,Training,COc1cc(-c2cn(C3CCc4ccccc4N(CC(F)(F)F)C3=O)nn2)ccc1-n1cnc(C)c1
+Syk inhibitor (29),5.283996656,Training,FC(C[C@@H](CNc1cnc(c(c1)Nc1cc(C)cc(n1)C)C(=O)N)N)F
+mGlu2 agonist (31),6.22184875,Training,N#Cc1c(ccn(c1=O)CC1CC1)N1CCC(CC1)c1c(F)cccc1F
+CHEMBL4072025,5.337242168,Training,NC(=O)c1ccc(-c2nc(NCc3ccccn3)c3c(-c4ccccc4)cccc3n2)cn1
+BMCL_03_13_1829-1835_6,6.854,Training,Clc1ccc2n(cc(C3CCN(CC3)CCN3CCNC3=O)c2c1)C1CCCCC1
+Neuronal nicotinic receptor ligand (12c),5.744727495,Training,CN1CC2CC1CN2c1ccc(nn1)c1ccc2c(c1)ccs2
+Histamine H3 receptro agonist (5l),5.366531544,Training,COc1ccc2c(c1)nc(n(c2=O)C)c1ccc(cc1)OC1CCN(CC1)C1CCC1
+MCHR1 inhibitor (83),4.48148606,Training,COc1ccc(cc1)c1nnc(o1)C(=O)N1CC(C1)Oc1ccc(c(c1)F)CN1CCN(CC1)C
+CHEMBL4294221,6.045757491,Training,NC1=N[C@@]2(CO1)c1cc(NC(=O)c3ccc(Cl)cn3)ccc1Oc1cnc(C3=CCCOC3)cc12
+NPY Y5 antagonist (9b),5.200659451,Training,O=C1OC2(CN1c1ccccc1F)CCC(CC2)c1nc2c([nH]1)cc(cc2)OC(F)(F)F
+KDR kinase inhibitor 83,5.0,Training,c1ccc(cc1)OCC#Cc1scc(c1)c1n[nH]c2c1Cc1c2ccc(c1)n1cccn1
+HDAC inhibitor (20),5.474955193,Training,O=C(c1ccc(nc1)N1CCC2(CC1)CCN(C2)c1ncccn1)Nc1cc(ccc1N)c1cccs1
+CHEMBL4459919,4.300162274,Training,CN1CCC(C(=O)Nc2nc(-c3ccc(F)cc3)c(-c3ccnc(Nc4ccc(N5CCNCC5)cc4)n3)s2)CC1
+CHEMBL2207654,6.0,Training,O=C(NC[C@@H](O)CN1CCC(Oc2ccc(Cl)c(Cl)c2)CC1)c1c[nH]c(=O)c2cc(S(=O)(=O)N3CCC3)ccc12
+Adrenoceptor agonist (14),5.0,Training,COCc1c(Cl)ccc2c1CCC2c1ncc[nH]1
+MCH-R1 antagonist 5,5.511449283,Training,O=C(N1CCCC1c1cccnc1)NC1CCN(CC1)Cc1ccn(c1)c1ccc(cc1)C(F)(F)F
+CHEMBL1766528,7.30980392,Training,CN1CCN(c2cnc3cc(C(F)(F)F)cc(NCc4cccc([N+](=O)[O-])c4)c3c2)CC1
+DPP-IV inhibitor (34),4.397940009,Training,NC(C(=O)N1CCCC1)C1CCC(CC1)NC(=O)OCc1ccccc1
+Nav1.7 inhibitor (13),5.537602002,Training,Clc1ccc(cc1)Oc1ccc(cc1)Nc1cncc(n1)N
+FLAP inhibitor (12),4.698970004,Training,O=C(c1ccc(cn1)C(C(C)(C)C)c1ccc(cc1)OCc1ccccn1)NCC(O)(C)C
+Histamine receptor (H3) antagonist (29),4.860120914,Training,Brc1ccc(cc1)N(C(=O)NCc1ccccc1)C1CCN(CC1)Cc1ccnnc1
+CHEMBL2031967,6.886056648,Training,COc1c(C(C)(C)C)cc(CN2CCN(C(=O)CCCCC(c3ccc(F)cc3)c3ccc(F)cc3)CC2)cc1C(C)(C)C
+CHEMBL1951918,5.102372909,Training,CCN(C(=O)Cc1ccc(S(C)(=O)=O)cc1)C1CCN(CC[C@@H](c2cccc(C(F)(F)F)c2)C2CCN(S(C)(=O)=O)CC2)CC1
+CHEMBL1835058,5.599999383,Training,Cc1cccc(Nc2nc(N[C@H]3CCNC3)ncc2C(N)=O)c1
+CHEMBL3408383,4.4867824,Training,CC(=O)c1nn(-c2ccccc2)/c(=N/c2nc(-c3ccccc3)cc(-c3ccccc3)c2C#N)s1
+CHEMBL2069416,5.400000186,Training,Cc1nn(-c2ccccc2)nc1C(=O)N[C@@H]1COc2cccc(-c3ccncc3)c2C1
+Voriconazole,4.397940009,Training,Fc1ccc(c(c1)F)[C@]([C@H](c1ncncc1F)C)(Cn1cncn1)O
+NMDA receptor antagonist (8b),4.568636236,Training,COc1cc(F)ccc1c1cncc(c1)CNC(=O)c1ccccn1
+Dopamine 3 receptor antagonist (21),6.698970004,Training,Clc1ccc(cc1)[C@@]12CN(C[C@H]2C1)CCCSc1nnc(n1C)c1cccc2c1ccc(n2)C
+Sulpiride,4.0,Training,CCN1CCCC1CNC(=O)c1cc(ccc1OC)S(=O)(=O)N
+Factor Xa inhibitor 7,6.102372909,Training,COC(=O)CCc1ccc(c(c1)C(=O)Nc1ccc(cn1)Cl)NC(=O)c1ccc(cc1)C(=N)N(C)C
+BIIB-0577,5.065501549,Training,N[C@H]1CCCC[C@H]1Nc1ncc(c(n1)Nc1cccc(c1)n1nccn1)C(=O)N
+CHEMBL476322,6.455931956,Training,Cc1nc2c(C(F)(F)F)cccc2c(=O)n1-c1ccc(OCCCN2CCCC2)cc1
+Serotonin receptor (5-HT6) antagonist (5),4.266000713,Training,CNc1nn2c(c1S(=O)(=O)c1ccccc1)ncc1c2CCN(C1)C
+CHEMBL1118,1.7,Training,CN(C)CC(c1ccc(O)cc1)C1(O)CCCCC1
+MCH-R1 antagonist 4,5.742321425,Training,Fc1ccc(cc1)C1CCCN1C(=O)NC1CCN(CC1)Cc1ccn(c1)c1ccc(cc1)C(F)(F)F
+MCHR1 inhibitor (89),4.48148606,Training,O=C(c1nnc(o1)c1ccccc1)N1CC(C1)Oc1ccc(cc1)CN1CCC(C1)(C)O
+KDR kinase inhibitor 70,5.0,Training,c1ccc(cc1)OCC#Cc1scc(c1)c1n[nH]c2c1Cc1c2cccc1
+ORL1 antagonist (8c),6.026872146,Training,O[C@H]1C[C@@H](CCc2c1nccc2)CN1CCC(CC1)c1c(Cl)cccc1Cl
+CHEMBL549851,6.27572413,Training,COc1ccc([C@@H](C)N[C@@H]2CC[C@@H](C(=O)N3CCC(c4ccccc4)(c4ccccc4)CC3)C(C)(C)C2)cc1
+H1-antihistamine (9f),5.0,Training,CN1CCCC(C1)c1nc2c(n1Cc1scc(n1)C)cccc2
+CHEMBL3699573,5.397940009,Training,Cc1cc2nc(/C=C/c3ccccc3)n(Cc3ccc(Cl)cc3)c2cc1C
+Lidocaine,3.581,Training,CCN(CC)CC(=O)NC1=C(C)C=CC=C1C
+CHEMBL2204251,4.950781977,Training,CC(C)Oc1ccc([C@]2(O)CC[C@H](N3CC(NC(=O)CNC(=O)c4cccc(C(F)(F)F)c4)C3)CC2)cn1
+Opiod agonist (18),5.735182177,Training,COc1cccc(c1)C1(C)CN(C1)c1nccc(c1)N
+CB1 agonist (34),6.602059991,Training,COCCN(Cc1csc(n1)c1cn(c2c1cccc2Cl)CC1CCCCC1)C
+Leukotriene A4 hydrolase inhibitor (33j),4.823908741,Training,O=C1CCCN1C1CCN(CC1)Cc1ccc(cc1)Oc1nc2c(s1)cccc2
+Serotonin receptor (5-HT) antagonist (22),6.200659451,Training,Cc1ccc2c(n1)cccc2N1CCN(CC1)CCc1cccc2c1OCc1n2cnc1C(=O)NC1CC1
+NK1 inhibitor (5f),5.920818754,Training,CC(c1cc(cc(c1)C(F)(F)F)C(F)(F)F)C(=O)N[C@@]1(CCC(CC1)N1CCN(CC1)C(C)C)c1ccccc1
+Cannabinoid agonist (48),5.920818754,Training,O=C(C1CC1c1ccc(cc1)C(F)(F)F)N1CCN(CC1)S(=O)(=O)c1cc(cc(c1)C(F)(F)F)C(O)(C)C
+nNOS inhibitor (52),4.522878745,Training,N=C(c1cccs1)Nc1ccc2c(c1)CCCN2C1CNCC1
+INCB3284,4.698970004,Training,O=C(N1CCC(C1)NC1CCC(CC1)(O)c1ccc(cn1)c1ncccn1)CNC(=O)c1cccc(c1)C(F)(F)F
+p38alpha mitogen-activated protein kinase (3c),4.886056648,Training,CNc1noc2c1ccc(c2c1ccc2c(c1)cnnc2N1CCOCC1C)C
+CHEMBL565829,5.008773924,Training,CCc1n[nH]c(CC)c1Oc1cc(C#N)cc(C#N)c1
+CHEMBL4283367,5.22184875,Training,CN(c1ccc(-c2ccc(-c3cn[nH]c3)cc2O)nn1)C1CC(C)(C)NC(C)(C)C1
+Histamine receptor (H3) antagonist (9),5.177178355,Training,CCN1CCC(CC1)N(c1ccc(cc1)Cl)C(=O)NCc1ccc(cc1)F
+H3-histamine antagonist (48),5.251811973,Training,COc1ncc(cn1)c1ccc2c(n1)ccc(c2)CCN1CCCC1C
+Histone deacylase inhibitor (25g),4.301029996,Training,ONC(=O)/C=C/c1ccc(cc1)CNCCc1cnc2n1cccc2
+Opiod receptor agonist (21),5.060480747,Training,CCOC(=O)Nc1ccccc1[C@@H](c1ccc(cc1)C(=O)N(CC)CC)N1CCN(CC1)Cc1ncsc1
+HDAC inhibitor (2a),5.522878745,Training,O=C(OCc1cccnc1)NCc1ccc(cc1)C(=O)Nc1cc(ccc1N)c1ccccc1
+nAChR agonist (26),5.301029996,Training,O=C(c1ccccc1F)Nc1ccc(c(c1)C(F)(F)F)c1nnc(o1)NCCCN1CCCCC1
+MCH-R1 antagonist 30,4.500312917,Training,O=C(NC(c1ccccc1)Cn1ccnc1C)NC1CCN(CC1)Cc1ccn(c1)c1ccc(cc1)C(F)(F)F
+CHEMBL1829603,4.455931956,Training,O=C(CNC(=O)c1cccc(C(F)(F)F)c1)NC1CN([C@H]2CC[C@](O)(c3cccnc3)CC2)C1
+CHEMBL1771136,5.925183559,Training,CC(C)c1cc(C#N)cc2nc(-c3ccc(C(=O)NCC4CN(c5ccc(-c6ccccc6C#N)cn5)C(=O)O4)cc3)oc12
+CHEMBL550261,5.518987579,Training,O=C(c1ccc(C2=CC3(CCNCC3)Oc3ccccc32)cc1)N1CCCCC1
+CHEMBL2022941,5.100000128,Training,Cc1ccccc1C(=O)Nc1ccc(-c2nnc(NCCCN3CCCCC3)o2)cc1
+Dolasetron,5.225,Training,O=C2CN1C3CC(CC1CC2C3)OC(=O)c4c[nH]c5ccccc45
+CCR2 antagonist (9),5.050609993,Training,COC1COCCC1NC1CCC(C1)(C(C)C)C(=O)N1CCN(CC1)c1nncc(n1)C(F)(F)F
+Dopamine (D3) antagonist (16),5.500312917,Training,Cc1nc(c(o1)c1nnc(n1C)CCCCN1CC2[C@@](C1)(C2)c1ccc(cc1)C(F)(F)F)C
+CCR5 antagonist (41e),5.301029996,Training,CCC(=O)N1CCc2c(C1)nc(n2C1CC2CCC(C1)N2CCC(c1cccc(c1)F)NC(=O)C)C
+A2A antagonist (6g),4.619788758,Training,COc1cncc(c1)c1cc(NC(=O)C)nc(n1)n1nc(cc1C)C
+CCR5 antagonist (23),6.397940009,Training,N#Cc1ccc(cc1)CNC(=O)N(c1cccc(c1)F)C1CCN(CC1)CCC1(CCN(CC1)C(=O)c1ccc(cc1)C#N)c1cccc(c1)F
+Opiod agonist (24),4.744727495,Training,O=C(c1ccc(cc1)C(=C1CCN(CC1)Cc1ncsc1)c1ccccn1)N(C)C
+CHEMBL2177920,4.823908741,Training,CCn1cc(C2(c3cccc(-c4cncnc4)c3)N=C(N)c3c(F)cccc32)cc(C)c1=O
+Oxadiazole derivative (30),4.48148606,Training,CN(Cc1nc2ccccc2c(=O)[nH]1)Cc1nnc(o1)c1ccccc1
+Kv 1.1-1.2 inhibitor (12),5.049148541,Training,Fc1ccc(cc1)[C@H]1OCCN(C1)C(=O)c1cccc(c1)S(=O)(=O)C1CCc2c(C1)cccc2
+CHEMBL3898341,5.599999383,Training,CCCCc1cc(N2CCN(CCc3ccc(OCCCN4CCCCCC4)cc3)CC2)c2nc(CCC(=O)O)ccc2c1
+MCH-R1 antagonist 32,4.500312917,Training,O=C(NC(c1ccccc1)Cn1cncn1)NC1CCN(CC1)Cc1ccn(c1)c1ccc(cc1)C(F)(F)F
+CHEMBL387929,5.444905551,Training,CN1CCN(Cc2ccc3c(c2)Cc2c(-c4csc(C#CCOc5ccc(Cl)cc5)c4)n[nH]c2-3)CC1
+CHEMBL4086697,4.568636236,Training,Cc1c([C@@H](O)CN2CCC3(CC2)CCN(c2ccnnc2)C3=O)ccc2c1COC2=O
+CHEMBL3696117,5.958607315,Training,Clc1ccc(Cn2c(/C=C/C3CCN(CC4CCCCC4)C3)nc3cc(Br)ccc32)cc1
+Histamine H3 receptor antagonist (46),5.431798276,Training,CNC(=O)c1ccc(c(c1)F)c1ccc2c(c1)CCN(C2=O)CCN1CCCC1
+Renin inhibitor 21l,4.522878745,Training,CNC[C@@H](NC(=O)N1CCC[C@H](C1)[C@](c1cccc(c1)Cl)(CCCCOC)O)CC1CCCCC1
+CHEMBL2208427,6.599997654,Training,COc1cc(C(=O)NC[C@@H](O)CN2CCC(Oc3ccc(Cl)c(Cl)c3)CC2)ccc1N
+Histone deacylase inhibitor (17c),4.522878745,Training,ONC(=O)C=Cc1ccc2c(c1)CN(C2)CCc1c[nH]c2c1cccc2
+Antipsychotic (17n),6.645891561,Training,Fc1ccc2c(c1)onc2C1CCN(CC1)CCCCOc1ccc2c(c1C)oc(=O)cc2C
+MCHR1 antagonist (5g),5.0,Training,O=c1cc(OCc2ccccc2)ccn1c1ccc(cc1)OCCN1CCOCC1
+Cannabinoid CB2 agonist (41),3.698970004,Training,CC(CN1C(=O)CN(C1=O)Cc1ccc(cc1)c1cccc(n1)CN1CCS(=O)(=O)CC1)C
+Levofloxacin,3.367,Training,C[C@H]1COC2=C3N1C=C(C(O)=O)C(=O)C3=CC(F)=C2N1CCN(C)CC1
+HSD inhibitor (8g),4.0,Training,O=C(C1SCCN1S(=O)(=O)c1ccccc1F)NC1C2CC3CC1CC(C2)(C3)C(=O)N
+MCHR1 antagonist (3g),6.552841969,Training,Clc1ccc2c(c1)c(NC1CCN(CC1)Cc1ccc3c(c1)OCO3)cc(=O)n2Cc1ccccc1
+Dofetilide analogue (34),9.522878745,Training,CN(CCc1ccc(c(c1)Cl)Cl)CCOc1ccc(c(c1)Cl)Cl
+PF-4840154,6.236572006,Training,CC(CNc1nc(ncc1C(=O)NCc1ccccc1)N1CCN(CC1)CC1CCCOC1)C
+Kv 1.1-1.2 inhibitor (10),5.024108864,Training,Fc1ccc(cc1)CC(=O)N1CCN(CC1)C(=O)c1cccc(c1)S(=O)(=O)N(c1ccccc1)C
+CHEMBL2177582,5.15490196,Training,CN1C[C@H](c2ccc(/C=C/C(=O)Nc3ccccc3N)cc2F)[C@@H](C(=O)Nc2ccc(Cl)cc2)C1
+CDK inhibitor (7a),4.769551079,Training,NC(=O)c1ccc(cc1)Nc1nccc(n1)c1cnc(n1C(C)C)C
+5-HT antagonist (7c),6.124938737,Training,Fc1cccc(c1)OC1CN(C1)c1c2CCNCCc2nc2n1ncc2
+CHEMBL4649473,5.420216403,Training,CC1(C)CN(C(=O)Nc2cc(-c3cn(C4CCOCC4)c4cnccc34)ccn2)C1
+CHEMBL477363,5.091514981,Training,Cc1nc2cccc(Cl)c2c(=O)n1-c1ccc(OCCCN2CCCC2)cc1
+Histamine H1 receptor antagonist (18a),7.301029996,Training,CCCCN1CCC[C@H]1Cn1nc(Cc2ccc(cc2)Cl)c2c(c1=O)ccnc2
+KDR kinase inhibitor (19),5.454692884,Training,N#Cc1cnc(s1)Nc1nccc(c1)CN1CCN(CC1)C(=O)N(C)C
+CHEMBL2164359,5.48148606,Training,O=C(NCc1ccc(OC(F)(F)F)cc1)C1c2ccccc2C(=O)N1Cc1ccc(C(F)(F)F)cn1
+CHEMBL3793143,4.920818754,Training,Cc1c(CCN2CCN(C(=O)Cc3cnc(-n4cnnn4)cn3)CC2)ccc2c1COC2=O
+GlyT1 inhibitors (46),4.958607315,Training,O=C1NCC(C21CCN(CC2)C1(CCCOC1)c1ccccc1)c1ccccc1
+Adrenoreceptor antagonist (15f),4.187086643,Training,Clc1cn(Cc2ccc(c(c2)Cl)S(=O)(=O)C)c(=N)c(c1)C(=O)N
+CHEMBL1829629,5.552841969,Training,O=C(CNC(=O)c1cccc(C(F)(F)F)c1)NC1CN([C@H]2CC[C@](O)(c3ccc(F)cc3)CC2)C1
+CHEMBL558532,5.327902142,Training,CN1CCN(C(=O)NC2CCN(Cc3ccn(-c4ccc(C(F)(F)F)cc4)c3)CC2)C(c2ccccc2)C1
+Histamine H3 receptor agonist (21),5.022276395,Training,CC1CCCN1CCCOc1ccc(cc1)c1cn[nH]c(=O)c1
+SNRI (16),5.102372909,Training,O=C(c1cccc(c1Cl)Cl)N(c1ccccc1)C1CCNC1
+5-Hydroxypropafenone,6.056,Training,CCCNCC(O)COC1=C(C=C(O)C=C1)C(=O)CCC1=CC=CC=C1
+CHEMBL4517408,5.080921908,Training,COc1cc(-c2cncc(-c3ccc(N4CCNCC4)cc3)c2C)cc(OC)c1OC
+CHEMBL2387229,5.79832982,Training,Cc1cc(=O)oc2c(Cl)c(OCCCCN3CCC(c4noc5cc(F)ccc45)CC3)ccc12
+CHEMBL585664,5.435333936,Training,CCO/N=C(/c1ccc(F)c(F)c1)c1ccc(CN2CCC3(CC2)OCc2cn(C)c(=O)cc23)cn1
+Calcium channel blocker (30a),6.036212173,Training,COc1ccccc1CN1CCC(CC1)(C#N)CNC(=O)c1nn(c(c1)CC(C)C)c1ccccc1
+CHEMBL3794233,4.48148606,Training,Cc1c(C(O)CN2CCN(C(=O)Cc3ccc(-n4cnnn4)nc3)CC2)ccc2c1COC2=O
+CHEMBL3425807,4.522878745,Training,O=C1COc2cnc(CNC34CCC(C[C@]5(O)Cn6c(=O)ccc7ncc(F)c5c76)(CC3)OC4)nc2N1
+FLAP inhibitor (29),4.494850022,Training,Nc1cnc(cn1)c1ccc(cc1)C1(OCCC1C)c1ccc(nc1)C(=O)NCC(O)(C)C
+CHEMBL4289183,6.22184875,Training,CC1(C)CC(Nc2ccc(-c3cc4ccccc4s3)nn2)CC(C)(C)N1
+AZD5597,4.022276395,Training,CN[C@H]1CCN(C1)C(=O)c1ccc(cc1)Nc1ncc(c(n1)c1cnc(n1C(C)C)C)F
+Articaine,3.65,Training,CCCN[C@H](C)C(=O)Nc1c(C)csc1C(=O)OC
+CHEMBL409419,6.54515514,Training,Cc1cc(C)n(-c2cc(NC(=O)CN3CCCN(C)CC3)nc(-c3ccc(C)o3)n2)n1
+Na(V)1.7 channel blocker (26),5.0,Training,Cc1ncc(cn1)c1cccc2c1CC(CO2)NC(=O)c1ccc(nc1)OCC(F)(F)F
+MCHR1 antagonist (5k),6.091514981,Training,CN(Cc1ccccc1)CCOc1ccc(cc1)n1ccc(cc1=O)OCc1ccccc1
+GlyT1 inhibitor (51),4.397940009,Training,O=C(c1cc(ccc1OC(C(F)(F)F)C)S(=O)(=O)C)N1CCN(CC1)c1ncc(cn1)C(F)(F)F
+CHEMBL488251,5.522878745,Training,CC(C)n1c(-c2ccc(OCCCN3CCCCC3)cc2)nc2ccccc2c1=O
+CHEMBL3359220,6.552841969,Training,Cc1nc(-c2ccccc2)nc(OCCCN2CCCCC2)c1Cl
+GHSr-A1 antagonist (32),4.48148606,Training,Clc1ccc(c(c1)F)Oc1cnc2c(n1)c(=O)n(c(n2)C)CC1CCCN(C1)C(C)C
+CHEMBL1800774,5.318758763,Training,CC(C)(N)C(=O)N1CCn2c(nc(-c3ccc(F)cc3)c2Nc2ccc(F)c(F)c2)C1
+Kv1.5 inhibitor (7e),4.22184875,Training,CCN(C(C(c1cccnc1)(c1cccnc1)O)c1ccccc1)CC
+CHEMBL1107,6.699991797,Training,CCCCN(CCCC)CCC(O)c1cc2c(Cl)cc(Cl)cc2c2cc(C(F)(F)F)ccc12
+Histamine H3 receptor antagonist (S-17e),4.568636236,Training,C[C@H]1CC(=O)NN=C1c1ccc(cc1)OC1CCN(CC1)C1CCC1
+CHEMBL4088287,5.785156152,Training,CCOC(=O)C1=C(CN2CCOCC2)NC(c2nc(CC(=O)OC)cs2)=NC1c1ccc(F)cc1Br
+Dopamine D3 antagonist 31,7.397940009,Training,COc1ccccc1c1nnc(n1C)SCCCN1CCc2c(CC1)ccc(c2)c1noc(c1)C
+D & C red dye 27,4.0,Training,Oc1c(Br)cc2c(c1Br)Oc1c(C32OC(=O)c2c3c(Cl)c(Cl)c(c2Cl)Cl)cc(c(c1Br)O)Br
+CCR2 antagonist (17),6.522878745,Training,CC(C1(CCC(C1)NC1CCOCC1)C(=O)N1CCN(CC1)c1nccc(c1)C(F)(F)F)C
+CHEMBL2204261,4.552841969,Training,Cc1cnc([C@]2(O)CC[C@H](N3CC(NC(=O)CNC(=O)c4cccc(C(F)(F)F)c4)C3)CC2)s1
+CCR5 antagonist (50d),5.677780705,Training,CCn1nc(cc1C1CCN(CC1)C[C@H]1CN(C[C@@H]1c1cccc(c1)F)[C@H](C(C)(C)C)C(=O)O)Cc1ccc(cc1)C(C)(C)C
+CHEMBL3343216,6.677780705,Training,OC(c1ccccc1)(c1ccccc1)C1CCN(Cc2ccc(-c3ccccc3)cc2)CC1
+Urotensin antagonist,5.236572006,Training,CCCCNc1nccc2c1c1ccccc1[nH]2
+CHEMBL572996,6.386158178,Training,CC[C@H]1OC(=O)[C@H](C)[C@@H](O[C@H]2C[C@@](C)(OC)[C@@H](O)[C@H](C)O2)[C@H](C)[C@@H](O[C@@H]2O[C@H](C)C[C@H](N(C)C(C)C)[C@H]2O)[C@](C)(O)C[C@@H](C)[C@H](OCC(=O)NC)[C@H](C)[C@@H](O)[C@]1(C)O
+CHEMBL550471,4.733509592,Training,CCN(CC)C(=O)c1ccc([C@@H]2CC3(CCNCC3)Oc3ccccc32)cc1
+N-type Ca channel blocker (41),8.0,Training,Fc1ccc(cc1)C(c1ccc(cc1)F)CCCCCNCC1CCN(C1)Cc1cc(c(c(c1)C(C)(C)C)O)C(C)(C)C
+NPY Y5 antagonist (9r),5.795880017,Training,N#Cc1ccc2c(c1)[nH]c(n2)C1CCC2(CC1)OC(=O)N(C2)c1ccc(cc1)F
+CHEMBL2069412,4.800000053,Training,O=C(N[C@@H]1COc2cccc(-c3ccnc(CO)c3)c2C1)c1ccc(OCC(F)(F)F)nc1
+CHEMBL3942186,6.0,Training,C[C@@H]1C[C@H](N)CN(c2ccncc2Nc2ncc3ccc(-c4c(F)cccc4F)nn23)C1
+Moxifloxacin,4.538,Training,COc4c(N2CC1CCCNC1C2)c(F)cc5c(=O)c(cn(C3CC3)c45)C(O)=O
+hCCR2 antagonist (23),4.585026652,Training,O=C(N1CCC(C1)NC1CCC(CC1)(O)c1ccc(cn1)c1ncccn1)C1CCN(CC1)c1nccc(n1)C(F)(F)F
+NRI (11n),4.698970004,Training,CSc1ccccc1C(=O)N(c1ccccc1)C1CNCC1
+"CP-101,606",6.22184875,Training,Oc1ccc(cc1)[C@@H](CN1CC[C@](CC1)(O)c1ccc(cc1)F)O
+MCHR1 antagonist (4g),6.26760624,Training,Clc1ccc2c(c1)c(NC1CC3CCC(C1)N3Cc1ccc3c(c1)OCO3)nc(=O)n2C
+MK-2918,5.11463878,Training,COC(c1cnc2n1C[C@@H](CC[C@H]2NC(=O)N1CCC2(CC1)OC(=O)Nc1c2cccn1)c1cccc(c1F)F)(C)C
+Dopamine 3 receptor antagonist (11),6.602059991,Training,Cc1ccc2c(n1)cccc2c1nnc(n1C)SCCCN1C[C@@H]2[C@](C1)(C2)c1ccc(cc1)C(C)(C)C
+CCR5 antagonist (6h),4.522878745,Training,CCc1nc(ccc1CN1CCC(CC1)N1[C@@H](CN(C1=O)C1CCOCC1)c1ccccc1)Oc1ccc(cc1)C(=O)O
+NBTI (26c),4.0,Training,COc1ccc2c(n1)c(ccn2)C[C@@H]([C@@H]1CC[C@H](CO1)NCc1nnc2c(c1)OCCO2)O
+CHEMBL4448473,6.301029996,Training,NCc1ccc(C(=O)N2C[C@@H](n3cc(C4CC4)nn3)C[C@H]2C(=O)NCC(c2ccccc2)c2ccccc2)cc1
+CHEMBL4096279,5.251811973,Training,CN1[C@H]2CC[C@@H]1Cc1sc(NC(=O)Nc3ccc(Cl)cc3)c(C(N)=O)c12.Cl
+Somatostatin receptor antagonist 22,5.455931956,Training,CCOc1cc(ccc1OC)CN1CCC(CC1)Nc1nc2c(o1)ccc(c2)S(=O)(=O)N
+H1-antihistamine (9o),5.927015255,Training,Cc1csc(n1)Cn1c(nc2c1cccc2)C1CCCN(C1)C1CCCCC1
+NP118809,5.13076828,Training,O=C(N1CCN(CC1)C(c1ccccc1)c1ccccc1)CC(c1ccccc1)c1ccccc1
+GHSr-A1 antagonist (17),5.494850022,Training,Fc1ccc(cc1)Oc1ccc2c(n1)c(=O)n(c(n2)C)CC1CCCN(C1)C(C)C
+CB1 antagonist (15),4.522878745,Training,O=C(CC(C(F)(F)F)(C(F)(F)F)O)NC1CC(C)(C)Oc2c1cc(c1ccc(cc1)Cl)c(n2)c1ccc(cc1Cl)Cl
+MCH-R1 antagonist 5g,4.522878745,Training,CN(Cc1ccc2c(c1)CC[C@@H](C2)N(C(=O)c1ccc(cc1)c1ccccn1)C)C
+CHEMBL4280558,6.522878745,Training,CN(c1ccc(-c2ccc(-n3cccn3)cc2O)nn1)C1CC(C)(C)NC(C)(C)C1
+CHEMBL244083,5.599999383,Training,Cc1nc(-c2cccc(C(=O)N[C@H]3CC[C@H](CCN4CCc5ccc(S(C)(=O)=O)cc5CC4)CC3)c2)no1
+Na(v) 1.7 inhibitor (10),4.0,Training,CC1(C)CN(c2c1c(ncn2)OC1CCN(CC1)Cc1cscn1)Cc1ccccc1
+Floroquinolone derivative 37,3.823908741,Training,N#CCCNCC1(CC)CN(C1)c1c(F)cc2c(c1C)n(cc(c2=O)C(=O)O)C1CC1
+CHEMBL3813836,4.677780705,Training,CC(C)Oc1cc([C@@](Cc2ccccc2)(NC[C@@H](O)C(F)(F)F)c2cc(F)cc(OC(F)(F)C(F)F)c2)ccc1F
+CHEMBL2204246,4.665546249,Training,COc1ncc([C@]2(O)CC[C@H](N3CC(NC(=O)CNC(=O)c4cccc(C(F)(F)F)c4)C3)CC2)cc1C
+KSP inhibitor (29),5.337242168,Training,Fc1ccc2c(c1)N1N=C(C(C1CO2)(CCCN1CCNCC1)c1ccccc1)C(=O)C
+MCHR1 antagonist (7e),5.721246399,Training,Clc1cccc(c1)COc1ccn(c(=O)c1)c1ccc(cc1)OCCN1CCCC1
+Calcium channel blocker 5p,6.537602002,Training,OC(CN1CCN(CC1)Cc1ccc(c(c1)Cl)Cl)COc1ccc(cc1)F
+Secretase inhibitor (31),5.602059991,Training,COc1cc(ccc1n1cnc(c1)C)c1nnn(c1)Cc1ccccc1F
+CHEMBL523167,6.431798276,Training,CN(CCc1ccc(Cl)c(Cl)c1)C[C@H](O)COc1ccc(NS(C)(=O)=O)cc1
+Calcium channel blocker (13),6.054039296,Training,CCC(C(CN1CCC(CC1)CNC(=O)c1cc(Cl)cc(c1)Cl)C)C
+Histamine H3 antagonist (sas2a),7.602059991,Training,CC1Sc2ccccc2OC1c1ccc(cc1)OCCCN1CCCC1
+CHEMBL1086754,6.853871964,Training,Cc1c(C(=O)NCCCN2CCN(c3cccc(Cl)c3Cl)CC2)cc(-c2ccccc2)n1C
+Antipsychotic (12i),7.107905397,Training,Fc1ccc(cc1)C(=O)NC1CCc2c1cc(CCN1CCN(CC1)c1nsc3c1cccc3)cc2
+NMDA receptor antagonist (54),4.0,Training,O=C(COc1ccc(cc1)NS(=O)(=O)C)NCCCc1ccc(c(c1)Cl)Cl
+Amoxicillin,4.0,Training,O=C([C@@H](c1ccc(cc1)O)N)N[C@@H]1C(=O)N2[C@@H]1SC([C@@H]2C(=O)O)(C)C
+Dopamine 3 receptor antagonist (29),5.500312917,Training,Cn1c(SCCCN2C[C@@H]3[C@](C2)(C3)c2ccc(cc2)C(F)(F)F)nnc1c1cncnc1
+Metoprolol,3.838631998,Training,COCCc1ccc(cc1)OCC(CNC(C)C)O
+Glucagon receptor antagonist (15),5.26760624,Training,O=C(c1ccc(cc1)CN1C(=O)N(CCC21CCC(CC2)C(C)(C)C)c1ccc(cc1)OC(F)(F)F)Nc1[nH]nnn1
+CHEMBL3609638,5.73754891,Training,COc1cc(-c2cn(C3CCc4c(F)cc(F)cc4N(CC(F)(F)F)C3=O)nn2)ccc1-n1cnc(C)c1
+Melanocortin-4 receptor agonist (40i),5.301029996,Training,Fc1ccc(c(c1)F)C1CN(CC1C(=O)N1CC(C)C(C(C1)C)(O)c1c(F)cccc1F)C(C)(C)C
+Histamine H3 antagonist (19b),4.494850022,Training,Cc1ccc(cc1)C(=O)N1CCN(C(=O)C1)c1ccc(cc1)OCCCN1CCCCC1
+AMPA modulator (21),5.200659451,Training,CC(S(=O)(=O)N[C@H]1CN(C[C@@H]1c1ccc(cc1)c1cccnc1F)C)C
+FTase inhibitor (19),5.086186148,Training,N#Cc1ccc(cc1)Cn1cncc1CNC1CCN(C1=O)c1cccc2c1cccn2
+AMPA modulator (24),5.397940009,Training,CN1C[C@@H]([C@H](C1)c1ccc(cc1)c1cccs1)NS(=O)(=O)C(C)C
+Gamma secretase modulator (54),4.882728704,Training,COc1cc(ccc1n1cnc(c1)C)c1nnn(c1)C1C[C@H](CN(C1=O)CC(F)(F)F)C(F)(F)F
+c-Met kinase inhibitor 31,4.0,Training,Nc1ncc(cc1c1nc2c(o1)cccc2)c1cnn(c1)C1CCN(CC1)S(=O)(=O)C
+CHEMBL3764044,4.698970004,Training,CC1(C)CCc2cc(S(=O)(=O)N(CC(=O)O)Cc3cccc(-c4ccccc4)c3)ccc2O1
+CHEMBL455681,5.537602002,Training,Cn1c(-c2ccc(OC3CCN(C4CCCC4)CC3)cc2)nc2ccccc2c1=O
+CB1 antagonist (12d),5.920818754,Training,CCc1[nH]nc(c1)C(=O)NC1CC(C)(C)Oc2c1cc(c1ccc(cc1)Cl)c(n2)c1ccc(cc1Cl)Cl
+ORL1 receptor antagonist (32),4.886056648,Training,Cc1nn(cc1CN1CCC2(CC1)OCc1c2cccc1)c1ncccc1C
+Serotonin receptor (5-HT) antagonist (23),6.301029996,Training,Cc1ccc2c(n1)cccc2N1CCN(CC1)CCc1cccc2c1OCc1n2cnc1C(=O)NC1CCC1
+CHEMBL197243,6.744727495,Training,COc1cccc(CN2CCCCCCC2)c1OCc1csc(-c2ccccc2)n1
+CHEMBL597,4.697316323,Training,Cc1ccc(N(CC2=NCCN2)c2cccc(O)c2)cc1
+MAT2A inhibitor (1a),4.493494968,Training,Fc1cccc(c1/C=C/c1ccc(cc1)N(C)C)F
+CHEMBL3577941,5.27572413,Training,CC(C)N(C)[C@@H]1CC[C@H](NC(=O)CNC(=O)c2cccc(C(F)(F)F)c2)[C@H](COc2ccccc2)C1
+CHEMBL2391939,7.420216403,Training,O=C(NC1CC1)c1ccc(F)cc1OC[C@@H](O)CN1CCC2(CC1)Cc1cc(Cl)ccc1O2
+H3-histamine antagonist (43),5.677780705,Training,N#Cc1cc(c(nc1C)C)c1ccc2c(n1)ccc(c2)CCN1CCCC1C
+CB2 agonist (12h),6.301029996,Training,Fc1ccc(c(c1)Cl)c1noc(n1)C1CCN(CC1)c1cnc2c(c1)cc(cc2)Cl
+CHEMBL3794292,4.30980392,Training,Cc1c(C(C)CN2CCN(C(=O)Cc3ccc(-n4cnnn4)nc3)CC2)ccc2c1COC2=O
+CHEMBL454085,5.086186148,Training,O=C(Nc1ccc(S(=O)(=O)Nc2ccccc2C(=O)c2ccccc2)cc1)OCC1CCCO1
+PDE4 inhibitor (18),4.300162274,Training,O=C(c1cn(c2cccc(c2)c2ccc([n+](c2)[O-])C(O)(C)C)c2c(c1=O)cccn2)NC1CC1
+"1,4-Dihydroindeno[1,2-c]pyrazole derivate (85)",5.769551079,Training,c1ccc(cc1)OCC#Cc1scc(c1)c1n[nH]c2c1Cc1c2ccc(c1)Cn1cncn1
+CHEMBL2059321,5.200659451,Training,O=C1COc2ccccc2N1CCCN1CCC(n2c(=O)[nH]c3cccc(F)c32)CC1
+CHEMBL209821,5.420216403,Training,CC(=O)Nc1cccc(N2CCN(CCCCNS(=O)(=O)CC3CCCCC3)CC2)c1
+CHEMBL1760237,7.251811973,Training,COc1ccc([C@H]2CN(CCc3ccc(OC)c(OC)c3)C[C@@H]2CCNC(=O)c2cccc(Cl)c2)cc1
+NMDA antagonist (17b),5.795880017,Training,CCS(=O)(=O)Nc1ccc2c(c1)[nH]c(n2)Cc1ccc(cc1)Oc1ccccc1
+Serotonin receptor (5-HT) antagonist (15),5.200659451,Training,Cc1ccc2c(n1)cccc2N1CCN(CC1)CCc1cccc2c1OCc1n2cnc1C(=O)C
+FTase inhibitor (35),5.107905397,Training,CSc1ncccc1C(=O)N1CCC(C1)NCc1cncn1Cc1ccc(cc1)C#N
+H3-histamine antagonist (15),5.0,Training,CC1CCCN1CCc1ccc2c(c1)cccn2
+CHEMBL4576889,5.508638306,Training,Cc1noc(C)c1-c1nc(NCc2ccccn2)c2c(-c3ccccc3)cccc2n1
+Histamine receptor H3R agonist 29,4.522878745,Training,O=C(c1ccc(cc1)OC1CC(C1)N1CCCCC1)N1CCOCC1
+CHEMBL4547537,5.096910013,Training,N#Cc1ccc(S(=O)(=O)N2C[C@H](S(=O)(=O)c3ccc(Cl)cn3)[C@](O)(CN)C2)c(Cl)c1
+Histamine-3 receptor antagonist (27),5.15490196,Training,O=S1(=O)CCC(CC1)Oc1ccc2c(c1)CCC1(O2)CCN(CC1)C1CCC1
+CHEMBL193,4.300000029,Training,COC(=O)C1=C(C)NC(C)=C(C(=O)OC)C1c1ccccc1[N+](=O)[O-]
+CHEMBL515477,5.193820026,Training,Cc1nc2ccccc2c(=O)n1-c1ccc(OCCCN2CCC(C)C2)cc1
+Melanocortin-4 receptor agonist (48f),5.231361899,Training,Fc1ccc(c(c1)F)C1CN(CC1C(=O)N1CC(C)C(C(C1)C)(O)c1ccccc1)C1CCC1
+MCHR1 antagonist (83),5.084072788,Training,COc1ccc(cc1)C1CN(CC1CC(=O)Nc1cccc(c1)Cl)CCC1(O)CCOCC1
+NK1 inhibitor (5g),5.397940009,Training,CC(c1cc(cc(c1)C(F)(F)F)C(F)(F)F)C(=O)N[C@@]1(CCC(CC1)N1CCC(=O)CC1)c1ccccc1
+MCH-R1 antagonist (12),5.809668302,Training,O=C(C1CCN(CC1)Cc1ccn(c1)c1ccc(cc1)C(F)(F)F)NCc1ccc(cc1O)Cl
+CHEMBL3928846,4.272458743,Training,Cc1c([C@H]2CN3CCN(C(=O)Cc4ccc(-n5cnnn5)nc4)C[C@@H]3CO2)ccc2c1COC2=O
+sstr3 antagonist (75a),4.920818754,Training,Fc1ccc(nc1)c1c[nH]c(n1)[C@H]1Cc2c3ccccc3[nH]c2[C@@](N1)(c1noc(n1)C)c1cnn(c1)C
+MCH-R1 antagonist (1),5.420216403,Training,O=C(NC(c1ccccc1)c1ccccc1)NC1CCN(CC1)Cc1ccn(c1)c1ccc(cc1)C(F)(F)F
+CHEMBL2443278,5.638272164,Training,c1ccc([C@]2(CCNCc3cccs3)CCOC3(CCCC3)C2)nc1
+5-HT4 receptor antagonist (22),3.679853714,Training,OC(=O)C1CCC(C1)CN1CCC(CC1)COC(=O)c1c2OCCCn2c2c1cccc2
+Neuronal nicotinic receptor ligand (18g),4.494850022,Training,CN1CC2CC1CN2c1ccc(cn1)c1cccc2c1cc[nH]2
+CCR2 antagonist (8f),6.0,Training,O=C(NC1CN(C1)C1CCC(CC1)c1ccc(cc1)O)CNC(=O)c1cccc(c1)C(F)(F)F
+Histamine H3 antagonist (rao13t),5.070581074,Training,CC(=O)Nc1ccc(cn1)c1ncc2c(c1)sc(n2)N1CCC(CC1)N1CCCCC1
+TGR5 receptor agonist (6),4.301029996,Training,Clc1ccc(cc1)N(C(=O)c1c(C)onc1c1ccccc1Cl)C
+Histamine H3 receptor antagonist (44),5.055517328,Training,O=C1N(CCN2CCCC2)CCc2c1ccc(c2)c1ccc(c(c1)F)C(=O)N1CCCC1
+CHEMBL243708,6.499996932,Training,Cc1cc(-c2ccc3c(c2)CCN(CCCSc2nnc(-c4ccc5nc(C)c(C)nc5c4)n2C)CC3)no1
+p38alpha inhibitor (3j),4.522878745,Training,CCn1c(=O)c(cc2n1c(nn2)c1c(F)cccc1Cl)c1cc(ccc1C)C(=O)NC1CC1
+Cathepsin S inhibitor 13b,4.522878745,Training,OCCOc1nc(C#N)nc(c1C(=O)NC)NCC1CCC2(CC1)CCC2
+Kv1.15 blocker 4h,4.769551079,Training,COc1ccc(cc1)CCN1C(CN(C1=O)NS(=O)(=O)C)c1ccc(cc1)OC(C)C
+CHEMBL2382372,4.510041521,Training,COc1ccc2nccc([C@@H](O)CC[C@@H]3CCN(C4CC(c5cc(F)cc(F)c5F)C4)C[C@@H]3C(=O)O)c2c1
+18b-Glycyrrhetinic acid,4.0,Training,O=C1C=C2[C@@H]3C[C@](C)(CC[C@]3(C)CC[C@]2([C@]2([C@H]1[C@@]1(C)CC[C@@H](C([C@@H]1CC2)(C)C)O)C)C)C(=O)O
+Psora-4,5.301029996,Training,O=c1ccc2c(o1)cc1c(c2OCCCCc2ccccc2)cco1
+GlyT1 inhibitor 6,6.149353765,Training,OCC1(CCCC1)N1CCN(CC1)C1CCc2c1cc(cc2)OCc1noc(n1)c1ccccc1F
+CHEMBL550063,4.935954037,Training,NC(=O)c1ccc(C2=CC3(CCNCC3)Oc3ccccc32)cc1
+Monoamine reuptake inhibitor (27),5.0,Training,COc1cccc(c1)CN(c1cccc2c1cc[nH]2)C1CCNCC1
+BRL32872,7.699,Training,COc1c(cc(cc1)CCN(C)CCCN(C(=O)c1ccc(cc1)N(=O)=O)c1cc(c(cc1)OC)OC)OC
+CCR5 antagonist (33),5.008773924,Training,O=C(N(C1CCN(C1)C1CCN(CC1)C(=O)c1c(C)cccc1C)Cc1ccccc1)C1CC1
+BACE-1 inhibitor 1k,4.721246399,Training,COc1ccc(cc1)C1(N=C(C(=N1)C)N)c1cccc(c1)c1cccnc1
+CHEMBL1760242,7.552841969,Training,COc1ccc([C@H]2CN(CCc3ccc(OC)c(OC)c3)C[C@@H]2Cc2nc3ccc(Cl)cc3[nH]2)cc1
+Kinase inhibitor (2c),4.744727495,Training,CN(CCS(=O)(=O)N1CCN(CC1)c1ccc(cc1)Nc1nccc(n1)c1cnc(n1C(C)C)C)C
+CHEMBL494350,5.795880017,Training,C[C@@H]1CN(CCO)CCN1c1cc2[nH]c(SC(C)(C)C)nc2cc1Cl
+CCR2 antagonist 13f,4.468521083,Training,O=C(NC1CN(C1)C1CCC(CC1)n1ccccc1=O)CNc1n[nH]c2c1cc(cc2)C(F)(F)F
+GlyT1 inhibitor (53),4.397940009,Training,O=C(c1cc(ccc1OC(C(F)(F)F)C)S(=O)(=O)C)N1CCN(CC1)c1ccc(nn1)C(F)(F)F
+MCHR1 antagonist (61),7.468521083,Training,COc1ccc(cc1)C1CN(CC1CC(=O)NCc1cccc(c1)Cl)CCc1ccc(c(c1)OC)OC
+CCR2 antagonist (7),4.444905551,Training,COC1COCCC1NC1CCC(C1)(C(C)C)C(=O)N1CCN(CC1)c1ccnc(n1)C(F)(F)F
+CCR3 antagonist 8,5.301029996,Training,OC(=O)C(c1ccccc1)N1CCC(CC1)N1CCC(CC1)Oc1ccc(c(c1)Cl)Cl
+Dihydroorotate dehydrogenase inhibitor (2j),4.540607512,Training,FC(Oc1cccc2c1nc(n2c1ccc(s1)C(=O)NC1CC1)C)F
+Clofilium analogue (90),8.366531544,Training,CCCCCCCN(CCCCc1ccc(cc1)Cl)CC
+CHEMBL3093967,5.450628848,Training,CCCCCCCN(CC)CC#CCc1ccccc1
+H1-antihistamine (9q),6.142667504,Training,CN1CCCC(C1)c1nc2c(n1Cc1ccc(cc1)F)cccc2
+Triple reuptake inhibitor (10dl),5.259637311,Training,CC(N(Cc1ccc(c(c1)Cl)Cl)CC1CNC1)C
+Diltiazem,4.762,Training,COc1ccc(cc1)[C@H]1Sc2ccccc2N(CCN(C)C)C(=O)[C@H]1OC(C)=O
+Monoamine reuptake inhibitor (14),5.0,Training,N1CCC(CC1)N(c1cccc2c1ccs2)Cc1ccccc1
+Meperedine,4.124938737,Training,CCOC(=O)C1(CCN(CC1)C)c1ccccc1
+Histone deacylase inhibitor (11b),5.227678293,Training,CCN(Cc1ccc(cc1)C=CC(=O)NO)CCc1c[nH]c2c1cccc2
+BMCL_03_13_1829-1835_7,6.886,Training,COC(=O)Cc1ccc(cc1)-n1cc(C2CCN(CC2)CCN2CCNC2=O)c2cc(Cl)ccc12
+CHEMBL1172999,5.522878745,Training,CC(Oc1ccc(S(C)(=O)=O)cc1C(=O)N1CCN(c2ccc(C#N)cc2F)CC1)C(F)(F)F
+sstr3 antagonist (68),5.357238797,Training,O1CCC(CC1)[C@H]1N[C@H](Cc2c1[nH]c1c2cccc1)c1[nH]cc(n1)c1cscn1
+JMC20081730_13,6.222,Training,CN(C)[C@H]1CCN(C1)CC(=O)Nc1cc(nc(n1)-c1ccc(C)o1)-n1nc(C)cc1C
+Topisomerase II inhibitor (24l),4.721246399,Training,COc1ccc2c(c1)n(CCN1CCC(CC1)NCc1ncc3c(c1)OCCO3)c(=O)cn2
+CHEMBL584538,8.045757491,Training,O=c1cc(OCc2ccc(F)cc2)ccn1-c1ccc(OCCN2CCCC2)cc1
+H1-antihistamine (12c),6.050609993,Training,CN(CCC1=C(Cc2cccnn2)c2c(C1)cc(cc2)F)C
+CHEMBL564812,4.823908741,Training,CCc1c(CN[C@H]2CC[C@@H](F)C2)nc(-c2ncccc2Cl)n1-c1ccc(C)nc1
+ORL1 antagonist (5d),5.0,Training,N#CCN1CCN(C(C1)C)c1cc2[nH]c(nc2cc1Cl)SC(C)(C)C
+N-type Ca channel blocker (9),6.886056648,Training,COc1c(cc(cc1C(C)(C)C)CN1CCN(CC1)C(=O)CCCCC(c1ccc(cc1)F)c1ccc(cc1)F)C(C)(C)C
+GPR119 agonist (16),4.886056648,Training,COc1c(ncnc1Nc1ccc(nc1C)S(=O)(=O)C)OC1CCN(CC1)C(=O)OC(C)C
+CHEMBL1927162,5.22184875,Training,COc1ccc2ncc(F)c(CCN3CCC(NCc4cc5c(cn4)OCCO5)CC3)c2c1
+Histamine H3 receptor antagonist (cov4w),5.15490196,Training,OC1CCN(C1)S(=O)(=O)c1ccc(cc1)c1ccc(cc1)CCN1CCCC1C
+Propiverine,5.0,Training,CCCOC(C(=O)OC1CCN(C)CC1)(c2ccccc2)c3ccccc3
+CHEMBL1095499,6.522878745,Training,CC1(C)CC(NC(=O)C2(O)CC2)c2cc(-c3ccc(Cl)cc3)c(-c3ccc(Cl)cc3Cl)nc2O1
+CHEMBL1813474,5.193820026,Training,Clc1ccc([C@]23CCC[C@H]2CNC3)cc1Cl
+CB1 agonist (39),5.600326279,Training,OC1CCN(CC1)Cc1csc(n1)c1cn(c2c1cccc2Cl)CC1CCOCC1
+CHEMBL382851,5.585026652,Training,CN(C(=O)c1ccc(-c2ccc(C(F)(F)F)cc2)cc1)[C@H]1CCN(C(=O)N2CC[C@@H](NCCC(C)(C)c3ccc(Cl)cc3)C2)C1
+CHEMBL493087,6.366531544,Training,CS(=O)(=O)Nc1ccc(OC[C@@H](O)CN(CCc2ccc(Cl)c(Cl)c2)Cc2ccccc2)cc1
+CHEMBL2021974,4.308918508,Training,O=C(Nc1ccc(C(F)(F)F)cc1)NS(=O)(=O)c1ccc(OCCCCN2CCCC2)cc1
+Rho-kinase inhibitor (22),4.522878745,Training,O=C(C(c1ccccc1)NC1CC1)Nc1cc2cc[nH]c(=O)c2cc1Cl
+CHEMBL515025,6.148741651,Training,CNC(=O)c1c(NCC2CCC3(CCC3)CC2)nc(C#N)nc1OCC1CCN(C)CC1
+Brompheniramine,5.77,Training,CN(C)CC[C@H](c1ccc(Br)cc1)c1ccccn1
+5-LO inhibitor (2d),4.886056648,Training,CCC(C(F)(F)F)(c1nnn(c1)Cc1ccc2c(c1)sc(c2c1ccccc1)CO)O
+CCR8 antagonist (16),4.850780887,Training,COc1ccccc1Oc1ccccc1CN1CCC2(CC1)CCN(CC2)C(=O)c1ccc[nH]c1=O
+MK-1925,5.022276395,Training,N#CCCn1nc(c(c1c1cc(F)cc(c1)F)C)CNC1CCC(C1)F
+CHEMBL1093053,4.522878745,Training,CC(C)(C)c1[nH]c2ccccc2c1C1CCCN(Cc2ccc(/C=C/C(=O)NO)cc2F)C1
+PDE4 inhibitor (3a),4.233587153,Training,FC(Oc1ccc(cc1OC1CCC1)C(c1cnc(s1)C(O)(C)C)Cc1cc[n+](cc1)[O-])F
+1-bis(4-fluorophenyl)methylpiperazine,5.796,Training,Fc1ccc(cc1)C(N1CCNCC1)c1ccc(F)cc1
+CHEMBL2164396,4.698970004,Training,O=C(NCc1ccc(OCCC(F)(F)F)nc1)C1c2ccccc2C(=O)N1CCc1ccccn1
+DPP4 inhibitor (17),4.769551079,Training,Fc1ccc2c(c1)n1CC(N)C(Cc1n2)c1cc(F)c(cc1F)F
+Tyrosine kinase inhibitor (3),5.040958608,Training,COc1cc(ccc1Nc1ncc(c(n1)c1cnc2n1cccc2)Cl)C1CCNCC1
+CHEMBL4645474,5.920818754,Training,O=C(Nc1cc(-c2cn(-c3ccccc3)c3cnccc23)ccn1)NC1CC1
+Albaconazole,4.457672617,Training,Fc1ccc(c(c1)F)[C@]([C@H](n1cnc2c(c1=O)ccc(c2)Cl)C)(Cn1ncnc1)O
+CHEMBL3356249,4.300162274,Training,O=C(CNCC1(O)CCCCCC1)N1CCc2ccccc2C1C1CCCCC1
+Vardenafil,4.893,Training,CCCc1nc(C)c2c(=O)[nH]c(nn12)c3cc(ccc3OCC)S(=O)(=O)N4CCN(CC)CC4
+CHEMBL1716297,4.809668302,Training,CCOC(=O)N1CCN(Cc2nc(-c3cccc(Cl)c3)no2)CC1
+CHEMBL3408381,4.315154638,Training,N#Cc1c(-c2ccccc2)cc(-c2ccccc2)nc1NC(=S)Nc1ccccc1
+CHEMBL4449766,5.075720714,Training,COc1cncc(-c2nc(NCc3ccccn3)c3c(-c4ccccc4)cccc3n2)c1
+CHEMBL1089301,5.494850022,Training,Cc1[nH]c2ccccc2c1CCN1CCc2ccc(/C=C/C(=O)NO)cc2CC1
+CHEMBL242603,5.899998417,Training,Cc1ccc2c(-c3nnc(SCCC(C)N4CCc5ccc(-c6cc(C)nn6C)cc5CC4)n3C)cccc2n1
+CHEMBL1171498,5.920818754,Training,CC(Oc1ccc(S(C)(=O)=O)cc1C(=O)N1CCN(c2ccc(C#N)cc2)CC1)C(F)(F)F
+CHEMBL2180840,5.511449283,Training,COc1cccc(-c2cc(NC(=O)CCCN3CCCCC3)[nH]n2)c1
+BACE-1 inhibitor 1q,4.540607512,Training,NC1=NC(N=C1C)(C1CCCCC1)c1cccc(c1)c1cccnc1
+CHEMBL2178521,5.744727495,Training,COc1cc(Nc2cccc3c2nc(-c2ccc(F)cc2)n3C)cnc1-n1cnc(C)c1
+N-type Ca channel blocker (42),6.958607315,Training,COc1c(cc(cc1C(C)(C)C)CN1CCC(C1)CNCCCCCC(c1ccc(cc1)F)c1ccc(cc1)F)C(C)(C)C
+Histamine receptor H3R agonist 13,4.698970004,Training,CC(=O)N1CCc2c(C1)sc(n2)c1ccc(cc1)OC1CC(C1)N1CCCCC1
+CHEMBL1272016,6.698970004,Training,COc1ccccc1-c1nc2c(C(=O)N[C@@H]3CN4CCC3CC4)cccc2o1
+CB1 agonist (37),6.102372909,Training,OCCN(Cc1csc(n1)c1cn(c2c1cccc2Cl)CC1CCOCC1)CC
+NBTI (71),5.795880017,Training,COc1nc2c(ccnc2cc1C#N)CCC12CCC(CC1)(CO2)NCc1ccc2c(n1)NC(=O)CO2
+CHEMBL2321995,5.119186408,Training,CN1CC=CCC(c2ccc(Cl)c(Cl)c2)C1
+c-Met kinase inhibitor 33,4.173925197,Training,OCC(=O)N1CCC(CC1)n1ncc(c1)c1cnc(c(c1)c1nc2c(o1)cccc2)N
+Antipsychotic (12g),6.71219827,Training,Cc1ccc(cc1)C(=O)NC1CCc2c1cc(CCN1CCN(CC1)c1nsc3c1cccc3)cc2
+CHEMBL559251,5.259637311,Training,CN(C)CCC1=C(Cc2cnccn2)c2ccccc2C1
+FAAH inhibitor (5n),5.0,Training,O=C(Oc1cccc(c1)c1occc1C(=O)N)NCCCCCCc1ccccc1
+MCHR1 antagonist 20,5.602059991,Training,Brc1ccc2c(c1)oc(cc2=O)C(=O)NC1CCN(CC1)Cc1ccc2c(c1)OCO2
+Dopamine D3 antagonist (88),4.400116928,Training,Cc1ccc2c(n1)cccc2c1nnc(n1C)SCCC(N1CCc2c(CC1)cc1c(c2)C(=O)N(C1)C)C
+Histamine H3 agonist (5o),5.0,Training,Cc1nc2ccncc2c(=O)n1c1ccc(cc1)OC1CCN(CC1)C1CCC1
+CHEMBL4104889,4.853871964,Training,C[C@](N)(CF)c1nc(-c2ccc(OC(F)(F)F)cc2)c[nH]1
+CHEMBL206845,4.677780705,Training,Cc1ccc2c(n1)N1[C@H](C)CNC[C@H]1C2
+KSP inhibitor 18,4.798602876,Training,FC([C@@H](CC[C@]1(C=C(NN1C(=O)N(C)C)c1cc(F)ccc1F)c1ccccc1)N)F
+CHEMBL1094847,6.420216403,Training,CC1(C)CC(NC(=O)C(C)(C)O)c2cc(-c3ccc(Cl)cc3)c(-c3ccc(Cl)cc3Cl)nc2O1
+VEGFR-2 inhibitor (11),5.795880017,Training,O[C@H]1CCN(C1)CCCOc1cn2c(c1C)c(ncn2)Oc1ccc2c(c1F)cc([nH]2)C
+CHEMBL3422236,5.638272164,Training,Cc1coc([C@H]2C[C@H]3CSC(N)=N[C@@]3(c3ccc(F)cc3F)CO2)n1
+Glucorticoid receptor agonist 26,5.0,Training,N#Cc1cc(ccc1F)C(C(F)(F)F)(c1ccc2c(c1)cnn2c1ccc(cc1)F)O
+NMDA antagonist 18d,5.823908741,Training,O=C1CCc2c(N1)ccc(c2)[C@@H]([C@H](N1CC[C@](CC1)(O)c1cccc(c1)COc1ccccc1)C)O
+GSH-R antagonist (6),5.214670165,Training,COc1cccc2c1CC(CC2)(C(=O)Nc1ccc(cc1)N(CC)CC)N(C(=O)OCC(C)C)C
+CHEMBL4279463,4.769551079,Training,CC1(C)CC(Cc2ccc(-c3ccc(-c4cn[nH]c4)cc3O)nn2)CC(C)(C)N1
+CHEMBL3909266,5.744727495,Training,C[C@H]1C[C@H]2CSC(N)=N[C@@]2(c2cc(NC(=O)c3ccc(C#N)cn3)cs2)CO1
+CHEMBL4534405,4.399999968,Training,CC1(c2ccc(NS(C)(=O)=O)cc2)NC(=O)N(CC(=O)c2ccc(F)cc2F)C1=O
+Opiod receptor agonist (29),4.823908741,Training,CCN(C(=O)c1ccc(cc1)[C@H](c1cccnc1)N1CCN(CC1)Cc1ncsc1)C
+CHEMBL2177909,5.102372909,Training,NC1=N[C@](c2ccnc(C(F)(F)F)c2)(c2ccc(F)c(-c3cncnc3)c2)c2cccc(F)c21
+CHEMBL550455,5.619788758,Training,Cn1cccc1CNC(=O)CC1CCN(Cc2ccn(-c3ccc(C(F)(F)F)cc3)c2)CC1
+N-type Ca channel blocker (24),7.0,Training,Fc1ccc(cc1)C(c1ccc(cc1)F)CCCCCN1CCC(C1)CNC(=O)c1cc(cc(c1)C(F)(F)F)C(F)(F)F
+CSF-1R kinase inhibitor (35),5.075720714,Training,CCOc1cc2ncc(c(c2cc1N1CCN(CC1)C)Nc1cccc(c1F)Cl)C(=O)N
+5-HT receptor antagonist 13,4.899629455,Training,Cc1ccc2c(n1)cccc2N1CCN([C@H](C1)C)CCc1cccc2c1OCC(=O)N2C
+Leukotrien A1 hydrolase inhibitor (10c),5.0,Training,O=C1CCCN1C1CCN(CC1)CCOc1ccc(cc1)Oc1nc2c(s1)cccn2
+CCR5 antagonist (14),5.356547324,Training,[O-][n+]1cc(Cl)c(c(c1)Cl)C(=O)N1CCC(CC1)(C)N1CCC(CC1)N(c1cccnc1)c1ccccc1
+Smoothened antagonist (19),5.026872146,Training,CCN(C1(CCCC1)CNC(=O)N1CCC(CC1)c1onc(n1)c1ccc2c(n1)cccc2)CC
+Histamine receptor H3 antagonist (12f),5.958607315,Training,N#Cc1ccc(cc1)c1cnc2c(c1)sc(n2)N1CCC(CC1)N1CCCCC1
+ROMK channel blocker (4),4.585026652,Training,O=C(N1CCN(CC1)CCc1ccc2c(n1)COC2=O)Cc1ccc(cc1)n1cnnn1
+CHEMBL3775872,6.199998172,Training,Cc1ncoc1-c1nnc(SCCCN2CC3CCN(c4ccccc4OC(F)(F)F)C3C2)n1C
+ABT-279,4.346787486,Training,C#C[C@H]1CC[C@H](N1C(=O)CNC1(C)CCN(CC1)c1nccc(c1)C(=O)O)C#N
+CHEMBL4168028,5.040958608,Training,CCC[C@@H](CCO)Nc1nc(N)nc2cc(F)ccc12
+Factor Xa inhibitor (75),5.37675071,Training,COc1ccc(c(c1)C(=O)Nc1ccc(cn1)Cl)NC(=O)c1ccc(cc1F)C(=N)N(C)C
+CHEMBL4476371,5.300000202,Training,CC1(c2ccc(OC(F)F)cc2)NC(=O)N(CC(=O)c2ccc(F)cc2F)C1=O
+Na(V)1.7 channel blocker (10),4.600326279,Training,O=C(c1ccc(nc1)OCC(F)(F)F)NC1COc2c(C1)c(ccc2)c1cccnc1
+Gly transporter inhibitor 4,5.657577319,Training,CCN1CC2C(C1)C2CN(C(=O)c1ncn(c1)C)Cc1cccc(c1)OC(F)(F)F
+Histamine receptor H3R agonist 14,4.522878745,Training,OCC(=O)N1CCc2c(C1)sc(n2)c1ccc(cc1)OC1CC(C1)N1CCCCC1
+Histamine H3 receptor antagonist (15),6.086186148,Training,O=C(c1ccccc1c1ccc(cc1)OCCCN1CCCCC1)N1CCCCC1
+CHEMBL453894,6.455931956,Training,Cn1c(-c2ccc(OC3CCN(C4CCC4)CC3)cc2)nc2c(C(F)(F)F)cccc2c1=O
+NK3 receptor antagonist (2a),4.48148606,Training,CCC(c1ccccc1)NC(=O)c1c(S(=O)C)c(nc2c1cccc2)c1ccccc1
+CHEMBL3263286,5.508638306,Training,CNC(=O)c1cccc(C2CCN([C@@H]3C[C@H]4OCC[C@@]4(C(=O)N4COc5ccc(C(F)(F)F)cc5C4)C3)CC2)c1
+DA-4886,4.301029996,Training,COc1cc(N)c(cc1C(=O)NCC1CCN(CC1)CCCn1ccnn1)Cl
+Bacterial topoisomerase inhibitor II (8f),4.721246399,Training,COc1ccc2c(c1)n(CCN1CC[C@@H]([C@H](C1)F)NCc1ccc3c(n1)NC(=O)CO3)c(=O)cn2
+CHEMBL58,5.445522954,Training,O=C1c2c(O)ccc(O)c2C(=O)c2c(NCCNCCO)ccc(NCCNCCO)c21
+CHEMBL250877,5.27572413,Training,CN1CCCc2cc(NC(=O)c3ccc(-c4ccc(Cl)cc4)o3)ccc21
+CHEMBL3263282,5.236572006,Training,O=C(N1CCc2ncc(C(F)(F)F)cc2C1)[C@@]12CCO[C@@H]1C[C@@H](N1CCC(c3ccccc3)CC1)C2
+CB1 antagonist (12b),4.522878745,Training,Clc1ccc(cc1)c1cc2C(NC(=O)c3ccccc3N)CC(Oc2nc1c1ccc(cc1Cl)Cl)(C)C
+Linagliptin,4.522878745,Training,CC#CCn1c(nc2c1c(=O)n(Cc1nc(C)c3c(n1)cccc3)c(=O)n2C)N1CCCC(C1)N
+CHEMBL1952144,6.399996913,Training,FC(F)(F)Oc1cccc(-n2nnc3cc(Cl)c(NCC4CCNCC4)nc32)c1
+E4031,7.959,Training,Cc1cccc(CCN2CCC(CC2)C(=O)c2ccc(NS(C)(=O)=O)cc2)n1
+CHEMBL4079561,6.769551079,Training,CCOC(=O)C1=C(CN2CCOCC2)NC(c2nccn2C)=NC1c1ccc(F)cc1Br
+Voacangine,5.647817482,Training,CC[C@H]1C[C@H]2CN3[C@@H]1C(C2)(C(=O)OC)c1[nH]c2c(c1CC3)cc(cc2)OC
+Factor Xa inhibitor 19,5.853871964,Training,OC(=O)CCCN(C(=N)c1ccc(cc1)C(=O)Nc1ccc(cc1C(=O)Nc1ccc(cn1)Cl)Cl)C
+CHEMBL243664,4.48945499,Training,COc1ccc(-c2cc(=O)c3c(O)cc(O)cc3o2)cc1
+Serotonin receptor (5-HT) antagonist (28),6.0,Training,Cc1ccc2c(n1)cccc2N1CCN(CC1)CCc1cccc2c1OCc1n2cnc1C(=O)N1CCCCC1
+CHEMBL3764650,5.548213564,Training,COc1ccccc1N1CCN(CCCCCC(=O)n2c3ccccc3c3ccccc32)CC1.Cl
+KDR kinase inhibitor (3i),5.408935393,Training,N#Cc1cnc(s1)Nc1ncnc(c1)N1CCC(C1)N
+Dopamine (D3) antagonist (10),4.899629455,Training,Cn1c(CCCCN2CC3[C@@](C2)(C3)c2ccc(cc2)C(F)(F)F)nnc1c1ccnnc1
+CB1 antagonist (12l),5.337242168,Training,Clc1ccc(cc1)c1cc2[C@@H](NC(=O)c3n[nH]c4c3cccc4)CC(Oc2nc1c1ccc(cc1Cl)Cl)(C)C
+Na(v) 1.7 inhibitor (2),5.853871964,Training,Cc1cn(c2c1c(ncn2)OC1CCN(CC1)Cc1cscn1)Cc1ccccc1
+NBTI (86),4.775985189,Training,O=C1COc2c(N1)nc(cc2)CNC12CCC(CC1)(OC2)CCc1ccnc2c1ncc(c2)F
+Leukotrien A1 hydrolase inhibitor (2),5.004364805,Training,OCC(=O)NC1CCN(CC1)Cc1ccc(cc1)Oc1nc2c(s1)cccc2
+CHEMBL3699564,5.055517328,Training,Cc1cc2nc(C(C)Cc3ccncc3)n(Cc3ccc(Cl)cc3)c2cc1C
+CHEMBL1834782,4.602059991,Training,CCOC(=O)[C@H]1CC[C@@H](N2CC(NC(=O)CNc3nn(S(C)(=O)=O)c4ccc(C(F)(F)F)cc34)C2)CC1
+CHEMBL4286948,4.795880017,Training,CN(c1ccc(-c2ccc(-n3ccc(N)n3)cc2O)nn1)C1CC(C)(C)NC(C)(C)C1
+CHEMBL238872,4.300000029,Training,O=C(c1ccc(F)cc1F)N1CCN(c2ccc(OCCCN3CCCCCC3)cc2)C(=O)C1.O=CO
+CHEMBL1289399,5.853871964,Training,CN(C)CCCn1ncc2cc(-n3ccc(OCc4ccccc4)cc3=O)ccc21
+CHEMBL3775618,5.700000504,Training,COc1ccccc1N1CCC2CN(CCCSc3nnc(-c4cnccn4)n3C)CC21
+Floroquinolone derivative 36,4.346787486,Training,CCC1(CN)CN(C1)c1c(F)cc2c(c1C)n(cc(c2=O)C(=O)O)C1CC1
+Histamine H3 agonist (rac-5c),6.0,Training,COc1ccc2c(c1)S(=O)(=O)C(C(O2)c1ccc(cc1)OCCCN1CCCC1)C
+CHEMBL1814154,4.643974143,Training,CCc1c(C(=O)NC(C)(C)c2nnnn2C)nn(-c2ccc(Cl)cc2Cl)c1-c1ccc(Br)cc1
+Dopamine agonist (12),5.732828272,Training,O=C1NCc2c1cc(OCCCCN1CCN(CC1)c1cccc3c1cccc3)cc2
+MCHR1 inhibitor (59),4.958607315,Training,COc1ccc(cc1)c1nnc(o1)C(=O)N1CCC(CC1)Oc1ccc(cc1)CN1CCCC1
+Cannabinoid CB2 agonist (22),4.301029996,Training,O=C1CN(C(=O)N1C1CC1)Cc1ccc(cc1)c1cccc(n1)CN1CCCCC1
+PC-1 inhibitor 9,5.0,Training,COc1cc2c(cc1OC)ncnc2N1CCC(CC1)CNS(=O)(=O)N
+CCR2 antagonist 3,4.772113295,Training,O=C(NC1CN(C1)C1CCC(CC1)(O)c1ccccc1)CNc1ncnc2c1cc(cc2)C(F)(F)F
+CHEMBL3967984,5.045757491,Training,C[C@H]1C[C@H]2CSC(N)=N[C@@]2(c2nc(NC(=O)c3ccc(Cl)cn3)cs2)CO1
+Dofetilide analogue (31),8.37675071,Training,CN(CCc1ccc(cc1)Cl)CCOc1ccc(cc1)Cl
+CHEMBL2059316,4.657577319,Training,O=C1COc2ccccc2N1CCCN1CCC(n2c(=O)[nH]c3ncccc32)CC1
+HIP-PHD inhibitor (6z),5.096910013,Training,COc1ncnc(c1)N1C(=O)N(C(=O)C21CCN(CC2)Cc1ncccc1C)c1ccc(cc1)c1csc(c1)C(=O)O
+Kv 1.5 inhibitor (8g),4.119186408,Training,OCC(Cn1c(C#N)c(c2ccccc2)c2c(c1=O)ccc(c2)OC)O
+Adenosine A(2A) receptor antagonist (1f),4.657577319,Training,COc1cccc2c1nc(N)n1c2nc(n1)CN1CCN(C[C@H]1C)c1cccnc1
+mGlu2 agonist (27),6.522878745,Training,N#Cc1c(ccn(c1=O)CC1CC1)N1CCC(CC1)c1cccc(c1)C(F)(F)F
+ICI 118551,5.036212173,Training,CC(NC(C(COc1ccc(c2c1CCC2)C)O)C)C
+BMS-377806,4.096910013,Training,COc1ccnc2c1c(c[nH]2)C(=O)C(=O)N1CCN(CC1C)C(=O)c1ccccc1
+HMR-1556,4.899629455,Training,OC1C(c2cc(OCCCC(F)(F)F)ccc2OC1(C)C)N(S(=O)(=O)C)C
+5-HT3 antagonist 24,6.15490196,Training,O=C(c1cccc2c1nc(o2)C1CC1)NC1CN2CCC1CC2
+FTase inhibitor (34),4.958607315,Training,N#Cc1ccc(cc1)Cn1cncc1CNC1CCN(C1)C(=O)c1ccc[nH]c1=S
+NBI-845,5.744727495,Training,CN[C@@H]1CCN(C1)c1ccc(cn1)n1ncc2c(c1=O)sc(c2)c1ccc(cc1)C(F)(F)F
+CHEMBL4646639,5.619788758,Training,COc1c(S(C)(=O)=O)ccc(O[C@@H](C)C(F)(F)F)c1C(=O)N1CC(c2ccc(C(F)(F)F)cc2)C1
+CCR2 antagonist (5),5.30980392,Training,COC1COCCC1NC1CCC(C1)(C(C)C)C(=O)N1CCN(CC1)c1nccc(n1)C(F)(F)F
+DGAT inhibitor (4c),4.0,Training,OC(=O)[C@]12CC3CC(C2)[C@@H](C(C1)C3)Oc1ccc(cc1)C(=O)NCCNC(=O)c1ccc(cc1)c1ccccc1
+Dopamine (D3) antagonist (32),6.102372909,Training,Fc1ccc(cc1)c1nnc(n1C)CCCCN1CC2[C@@](C1)(C2)c1ccc(cc1)C(F)(F)F
+CHEMBL3794510,5.744727495,Training,O=C1OCc2cc(/C=C/C3CCN(C(=O)Cc4ccc(-n5cnnn5)cc4)CC3)ccc21
+CCR8 antagonist (3),7.045757491,Training,COc1ccccc1Oc1ccccc1CN1CCC2(CC1)CCN(CC2)C(=O)c1ccc(cc1)Cl
+CHEMBL2203848,4.795880017,Training,CNc1cc(Nc2cnc(C#N)c(O[C@@H]3CCNC3)n2)ncc1C(=O)OC
+5-HT antagonist (7g),6.124938737,Training,COc1ccc(cc1)OC1CN(C1)c1c2CCNCCc2nc2n1ncc2
+MCHR1 antagonist (7h),5.619788758,Training,O=c1cc(OCc2ccc(cc2)C(F)(F)F)ccn1c1ccc(cc1)OCCN1CCCC1
+Floroquinolone derivative 23,4.193820026,Training,NCC1CCN(C1)c1ccc2c(c1OC)n(cc(c2=O)C(=O)O)C1CC1
+CHEMBL3586440,5.161150909,Training,Cc1cc(C)nc(N2C[C@H]3CN(C(=O)c4c(C)cccc4-n4nccn4)C[C@H]3C2)n1
+CHEMBL562285,5.272458743,Training,O=C(NC1CCN(Cc2ccn(-c3ccc(C(F)(F)F)cc3)c2)CC1)NC(Cc1cnccn1)c1ccccc1
+Antimalarial agent (28),5.638272164,Training,Fc1ccc(cc1)c1nc2n(c1Nc1ccc(cc1)Cl)CCN(C2)C(=O)C(N)(C)C
+CHEMBL3823962,4.920818754,Training,CNC(=O)CN1CCC(n2nc(C)c(Nc3ncc(Cl)c(-c4cnn5ccccc45)n3)c2C)CC1
+CHEMBL487485,5.823908741,Training,O[C@H]1C[C@H](CN2CCC(c3ccccc3Cl)CC2)CCc2cccnc21
+CHEMBL4093830,5.102372909,Training,Cc1nc(N2CCC3(CCN(C[C@H](O)c4ccc5c(c4C)COC5=O)CC3)C2)ccc1S(C)(=O)=O
+MCH-R1 antagonist 5c,5.283996656,Training,CN(Cc1ccc2c(c1)CC[C@@H](C2)N(C(=O)c1ccc(cn1)c1ccc(cc1)F)C)C
+5-HT3 antagonist 22,6.698970004,Training,COc1ccccc1c1oc2c(n1)c(ccc2)C(=O)NC1CN2CCC1CC2
+NMDA antagonist (20d),5.214670165,Training,O=C(N1CCC(CC1)CNc1ncccn1)OC1Cc2c(C1)cccc2
+Histamine H3 receptor antagonist (liu25),4.774690718,Training,COC(=O)c1noc(c1)c1ccc2c(n1)ccc(c2)CCN1CCCC1C
+mTOR inhibitor 15,4.4225082,Training,COc1ccc(cc1[C@@H](O)C)c1ccc2c(n1)nc(nc2N1CCOC[C@H]1C)N1CCOC[C@H]1C
+CCR5 inhibitor (14e),5.0,Training,O=C(C1CC(C1)(F)F)NCC(c1ccccc1)CCN1C2CCC1CC(C2)n1c(C)nnc1C(C)C
+CHEMBL1760235,7.537602002,Training,COc1ccc([C@H]2CN(CCc3ccc(OC)c(OC)c3)C[C@@H]2CC(=O)N(C)c2cccc(Cl)c2)cc1
+ORL1 antagonist (7d),5.823908741,Training,CCN1CCN(CC1)c1cc2[nH]c(nc2cc1Cl)S[C@]1(C)CC[C@@H](CC1)NC(=O)OC
+MCH-R1 antagonist 5h,5.0,Training,CN(Cc1ccc2c(c1)CC[C@@H](C2)N(C(=O)c1ccc(cc1)c1ccncc1)C)C
+CHEMBL2158775,5.0,Training,COc1ccccc1C[C@@H](C(=O)O)N1CCC(CN2CCC(Oc3ccc(Cl)c(Cl)c3)CC2)CC1
+Renin inhibitor (54),6.013228266,Training,O=C(C1CNCCC1(O)c1ccc(c(c1)F)F)N(C1CC1)Cc1cn(c2c1c(F)ccc2)Cc1ccnc(c1)C
+p38 MAP kinase inhibitor (26),5.22184875,Training,CN(c1nc(c2ccccc2Cl)c2c(n1)N(C(=O)NC2)c1c(Cl)cccc1Cl)C
+CHEMBL1927167,5.522878745,Training,COc1ccc2ncc(F)c(CCN3CC[C@H](NCc4cc5c(cn4)OCCO5)[C@H](O)C3)c2n1
+5-HT6 antagonist (15k),5.48148606,Training,COc1cc(OC(C)C)cc(c1)S(=O)(=O)c1ccc2c(c1)OC1C2CCNC1
+CHEMBL2207656,5.700000504,Training,O=C(NC[C@@H](O)CN1CCC(Oc2ccc(Cl)c(Cl)c2)CC1)c1c[nH]c(=O)c2c(F)cccc12
+CHEMBL3913607,6.719991047,Training,Cc1ncoc1-c1nnc(SCCCN2CC[C@]3(C[C@H]3c3ccc(C(F)(F)F)cc3)C2)n1C
+MCH-R1 antagonist (21),4.853871964,Training,O=C(N1CCN(CC1)C(=O)N1CCCC1)CC1CCN(CC1)Cc1ccn(c1)c1ccc(cc1)C(F)(F)F
+Bacterial topoisomerase inhibitor (9c),3.477555766,Training,O=C1COc2c(N1)nc(cc2)CNC1CCC(CC1)[C@H](Cn1c(=O)cc(c2c1cc(F)cc2)C)N
+CHEMBL2387253,7.508638306,Training,COc1ccccc1N1CCN(CCCCOc2ccc3c(C)cc(=O)oc3c2)CC1
+CHEMBL3634342,5.096910013,Training,C[C@]1(c2cc(NC(=O)c3ccc(C#N)cn3)ccc2F)N=C(N)CO[C@@H]1F
+CHEMBL2023927,4.900000142,Training,CCOc1cc(NC(=O)c2ccccc2F)ccc1-c1nnc(NCCCN2CCCCC2)o1
+NBTI (32c),3.619788758,Training,COc1ccc2c(n1)c(C[C@@H]([C@@H]1CC[C@H](CO1)NCc1nnc3c(c1)OCCO3)O)c(cn2)F
+CHEMBL3093975,5.221342368,Training,CCCCN(CC)CC#CCCc1ccc(Cl)cc1
+HDAC inhibitor (10),4.668572703,Training,O=C(c1ccc(nc1)N1CCC2(CC1)CCNC2)Nc1ccccc1N
+KDR kinase inhibitor 65,5.602059991,Training,CN1CCN(CC1)Cc1ccc2c(c1)Cc1c2[nH]nc1c1csc(c1)C#CCOc1ccc(c(c1)C)C
+MCHR1 antagonist (3b),7.522878745,Training,Clc1ccc2c(c1)c(NC1CCN(CC1)CC=Cc1ccccc1)cc(=O)n2C
+NMDA-NR2B agonist 4c,6.102372909,Training,COc1ccc(cc1)[C@H](C[C@@H]1N(C)CCc2c1cc(OC)c(c2)OC)O
+DW-224a,3.661543506,Training,CO/N=C\1/CN(CC21CNC2)c1nc2c(cc1F)c(=O)c(cn2C1CC1)C(=O)O
+EDDP,4.301,Training,CC=C1C(CC(N1C)C)(C2=CC=CC=C2)C3=CC=CC=C3
+H3-histamine antagonist (19),5.537602002,Training,CC1CCCN1CCc1ccc2c(c1)ccc(n2)c1nccs1
+CHEMBL3237562,5.400000186,Training,Cc1nc(Nc2cc(N[C@@H]3CCCC[C@@H]3N)nnc2C(N)=O)ccc1Cl
+HDAC inhibitor (15c),5.15490196,Training,CC(N1CCN(CC1)Cc1cnc(c(c1)Cl)c1ccc(cc1)C(=O)Nc1ccccc1N)C
+CCR2 antagonist (18),6.522878745,Training,OC1COCCC1NC1CCC(C1)(C(C)C)C(=O)N1CCN(CC1)c1nccc(c1)C(F)(F)F
+Bacterial topoisomerase inhibitor (13),4.308918508,Training,O=C1COc2c(N1)nc(cc2)CNC1CCN(CC1)CCN1C(=O)COc2c1cc(cc2)C(=O)C
+CHEMBL2164372,4.769551079,Training,O=C(NCc1ccc(OC(F)(F)F)cc1)C1c2ccccc2C(=O)N1C[C@@H]1CCCO1
+SNRI (6q),5.040005162,Training,FC(Oc1ccccc1CC(c1ccc(cc1)F)N1CCNCC1)F
+CHEMBL1760245,6.431798276,Training,COc1ccc([C@H]2CN(CCCC3CCOCC3)C[C@@H]2CC(=O)Nc2cccc(Cl)c2)cc1
+Dopamine (D3) antagonist (39),5.400116928,Training,Cn1c(CCCCN2CC3[C@@](C2)(C3)c2ccc(cc2)C(F)(F)F)nnc1C(C)(C)C
+CGRP receptor antagonist (6),4.22184875,Training,O=C(CN1[C@@H](OC2(C1=O)CCCC2)c1cc(F)cc(c1)F)Nc1ccc2c(c1)C[C@]1(C2)C(=O)NC(=O)N1C
+CHEMBL3699565,6.30980392,Training,Cc1cc2nc(CC3CCCNC3)n(Cc3ccc(Cl)cc3)c2cc1C
+Glucorticoid GR antagonist (10),5.301029996,Training,Fc1ccc(cc1)N1N=C[C@H]2[C@@H]1C=C1CCN(C[C@@]1(C2)C(=O)c1ccccn1)S(=O)(=O)c1ccc(cc1)C(F)(F)F
+sst3 antagonist (2),6.823908741,Training,CCCCC1(CCCC)NC(Cc2c1[nH]c1c2cccc1)c1[nH]cc(n1)c1ccccc1
+Opioid receptor antagonist (26),6.0,Training,NC(=O)c1ccnc(c1)O[C@@H]1C[C@@H]2CC[C@H](C1)N2Cc1ccccc1
+Neuronal nicotinic receptor ligand (12e),4.677780705,Training,CN1CC2CC1CN2c1ccc(nn1)c1ccc2c(c1)cc[nH]2
+Kv1.5 inhibitor (7i),4.853871964,Training,OC(C(c1ccccc1)N1CCCCC1)(c1cccnc1)c1cccnc1
+CHEMBL841,7.48148606,Training,CN(C)C(=O)C(CCN1CCC(O)(c2ccc(Cl)cc2)CC1)(c1ccccc1)c1ccccc1
+GPR119 agonist (19),5.0,Training,F[C@H]1CN(CC[C@H]1N(C(=O)Cc1ccc(cc1)n1cnnn1)C)Cc1ccc(cn1)C(F)(F)F
+MCH-R1 antagonist 7f,5.0,Training,Fc1ccc(cc1)c1ccc(cc1)C(=O)N([C@H]1CCc2c(C1)ccc(c2)CN1CCN(CC1)C(=O)C)C
+Histamine H3 agonist (6h),5.193820026,Training,CC1CCN(C1)CCCOc1ccc(cc1)n1c(C)nc2c(c1=O)cccc2
+Desloratadine ,5.2,Training,ClC1=CC2=C(C=C1)C(=C1CCNCC1)C1=C(CC2)C=CC=N1
+Dofetilide analogue (33),8.292429824,Training,CN(CCc1ccc(cc1)C)CCOc1ccc(cc1)C
+5-HT2A ligand (21),5.823908741,Training,N#Cc1cc(F)ccc1C=Cc1ccc(cn1)S(=O)(=O)c1ccccc1F
+H3-histamine antagonist (63),5.292429824,Training,CC1CCCN1CCc1ccc2c(c1)ccc(n2)c1cnc(s1)c1cc(Cl)nc(c1)Cl
+Kv1.5 inhibitor (13d),4.173925197,Training,Cc1nn2c(c1)NC(=C([C@@H]2c1ccc(c(c1)Cl)Cl)C(=O)N1CCC[C@H]1c1onc(c1)C)C
+CHEMBL4483673,6.397940009,Training,C[C@H]1C[C@H]2CSC(N)=N[C@@]2(c2cc(NC(=O)c3ccc(OC(F)F)cn3)ccc2F)CO1
+5-HT receptor antagonist 5,7.0,Training,O=C1COc2c(N1)ccc(c2)CCN1CCN(CC1)c1cccc2c1ccc(n2)C
+CHEMBL2069413,4.800000053,Training,O=C(N[C@@H]1COc2cccc(-c3ccc(CO)nc3)c2C1)c1ccc(OCCOCC(F)(F)F)nc1
+CHEMBL3593771,4.872895202,Training,N#Cc1ccc(N2CCC(Nc3c(C(N)=O)cnc4[nH]ccc34)CC2)nc1
+Histamine H1 receptor antagonist (18b),5.899629455,Training,COCCN1CCC[C@H]1Cn1nc(Cc2ccc(cc2)Cl)c2c(c1=O)ccnc2
+VEGFR-2 inhibitor (29),4.677780705,Training,O=C(n1ccc2c1cc(cc2)Oc1ncnc2c1CNC2)Nc1noc(c1)C(C)(C)C
+CHEMBL3805335,6.739928612,Training,CC(=O)Nc1ccc2c3c(cccc13)C(=O)N(CCCCN1CCC(Nc3nc4ccccc4n3Cc3ccc(F)cc3)CC1)C2=O
+MCH-R1 antagonist 23,5.402304814,Training,O=C(NC1CCN(CC1)Cc1ccn(c1)c1ccc(cc1)C(F)(F)F)NC[C@H]1CCCC[C@H]1O
+CHEMBL1642189,6.292429824,Training,COc1cc(/C=C/c2nc(N)c3c(n2)oc2ccccc23)ccc1-n1cnc(C)c1
+PDE4 inhibitor (14),4.730487056,Training,O=C(c1cn(c2cccc(c2)c2ccncc2)c2c(c1=O)cccn2)NC1CC1
+Histamine receptor H3 antagonist (12o),6.0,Training,COc1ccc(cn1)c1cnc2c(c1)sc(n2)N1CCC(CC1)N1CCCCC1
+S1P receptor agonist (13),4.899629455,Training,OCC(N1CCc2c(C1)ncc(c2C)c1noc(n1)c1ccc(c(c1)C#N)OC(C)C)CO
+Clofilium analogue (76),6.754487332,Training,CCCCCCCN(C/C=C\Cc1ccccc1)CC
+CHEMBL1091782,5.769551079,Training,C[C@@H](c1cscn1)c1c(CCN(C)C)sc2ccccc12
+NMDA antagonist (12),5.017728767,Training,O=C(N1CCC(CC1)Cc1nc2c([nH]1)cccc2)OCc1ccccc1
+CHEMBL476130,5.630784143,Training,CNC(=O)c1c(NCC2CCC3(CCC3)CC2)nc(C#N)nc1OCC1CCNCC1
+CHEMBL2386636,4.698970004,Training,C[C@@H](O)c1nc2cnc3[nH]ccc3c2n1[C@H]1CC[C@H](CCC#N)CC1
+MCHR1 inhibitor (95),4.795880017,Training,COc1ccc(cc1)c1nnc(o1)C(=O)N1CC(C1)Oc1ccc(cc1)CN(CC1(C)COC1)C
+Ketoconazole,5.721,Training,Clc1cc(Cl)ccc1[C@@]1(OC(CO1)COc1ccc(N2CCN(CC2)C(=O)C)cc1)Cn1ccnc1
+CHEMBL401407,5.619788758,Training,CC(C(O)c1ccc2c(c1)COC(=O)N2)N1CCC(O)(c2ccc(F)cc2)CC1
+Mer inhibitor (2),5.494850022,Training,CCCCNc1ncc2c(n1)n(CC1CCC(CC1)N)nc2c1ccc(cc1)S(=O)(=O)NC
+CHEMBL377566,4.714442691,Training,CN(C)C(=O)N1N=C(c2cc(F)ccc2F)C[C@@]1(CCCN)c1ccccc1
+MK-4256,5.4710833,Training,Fc1ccc(cc1)c1c[nH]c(n1)[C@H]1Cc2c3ccccc3[nH]c2[C@@](N1)(c1noc(n1)C)c1cnn(c1)C
+Antibacterial (1),5.920818754,Training,CC(=O)NC1CCN(C1)Cc1ccc(c(c1)Cl)OCc1ccc(cc1)Cl
+5-HT antagonist (15b),5.26760624,Training,Cc1nc(cc(n1)C(=O)NCCCN1CCN(CC1)c1cccc(c1Cl)Cl)C(C)C
+JAK2 inhibitor (6a),4.494850022,Training,COc1nc(nc(c1)Nc1ncc(s1)C)N[C@H](c1ncc(cn1)F)C
+CHEMBL3922156,4.226213555,Training,Cc1c([C@@H]2CN3CCN(C(=O)Cc4ccc(-n5cnnn5)nc4)C[C@@H]3CO2)ccc2c1COC2=O
+5-HT receptor antagonist 18,5.199970641,Training,Fc1cc(N2CCN(CC2)CCCc2cccc3c2OCC(=O)N3C)c2c(c1)nc(cc2)C
+NMDA antagonist 14e,4.522878745,Training,O=C(NC1CCC(CC1)(O)c1ccc(cn1)O)CCc1ccccc1
+CHEMBL223943,5.850780887,Training,CC#Cc1cc(-c2n[nH]c3c2Cc2cc(CN4CCN(C)CC4)ccc2-3)cs1
+Dopamine D3 antagonist (77),5.0,Training,Cc1ccc2c(n1)cccc2c1nnc(n1C)SCCC(N1CCc2c(CC1)c(Br)c1c(c2)nc(o1)C)C
+Lancosamide,3.0,Training,COC[C@H](C(=O)NCc1ccccc1)NC(=O)C
+Leukotrien A1 hydrolase inhibitor (11f),5.080921908,Training,CC(=O)NC1CC2CCC(C1)N2CCc1ccc(cc1)Oc1nc2c(s1)cccn2
+Histone deacylase inhibitor (15g),4.522878745,Training,ONC(=O)C=Cc1ccc2c(c1)CN(C2)C(=O)c1cccnc1
+Histamine receptor (H3) antagonist (19),4.896196279,Training,OCCN1CCC(CC1)N(c1ccc(cc1)Cl)C(=O)NCc1ccc(cc1)F
+Antimalarial drug candidate 7,4.958607315,Training,COc1ccc(cn1)c1cc(cnc1N)c1ccc(cc1)S(=O)(=O)N1CCOCC1
+H3-histamine antagonist (68),5.301029996,Training,CC1CCCN1CCc1ccc2c(c1)ccc(n2)c1cnn(c1C)c1ccccn1
+Desmethylastemizole,9.0,Training,C1CN(CCC1NC2=NC3=CC=CC=C3N2CC4=CC=C(C=C4)F)CCC5=CC=C(C=C5)O
+Na(V)1.7 channel blocker (23),5.102372909,Training,COc1ncc(cn1)c1cccc2c1CC(CO2)NC(=O)c1ccc(nc1)OCC(F)(F)F
+L-691121,8.0,Training,O=C1CC2(CCN(CC2)CCc2ccc3c(c2)non3)Oc2c1cc(cc2)NS(=O)(=O)C
+Na(V)1.7 channel blocker (25),4.801342913,Training,COc1ncc(cn1)c1cccc2c1CC(CO2)NC(=O)c1ccc(nc1)COCC(F)(F)F
+NK1 inhibitor (5c),6.337242168,Training,CC(c1cc(cc(c1)C(F)(F)F)C(F)(F)F)C(=O)N[C@@]1(CCC(CC1)N1CCC(CC1)C)c1ccccc1
+Calcium channel blocker (19),5.688882157,Training,O=C(c1cc(Cl)cc(c1)Cl)NCC1CCN(CC1)CC(=O)C(C)(C)C
+H1-antihistamine (4),6.638272164,Training,CCOCCn1c(nc2c1cccc2)N1CC[C@@H](C1)N(C)C
+CHEMBL392354,4.600000075,Training,O=C(c1ccc(F)cc1F)N1CCN(c2ccc(OC3CCN(C4CCCC4)CC3)cc2)C(=O)C1.O=CO
+CHEMBL3699580,6.187086643,Training,Cc1ccc2nc(CN3CCCC3)n(Cc3ccc(Cl)cc3)c2c1
+Dopamine 3 receptor antagonist (44),5.899629455,Training,COc1ccc(cc1)[C@@]12CN(C[C@H]2C1)CCCSc1nnc(n1C)c1ocnc1C
+CHEMBL4173454,5.050609993,Training,CCC[C@@H](CCO)Nc1nc(N)nc2cccc(F)c12
+Histone deacylase inhibitor (15e),4.522878745,Training,ONC(=O)C=Cc1ccc2c(c1)CN(C2)C(=O)C1CCCCC1
+MCHR1 antagonist (5h),5.0,Training,CN(CCOc1ccc(cc1)n1ccc(cc1=O)OCc1ccccc1)C
+Calcium channel blocker (26g),5.325138859,Training,N#CC1(CCN(CC1)CC1=Cc2ccccc2OC1(C)C)CNC(=O)c1cc(OC)cc(c1)OC
+PDE5 inhibitor 12,6.494850022,Training,CCCOCCn1c2cc(ncc2nc(c1=O)N1CCN(CC1)CC)c1ccc(nc1)OC
+CHEMBL568361,6.27572413,Training,CC(O)(c1ccc(CN2CCC3(CC2)OCc2cc(F)ncc23)cc1)c1ccc(F)c(F)c1
+Histamine H3 receptro agonist (5q),5.102372909,Training,Fc1cccc2c1nc(c1ccc(cc1)OC1CCN(CC1)C1CCC1)n(c2=O)C
+5-HT6/D2 antagonist (10),5.698970004,Training,O=S(=O)(c1cccs1)NCCCN1CCN(CC1)c1nsc2c1cccc2
+Antibacterial (24),4.621602099,Training,Clc1cccc(c1)COc1ccc(cc1C)C(=O)N1CCN(CC1)C(=O)C1CCCO1
+Histamine H3 agonist (5i),5.48148606,Training,Cc1nc2c(Cl)cccc2c(=O)n1c1ccc(cc1)OC1CCN(CC1)C1CCC1
+mChAR agonist (1),5.440093375,Training,CCOC(=O)N1CCC(CC1)(C)CN1CCC2(CC1)CN(c1c2cccn1)S(=O)(=O)C
+Neuronal nicotinic receptor ligand (18c),6.259637311,Training,CN1CC2CC1CN2c1ccc(cn1)c1ccc2c(c1)ccs2
+Triple reuptake inhibitor (7a),3.920818754,Training,Clc1ccc(cc1Cl)N(C1CCNCC1)CS(=O)(=O)C
+CHEMBL1835067,5.400000186,Training,Cc1cccc(Nc2nc(N[C@@H]3COC[C@@H]3N)ncc2C(N)=O)c1
+ROMK channel blocker (9),5.187086643,Training,O=C(N1CCC(CC1)(O)CCc1ccc2c(c1)COC2=O)Cc1ccc(cc1)n1cnnn1
+CHEMBL498260,6.677780705,Training,N#Cc1ccc2cc1Oc1ccc3cccc(c3c1)N1CC[C@@H](NCCc3cncn3C2)C1=O
+Antibacterial (38),4.397940009,Training,OC[C@@H]1OC(=O)N(C1)c1ccc(cn1)c1ccc2c(c1)OC[C@H]1N2C(=O)O[C@H]1CO
+MCHR1 inhibitor (82),4.823908741,Training,COc1ccc(cc1)c1nnc(o1)C(=O)N1CCC(CC1)Oc1ccc(cc1)CN1CCN(CC1)C
+JNJ-10392980,6.0,Training,C1CCN(CC1)CCOc1ccc(cc1)Oc1nc2c(o1)cccc2
+MCHR1 antagonist (23),5.301029996,Training,N#Cc1ccc2c(c1)CC(=CC2=O)C(=O)NC1CCN(CC1)Cc1ccc2c(c1)OCO2
+CHEMBL1173635,5.48148606,Training,CC(C)Oc1ccc(S(C)(=O)=O)cc1C(=O)N1CCN(c2ccc(C#N)cc2F)CC1
+Propafenone analogue (6b),5.460923901,Training,OC(CN1CCC(CC1)c1ccccc1)COc1ccccc1C(=O)CCc1ccccc1
+CHEMBL3099951,6.22184875,Training,O=C1COc2cccc(OC[C@@H](O)CN3CCC4(CC3)Cc3cc(Cl)ccc3O4)c2N1
+Bombesin receptor agonist (14),5.37675071,Training,Fc1ccc(nc1)c1ccc(cc1)C(Cc1ncc([nH]1)CC(C)(C)C)(O)C
+Rufinamide,4.0,Training,Fc1cccc(c1Cn1nnc(c1)C(=O)N)F
+Histamine receptor H3R agonist 32,4.522878745,Training,OC1CCN(CC1)C(=O)c1ccc(cc1)OC1CC(C1)N1CCCCC1
+CHEMBL60889,5.318758763,Training,CCOc1cc(N)c(Cl)cc1C(=O)NCC1CN(Cc2ccc(F)cc2)CCO1
+CCR2 antagonist 16l,4.508638306,Training,O=C(NC1CN(C1)C1CC[C@](CC1)(O)c1nccs1)CNc1nn(c2c1cc(cc2)C(F)(F)F)C(=O)N
+PIM protein kinase inhibitor (25),4.522878745,Training,CCOc1cccc(c1N1CCCC(C1)N)/C=C\1/SC(=O)NC1=O
+Emetine,4.669586227,Training,CC[C@@H]1CN2CCc3c([C@H]2C[C@H]1C[C@@H]1NCCc2c1cc(OC)c(c2)OC)cc(c(c3)OC)OC
+HIP-PHD inhibitor (6pp),4.337242168,Training,COc1ncnc(c1)N1C(=O)N(C(=O)C21CCN(CC2)Cc1ncccc1C)c1ccc(nc1)c1ccc(cc1)C(=O)O
+Fluspirilene,5.630784143,Training,Fc1ccc(cc1)C(c1ccc(cc1)F)CCCN1CCC2(CC1)C(=O)NCN2c1ccccc1
+CHEMBL2158785,4.800000053,Training,Cc1c(OC2CCN(CC3CCN([C@@H](Cc4ccc(F)cc4)C(=O)O)CC3)CC2)ccc(C#N)c1Cl
+CXR3 antagonist (18a),4.200659451,Training,CC1CN(CCN1c1ncc(cc1F)C(F)(F)F)S(=O)(=O)CC12CCC(C2(C)C)CC1=O
+Histamine H3 antagonist (31),4.0,Training,CC(NC(=O)NS(=O)(=O)c1ccc(cc1)OCCCN1CCCC1)C
+MAT2a inhibitor (5a),4.684029655,Training,CN(c1ccc(nc1)/C=C/c1c(F)cccc1Cl)C
+Histamine H3 antagonist (nag13e),5.0,Training,COc1cccc2c1c(=O)n(c(n2)C)c1ccc(cc1)OCCCN1CCCC1
+CHEMBL1095150,5.958607315,Training,Cc1n[nH]cc1C(=O)N[C@@H]1CC(C)(C)Oc2nc(-c3ccc(Cl)cc3Cl)c(-c3ccc(Cl)cc3)cc21
+Calcium channel blocker 6g,5.036212173,Training,OC(CN1CCN(CC1)Cc1ccc(c(c1)Cl)Cl)COc1ccc(cc1)C(F)(F)F
+NBTI (75),6.060480747,Training,N#Cc1cc2nccc(c2nc1C)CCC12CCC(CC1)(CO2)NCc1ccc2c(n1)NC(=O)CO2
+Factor Xa inhibitor 33,6.055517328,Training,N#Cc1cc2ccccc2cc1n1nc(cc1C(=O)Nc1ccc(cc1)C(=N)N1CCCC1)C
+Dopamine D3 antagonist 37,7.508638306,Training,Cc1cc(n(n1)C)c1ccc2c(c1)CCN(CC2)CCCSc1nnc(n1C)c1ccc(cc1)C(F)(F)F
+NPY Y5 antagonist (9f),5.602059991,Training,O=C1OC2(CN1c1ccccn1)CCC(CC2)c1nc2c([nH]1)cc(cc2)OC(F)(F)F
+CHEMBL2024378,4.030584088,Training,NS(=O)(=O)c1ccc(OCCCN2CCCCC2)cc1
+Dopamine D3 antagonist 42,5.899629455,Training,Cc1ccc2c(n1)cccc2c1nnc(n1C)SCCC(N1CCc2c(CC1)ccc(c2)c1cc(nn1C)C)C
+ORL1 antagonist (26),5.920818754,Training,Clc1cnc(c(c1)Cl)n1nc(c(c1c1ccc(nc1)C)C)CNC1CCCC1
+CHEMBL2069422,4.900000142,Training,COc1ncc(-c2cccc3c2C[C@H](NC(=O)c2ccc(OCCC(F)(F)F)nc2)CO3)cn1
+CHEMBL639,7.0,Training,CN1CCCC(n2nc(Cc3ccc(Cl)cc3)c3ccccc3c2=O)CC1
+DPP4 inhibitor (3dd),4.096910013,Training,NCc1c(C)nc2c(c1c1ccc(cc1Cl)Cl)CN(C2=O)CC(=O)NCc1cccnc1
+Calcium channel blocker (29g),4.85917782,Training,COC(=O)C1(CCN(CC1)CC1=Cc2ccccc2OC1(C)C)CNC(=O)c1cc(Cl)cc(c1)Cl
+H3-histamine antagonist (75),5.823908741,Training,CC1CCCN1CCc1ccc2c(c1)ccc(n2)c1c(nn(c1Cl)C)c1ccccc1
+CHEMBL475534,5.0,Training,CCOC(=O)C1=C(C)NC(C)=C(C(=O)OC)C1c1cccc([N+](=O)[O-])c1
+Dihydroorotate dehydrogenase inhibitor (2e),5.552841969,Training,O=C(c1ccc(s1)n1cnc2c1ccc(c2)OC(F)(F)F)NC1CC1
+Glyburide,4.301029996,Training,COc1ccc(cc1C(=O)NCCc1ccc(cc1)S(=O)(=O)NC(=O)NC1CCCCC1)Cl
+Akt 1/2 inhibitor (37),5.0,Training,OCCN1CCN(CC1)c1ccc2c(n1)nc(c(n2)c1ccccc1)c1ccc(cc1)CN1CCC(CC1)c1nnc([nH]1)c1ncccn1
+Leukotrien A1 hydrolase inhibitor (7h),5.0,Training,Fc1cnc2c(c1)sc(n2)Oc1ccc(cc1)CN1CCCCC1
+Sertindole derivative (4),6.237321436,Training,OC(=O)Cc1ccc(cc1)n1cc(c2c1ccc(c2)Cl)C1CCN(CC1)CCN1CCNC1=O
+CHEMBL2158833,4.499999953,Training,O=C(O)c1ccc(CN2CCC(CN3CCC(Oc4ccc(Cl)c(Cl)c4)CC3)CC2)cc1
+CHEMBL4212425,5.0,Training,Cc1cc(-n2cc3c(n2)CN(C(=O)c2cc(C#N)ccc2-c2cccc(F)c2)C3)ccn1
+Sertraline,5.100179498,Training,CN[C@H]1CC[C@H](c2c1cccc2)c1ccc(c(c1)Cl)Cl
+PPARalpha agonist (25),4.586700236,Training,Cc1ccc(cc1)OC(=O)N(Cc1cccc(c1)OCc1nc(oc1C)c1ccc(cc1)C)CC(=O)O
+CHEMBL2021936,4.900000142,Training,O=C(Nc1ccc(-c2nnc(NCCCN3CCN4CCC3CC4)o2)cc1)c1ccccc1F
+Opioid receptor antagonist (25),5.958607315,Training,NC(=O)c1cccc(c1)N[C@@H]1C[C@@H]2CC[C@H](C1)N2Cc1ccccc1
+Delta opiod receptor agonist 3,6.167491087,Training,c1ccc(cc1)C1=CC2(CCNCC2)Oc2c1cccc2
+NPY-5 antagonist (16),6.0,Training,CC(=O)CNC(=O)C1CCC(CC1)c1[nH]cc(n1)c1cccc(c1)Br
+Histone deacylase inhibitor (25b),4.301029996,Training,ONC(=O)/C=C/c1ccc(cc1)CNCCc1c(C)[nH]c2c1cncn2
+CHEMBL493053,5.718966633,Training,CS(=O)(=O)Nc1ccc(OC[C@@H](O)CNCCc2ccc(Cl)c(F)c2)cc1
+CCR2 antagonist (8g),6.0,Training,COC(=O)c1ccc(cc1)C1CCC(CC1)N1CC(C1)NC(=O)CNC(=O)c1cccc(c1)C(F)(F)F
+CHEMBL243860,6.900008766,Training,Cc1cc(-c2ccc3c(c2)CCN(CCCSc2nnc(C4CCC(C)CC4)n2C)CC3)no1
+CHEMBL3409256,5.207608311,Training,NC(=O)c1ccccc1OCCCN1CCN(c2cccc3c2ccn3S(=O)(=O)c2ccccc2)CC1
+Dopamine D3 antagonist (80),5.600326279,Training,Cc1ccc2c(n1)cccc2c1nnc(n1C)SCCCN1CCc2c(CC1)cc1c(c2)sc(n1)C
+Kv1.5 inhibitor (5f),4.124938737,Training,CC(C(C(c1cccnc1)(c1cccnc1)O)N1CCOCC1)C
+NPY Y5 antagonist (9q),5.0,Training,N#Cc1ccc2c(c1)[nH]c(n2)C1CCC2(CC1)OC(=O)N(C2)c1ccccc1
+Dopamine D3 antagonist 23,6.602059991,Training,Cc1onc(c1)c1ccc2c(c1)CCN(CC2)CCCSc1nnc(n1C)c1ccccc1F
+CHEMBL244945,6.799998135,Training,COc1ccc(-c2nnc(SCCCN3CCc4ccc(-c5cc(C)on5)cc4CC3)n2C)cn1
+MCH-R1 antagonist (2d),6.283996656,Training,Fc1ncc2c(c1)CO[C@@]12CCN(CC1)Cc1ccc(cc1)[C@H](c1ccc(c(c1)F)F)O
+CHEMBL3785605,5.823908741,Training,c1ccc2c(c1)CC(CN1CCC3(CCc4ccccc43)CC1)CO2
+ROMK channel blocker (11),5.102372909,Training,O=C(N1CCC(CC1)CCc1ccc2c(c1)COC2=O)Cc1ccc(nc1)n1cnnn1
+5-HT2C agonist (36),4.657577319,Training,Cc1nn2c(n1)c1CCNCCc1nc2Cc1ccccc1
+Ketolide antibiotic 6s,4.173925197,Training,CC[C@H]1OC(=O)[C@@H](C)C(=O)[C@@H](C)[C@@H](O[C@H]2O[C@H](C)C[C@@H]([C@@H]2O)N(C)C)[C@@](C[C@@H](C(=O)[C@H]([C@@H]2[C@@]1(C)OC(=O)N2C1CN(C1)Cc1c(O)cnc2c1nccc2)C)C)(C)OC
+Akt kinase inhibitor 56,4.477555766,Training,Clc1ccc(cc1)C(CS(=O)(=O)N)NC(=O)C1(N)CCCN(C1)c1ncnc2c1cc[nH]2
+Motilide (7b),4.022276395,Training,CCNC(=O)CO[C@H]1[C@H](C)C[C@@](C)(O)[C@H](O[C@@H]2O[C@H](C)C[C@@H]([C@H]2O)N(C(C)C)C)[C@@H](C)[C@H](O[C@@H]2O[C@@H](C)[C@@H]([C@](C2)(C)OC)O)[C@H](C(=O)O[C@@H]([C@@]([C@@H]([C@H]1C)O)(C)O)CC)C
+Histone deacylase inhibitor (15c),4.522878745,Training,ONC(=O)C=Cc1ccc2c(c1)CN(C2)C(=O)C1CC1
+NMDA receptor antagonist (4a),5.723538196,Training,COc1cc(F)ccc1c1cncc(n1)CNCC1CC1
+Prolyl hydrolase inhibitor (6i),4.522878745,Training,COc1ncnc(c1)N1C(=O)N(C(=O)C21CCN(CC2C(=O)O)Cc1ncccc1C)c1ccc(cc1)c1ccccc1
+DPP4 inhibitor (3bb),4.096910013,Training,NCc1c(C)nc2c(c1c1ccc(cc1Cl)Cl)CN(C2=O)CC(=O)N1CCOCC1
+DPP-IV inhibitor (21-22),4.045757491,Training,FC1CCN(C1)C(=O)C(C1CCCCC1)N
+CHEMBL2031980,7.0,Training,COc1c(C(C)(C)C)cc(C(=O)NCC2CCN(CCCCCC(c3ccc(F)cc3)c3ccc(F)cc3)C2)cc1C(C)(C)C
+S1P receptor agonist (14),4.698970004,Training,OCC(N1CCc2c(C1)ccc(c2)c1noc(n1)c1ccc(c(c1)C#N)OC(C)C)CO
+Bacterial topoisomerase inhibitor II (7g),3.931814138,Training,N#Cc1ccc2c(c1)n(CCN1CCC(C(C1)O)NCc1ncc3c(c1)OCCO3)c(=O)cc2
+JMC20081730_24,5.996,Training,CN(C)C[C@@H]1CCN(C1)CC(=O)Nc1cc(nc(n1)-c1ccc(C)o1)-n1nc(C)cc1C
+H3-histamine agonist (8f),4.522878745,Training,Cc1cccc(n1)n1nc(C)c(cc1=O)c1ccc(cc1)OC1CCN(CC1)C1CCC1
+5-HT6/D2 antagonist (54),6.397940009,Training,Fc1ccc2c(c1)onc2C1CCN(CC1)CCCCNS(=O)(=O)c1ccc(c(c1)Cl)Cl
+NMDA antagonist (17d),5.721246399,Training,CC(S(=O)(=O)Nc1ccc2c(c1)[nH]c(n2)Cc1ccc(cc1)Oc1ccccc1)C
+Genz-666984,4.677780705,Training,CCOc1cccc(c1[C@]1(O)C(=Nc2c1cc(Cl)cc2)N)F
+CHEMBL1829615,4.638272164,Training,O=C(CNC(=O)c1cccc(C(F)(F)F)c1)NC1CN([C@H]2CC[C@H](c3ccc(C(=O)O)cc3)CC2)C1
+CCR2 antagonist (4e),4.705093089,Training,OC(=O)c1cccc(c1)C1CCN(CC1)C1CCC(C1)(C(=O)NCc1cc(cc(c1)C(F)(F)F)C(F)(F)F)C(O)(C)C
+CHEMBL1834647,5.346787486,Training,CCO[C@H]1CC[C@@H](N2CC(NC(=O)CNc3n[nH]c4ccc(C(F)(F)F)cc34)C2)CC1
+CHEMBL426009,5.756961951,Training,CN1CCN(Cc2ccc3c(c2)Cc2c(-c4csc(C#CCNc5ccccc5)c4)n[nH]c2-3)CC1
+CHEMBL76,5.602059991,Training,CCN(CC)CCCC(C)Nc1ccnc2cc(Cl)ccc12
+Antipsychotic drug candidate (5g),5.193820026,Training,Cc1cccc(n1)N1CCN(CC1)CCCCCCN1CCN(CC1)c1ccccc1
+FTase inhibitor (83),5.15490196,Training,N#Cc1ccc2cc1Oc1ccc3c(c1)[C@@H](CCC3)N1CC[C@@H](NCc3n(C2)cnc3)C1=O
+CHEMBL3422016,4.769551079,Training,Cc1csc(-c2nnc3n2CCN(C(=O)c2ccc(-c4cccs4)cc2)[C@@H]3C)n1
+MCH-R1 antagonist 4i,4.602059991,Training,OCC(C(=O)N(C)C)N(Cc1ccc2c(c1)CC[C@@H](C2)N1CCN(CC1=O)CCc1ccc(cc1)F)C
+PPARalpha agonist (19),4.420216403,Training,OC(=O)CN(C(=O)Oc1ccc(cc1)C)Cc1cccc(c1)OCc1nc(oc1C)c1ccc(cc1)F
+5-HT6/D2 antagonist (53),6.22184875,Training,Fc1ccc2c(c1)onc2C1CCN(CC1)CCCNS(=O)(=O)c1ccc(c(c1)Cl)Cl
+c-Met kinase inhibitor 28,4.0,Training,CN(CC(=O)N1CCC(CC1)n1ncc(c1)c1cnc(c(c1)c1nc2c(o1)cccc2)N)C
+Calcium channel blocker (5),4.903089987,Training,COC(=O)C(c1ccc(cc1)Br)(C(C)C)CCC(=O)N(CCCc1nc2c([nH]1)cccc2)C
+4-4 difluorobenzydrol,4.004,Training,OC(c1ccc(F)cc1)c1ccc(F)cc1
+Cathepsin S inhibitor 16a,6.26760624,Training,N#Cc1nc(NCC2CCC3(CC2)CCC3)c(c(n1)OCC1CCN(CC1)C(C)C)C(=O)NC
+CCR2 inhibitor (8j),5.602059991,Training,O=C(NC1CN(C1)C1CCC(CC1)c1ccc2c(c1)[nH]cn2)CNC(=O)c1cccc(c1)C(F)(F)F
+CHEMBL439304,7.599980365,Training,O=C(c1ccc(O)cc1OC[C@@H](O)CN1CCC2(CC1)Cc1cc(Cl)ccc1O2)N1C[C@H](O)CO1
+CHEMBL1645462,5.397940009,Training,Cc1c(NC(=O)OC[C@@H]2COCCN2)cn2ncnc(Nc3ccc4c(cnn4Cc4cccc(F)c4)c3)c12
+PDE4 inhibitor (9e),4.49757288,Training,CC(CNC(=O)c1cn(c2cccc(c2)Br)c2c(c1=O)cccn2)C
+Opioid receptor antagonist (36),6.167491087,Training,NC(=O)c1ccc(cc1)O[C@@H]1C[C@@H]2CC[C@H](C1)N2Cc1ccccc1
+CHEMBL3822947,4.638272164,Training,Cc1nn(C2CCN(C(=O)[C@H](C)O)CC2)c(C)c1Nc1ncc(Cl)c(-c2cnn3ccccc23)n1
+CHEMBL4455587,5.251811973,Training,Fc1ccc(-c2nc(N3CCCC3)sc2-c2ccnc(Nc3ccc(N4CCNCC4)cc3)n2)cc1
+Dofetilide derivative (19),5.0,Training,Nc1cc(C#CCOc2ccc(cc2)C)nc(c1)C#CCOc1ccc(cc1)C
+MMP13 inhibitor (26),4.301029996,Training,O=C(c1ccc(cc1)Oc1ccc(cc1)C#CC1(O)CN2CCC1CC2)NCc1ccncn1
+Lamotrigine,3.64,Training,NC1=NC(N)=C(N=N1)C1=C(Cl)C(Cl)=CC=C1
+Topoisomerase inhibitor (5),6.0,Training,COc1cnc2c(c1)n(CCN1CCC(CC1)c1[nH]c3c(n1)cc(cc3)C(F)(F)F)c(=O)cc2
+GSK3 inhibitor (39),5.0,Training,O=C(Nc1n[nH]c2c1cc(c1ccccc1)c(c2)Cl)Nc1ccccc1
+CHEMBL460009,8.327902142,Training,CC(C[C@H](NC(=O)C1CCC1)c1ccccc1)N1CCC(n2cc(-c3ccccc3)[nH]c2=O)CC1
+CHEMBL468307,5.920818754,Training,Cc1ccc(-c2c(C)c(CNC3CCCC3)nn2-c2ncc(Cl)cc2Cl)cn1
+CHEMBL519355,4.468521083,Training,O=C(NC1CC1)c1cn(-c2cccc(-c3cccnc3)c2)c2ncccc2c1=O
+CHEMBL3127708,4.681936665,Training,O=C(C1CC12CCN(C1CCCCC1)CC2)N1CCN(C2CCCCC2)CC1
+CHEMBL4456312,5.27572413,Training,N#Cc1ccc(S(=O)(=O)N2C[C@H](S(=O)(=O)c3ccc(Cl)cc3)[C@](O)(CN)C2)c(Cl)c1
+CHEMBL3609631,5.351639989,Training,COc1cc(-c2cn(C3CCc4ccccc4N(Cc4cccnc4)C3=O)nn2)ccc1-n1cnc(C)c1
+CHEMBL4288103,4.549750892,Training,CN1CCC(c2nc(-c3ccc(F)cc3)c(-c3ccnc(Nc4ccc(N5CCNCC5)cc4)n3)s2)CC1
+Serotonin receptor (5-HT) antagonist (12),5.602059991,Training,Cc1ccc2c(n1)cccc2N1CCN(CC1)CCc1cccc2c1OCc1n2nnc1C
+Topoisomerase inhibitor (12),5.346787486,Training,COc1cnc2c(c1)n(CCN1CCC(CC1)c1[nH]c3c(n1)cc(cc3)C#N)c(=O)cc2
+ROCK-I inhibitor (14A),4.0,Training,O=c1[nH]ccc2c1ccc(c2)OC1CCCNC1
+CHEMBL2012951,4.540607512,Training,Cc1nc2c(OC(F)F)cccc2n1-c1ccc(C(=O)NC2CC2)s1
+Loratadine,5.408935393,Training,CCOC(=O)N1CCC(=C2c3ccc(cc3CCc3c2nccc3)Cl)CC1
+Adenosine A(2A) receptor antagonist (1b),4.619788758,Training,COc1cccc2c1nc(N)n1c2nc(n1)CN1CCN(C[C@H]1C)c1cccc(c1)F
+Akt kinase inhibitor 42,4.477555766,Training,CC(c1ccccn1)NC(=O)C1(N)CCCN(C1)c1ncnc2c1cc[nH]2
+GPR119 agonists (24),5.13076828,Training,C[C@@H]1CN(CCN1c1ncc(cn1)OCc1ccc(cc1F)S(=O)(=O)C)c1onc(n1)C(C)C
+Sulfamethoxazole,2.658,Training,CC1=CC(NS(=O)(=O)C2=CC=C(N)C=C2)=NO1
+CHEMBL2391935,5.920818754,Training,CC(=O)NCCNC(=O)c1ccc(O)cc1OC[C@@H](O)CN1CCC2(CC1)Cc1cc(Cl)ccc1O2
+Allyphenyline,4.777283529,Training,C=CCc1ccccc1OC(C1=NCCN1)C
+Melanocortin-4 receptor agonist (40c),5.0,Training,Clc1ccc(cc1)C1(O)C(C)CN(CC1C)C(=O)C1CN(CC1c1ccc(cc1F)F)C(C)(C)C
+Cathepsin K inhibitor (28),4.0,Training,N#CC1(CC1)NC(=O)[C@@H]1CCCC[C@H]1C(=O)N1CCN(CC1)c1sc2c(n1)C(C)(C)COC2
+CHEMBL195232,4.578396073,Training,CC(=O)N1N=C(c2cc(F)ccc2F)C[C@H]1c1cccc(O)c1
+FLAP inhibitor (14d),4.494850022,Training,O=C1NCN(C1)C(=O)c1ccc(cn1)C1(CCCO1)c1ccc(cc1)OCc1ccccn1
+Papaverine,5.137,Training,COc1ccc(Cc2nccc3cc(OC)c(OC)cc23)cc1OC
+Progesterone receptor agonist (22),5.508638306,Training,CCN1C[C@H](CC1=O)N(c1ccc(c(c1)Cl)C#N)Cc1cc(F)ccc1Cl
+CHEMBL3945735,5.459670525,Training,Cn1ccc(Cn2cc(-c3ccc(Cl)c(C(F)(F)F)c3)cn2)n1
+Aurora B kinase inhibitor (34),4.522878745,Training,OCCN(CCCOc1ccc2c(c1)ncnc2Nc1[nH]nc(c1)CC(=O)Nc1cccc(c1)F)CC
+TRPC blocker (19),4.301029996,Training,CC1CCCN(C1C)C(=O)c1csc(n1)Nc1ccc(cc1F)Cl
+CHEMBL3921834,5.050609993,Training,Cc1c([C@@H]2CN3CCN(C(=O)Cc4ccc(-n5cnnn5)nc4)C[C@H]3CS2)ccc2c1COC2=O
+CHEMBL4088425,4.600326279,Training,COc1ccc(/C=C/C(=O)N2CCN(c3ccc(C(=O)Nc4ccccc4N)cc3)CC2)cc1
+CHEMBL4575948,5.927015255,Training,FC(CCN1CCc2ccccc2CC1)Cc1ccccc1
+CHEMBL377596,4.744727495,Training,O=C([C@@H](O)C1CC1)N1CC(c2cc(F)ccc2F)=C[C@H]1c1cccc(O)c1
+Leukotriene A4 hydrolase inhibitor (27b),5.698970004,Training,C1CCN(CC1)CCc1ccc(cc1)Oc1nc2c(s1)cccc2
+Antimalarial drug candidate 33,4.694648631,Training,O=C(c1ccc(cc1)c1cnc(c(c1)c1ccc(nc1)C(F)(F)F)N)N1CCOCC1
+EGCG,5.222,Training,Oc1cc(O)c2C[C@@H](OC(=O)c3cc(O)c(O)c(O)c3)[C@H](Oc2c1)c1cc(O)c(O)c(O)c1
+CHEMBL4171040,5.100000128,Training,Cc1ccc2[nH]c(C(=O)N[C@H]3Cc4ccccc4[C@@H]3NC(=O)CCN(C)C)cc2c1
+Topisomerase II inhibitor (24i),4.638272164,Training,COc1ccc2c(c1)n(CCN1CCC(CC1)NCc1ncc3c(c1)OCCO3)c(=O)cc2C
+CCR5 antagonist (7),6.173925197,Training,Cc1cccc(c1C(=O)N1CCC(CC1)(C)N1CCC(CC1)N(c1ccccc1)Cc1ccccc1)C
+SNRI (6r),5.119186408,Training,Fc1ccccc1C(N1CCNCC1)Cc1ccccc1OC(F)(F)F
+Dofetilide analogue (43),8.102372909,Training,CN(CCc1ccccc1)CCOc1ccc(cc1)C
+Famotidine,4.301029996,Training,NC(=Nc1scc(n1)CSCC/C(=N\S(=O)(=O)N)/N)N
+CHEMBL499477,6.167491087,Training,Cc1noc(/C(=C/c2cccc(-n3cc(C(=O)Nc4c(Cl)cncc4Cl)c(=O)c4cccnc43)c2)c2ccc(S(C)(=O)=O)cc2)n1
+H3-histamine antagonist (82),5.677780705,Training,CC1CCCN1CCc1ccc2c(c1)ccc(n2)c1ccc2c(c1)nccn2
+Kv1.5 inhibitor (5g),4.823908741,Training,OC(C(N1CCOCC1)Cc1ccccc1)(c1cccnc1)c1cccnc1
+nNOS inhibitor (50),4.560667306,Training,CC(NCCN1CCCc2c1ccc(c2)NC(=N)c1cccs1)C
+Amiodarone,7.155,Training,CCCCC1=C(C(=O)C2=CC(I)=C(OCCN(CC)CC)C(I)=C2)C2=CC=CC=C2O1
+CHEMBL466252,6.420216403,Training,CCN1CCN(c2cc3[nH]c(S[C@]4(C)CC[C@@H](c5nc(C)no5)CC4)nc3cc2Cl)CC1
+Dopamine D3 antagonist 24,6.102372909,Training,Cc1onc(c1)c1ccc2c(c1)CCN(CC2)CCCSc1nnc(n1C)C
+CHEMBL4098260,4.841637508,Training,Cc1c([C@@H](O)CN2CCC3(CC2)CCN(c2ccc(S(C)(=O)=O)cn2)C3)ccc2c1COC2=O
+MCHR1 inhibitor (63),5.48148606,Training,O=C(c1noc(c1)c1ccccc1)N1CCC(CC1)Oc1ccc(cc1)CN1CCCC1
+Akt kinase inhibitor 59,4.096910013,Training,Clc1ccc(cc1)C(NC(=O)C1(N)CCCN(C1)c1ncnc2c1cc[nH]2)CCNS(=O)(=O)C
+MCHR1 antagonist (70),7.795880017,Training,COc1ccc(cc1)C1CN(CC1CCc1[nH]c2c(n1)ccc(c2)Cl)CCc1ccc(c(c1)OC)OC
+Antimalarial drug candidate 35a,5.259637311,Training,O=C(c1ccc(cc1)c1cnc(c(c1)c1ccc(cc1)C(F)(F)F)N)N1CCNCC1
+CHEMBL4094901,4.537602002,Training,Cc1c([C@@H](O)CN2CCC3(CC2)CCN(c2ccc(C(C)(C)O)nc2)C3)ccc2c1COC2=O
+Opiod receptor agonist (16),4.522878745,Training,COCCN1CCN(CC1)[C@@H](c1cccc(c1)NC(=O)C1CC1)c1ccc(cc1)C(=O)N(CC)CC
+CCR5 antagonist (35c),5.251811973,Training,CC[C@H]([C@@H](N1C[C@@H]([C@H](C1)c1cccc(c1)F)CN1CCC(CC1)c1cc(nn1CC)Cc1ccc(cc1)OC(C)(C)C)C(=O)O)C
+Dopamine D3 antagonist (71),4.899629455,Training,Cc1ccc2c(n1)cccc2c1nnc(n1C)SCCN1CCc2c(CC1)c(C)c1c(c2)nc(o1)C
+CCR5 antagonist (42d),4.958607315,Training,COc1cc(ccc1OC)Cc1nn(c(c1)C1CCN(CC1)C[C@H]1CN(C[C@@H]1c1cccc(c1)F)[C@H](C(C)(C)C)C(=O)O)CC
+S1P1 agonist (23b),4.522878745,Training,N#Cc1cc(cc(c1)c1onc(n1)c1ccc2c(c1)cc1n2CCC1CC(=O)O)OC(F)(F)F
+CHEMBL2177916,6.301029996,Training,COc1ccc(C2(c3cccc(-c4cncnc4)c3)N=C(N)c3c(F)cccc32)cc1
+Akt 1/2 inhibitor (16),5.008773924,Training,CN1CCN(CC1)c1ncc2c(n1)nc(c(c2)c1ccccc1)c1ccc(cc1)CN1CCC(CC1)c1nnc([nH]1)c1cc[n+](cc1)[O-]
+CHEMBL2021601,4.552841969,Training,C[C@@H](Oc1ccc(S(C)(=O)=O)cc1C(=O)N1CCN(c2ncc(C(F)(F)F)cc2F)CC1)C(C)(C)C
+MCH-R1 antagonist 4b,5.397940009,Training,Fc1ccc(cc1)CCN1CCN(C(=O)C1)[C@H]1CCc2c(C1)ccc(c2)Cn1cncc1
+CGRP receptor antagonist (7),4.22184875,Training,O=C(CN1C(O[C@](C1=O)(C)C(C)C)c1cccc(c1F)F)Nc1ccc2c(c1)C[C@@]1(C2)C(=O)NC(=O)N1C
+5-HT6/D2 antagonist (19),4.698970004,Training,Clc1ccc2c(c1)sc(c2)S(=O)(=O)NCCCN1CCN(CC1)c1nsc2c1cccc2
+BACE1 inhibitor (15),4.823908741,Training,NC1=N[C@@]2(CO1)c1cc(ccc1Oc1c2cc(nc1F)C1COCC=C1)c1cccnc1F
+CHEMBL188678,4.853871964,Training,O=c1cc(N2CCOCC2)oc2c(-c3cccc4c3sc3ccccc34)cccc12
+NK1 antagonist (10c),5.173925197,Training,Fc1ccc(cc1)C1C(CCC(=O)N(C1C)C)OC(c1cc(cc(c1)C(F)(F)F)C(F)(F)F)C
+Songorine,4.187086643,Training,CCN1CC2(C)CCC(C34C1C(CC23)C12C4CC(=O)C(C1)C(=C)C2O)O
+Na(V)1.7 channel blocker (12),4.600326279,Training,COc1ncc(cc1F)c1cccc2c1CC(CO2)NC(=O)c1ccc(nc1)OCC(F)(F)F
+CHEMBL460217,6.931814138,Training,CC(C[C@H](NC(=O)C1CCC1)c1ccccc1)N1CCC(c2[nH]ncc2-c2ccncc2)CC1
+HDAC inhibitor (32),4.744727495,Training,O=C1NCCC21CCN(CC2)c1ccc(cn1)C(=O)Nc1cc(ccc1N)c1cccs1
+Flunarizine,8.244,Training,Fc1ccc(cc1)C(N1CCN(CC1)C\C=C\c1ccccc1)c1ccc(F)cc1
+CHEMBL2022737,5.700000504,Training,O=C(Nc1ccc(-c2nnc(NCCCCN3CCCCC3)o2)c(Cl)c1)c1ccccc1F
+Delta opiod receptor agonist 22,5.293282218,Training,CCN(C(=O)c1ccc(cc1)[C@@H]1CC2(CCNCC2)Oc2c1cccc2)CC
+Dopamine 3 receptor antagonist (88),6.0,Training,Fc1cc(cc(c1)C(F)(F)F)[C@@]12CN(C[C@H]2C1)CCCSc1nnc(n1C)c1ocnc1C
+Kv 1.5 inhibitor 6,4.522878745,Training,CCc1c(C)[nH]c2c1C(=NOC(=O)Nc1ccccc1)CCC2
+Sibutramine,5.425,Training,CC(C)CC(N(C)C)C1(CCC1)C1=CC=C(Cl)C=C1
+CHEMBL247689,5.795880017,Training,O=C(NC1CCN(Cc2ccc(OCC(F)(F)F)c(F)c2)CC1)c1cc(=O)c2ccc(F)cc2o1
+Sertraline derivative 20,5.521433504,Training,CNCc1ccc(cc1Oc1ccc(c(c1)Cl)Cl)F
+Epoxide hydrolase inhibitor (2d),4.522878745,Training,O=C(N1CCC(CC1)c1onc(n1)c1ccccn1)NC1CC1c1ccccc1
+ICA-069673,4.522878745,Training,Clc1ncc(cn1)NC(=O)c1ccc(c(c1)F)F
+5-HT receptor antagonist 6,5.500312917,Training,O=C1COc2c(N1C)ccc(c2)CCN1CCN(CC1)c1cccc2c1ccc(n2)C
+Factor Xa inhibitor 35,6.27572413,Training,O=C(C(=C(c1cccc(c1)C(=N)N)C)F)Nc1ccc(cc1)c1ccccc1S(=O)(=O)N
+CHEMBL2382287,4.603800653,Training,COc1ccc2nccc([C@@H](O)CC[C@@H]3CCN(C4CC(c5ccccc5)C4)C[C@@H]3C(=O)O)c2c1
+DPP-IV inhibitor (11k),4.522878745,Training,CC#CCn1c(N2CCCC(C2)N)c(c2c1c(=O)n(Cc1nc(C)c3c(n1)cccc3)c(=O)n2C)C#N
+CHEMBL3314429,4.225483034,Training,CN(C)c1ccc(/C=C/c2c(F)cccc2Cl)cn1
+CHEMBL2031965,7.0,Training,COc1c(C(C)(C)C)cc(CN2CCN(CCCCCC(c3ccc(F)cc3)c3ccc(F)cc3)CC2)cc1C(C)(C)C
+H1-antihistamine (21a),5.920818754,Training,CN(CCC1=C([C@H](c2nccs2)C)c2c(C1)cc(cc2)F)C
+CHEMBL395743,6.599997654,Training,Cc1cc(-c2ccc3c(c2)CCN(CCCSc2nnc(-c4cccn4C)n2C)CC3)no1
+GPR119 agonist (36),4.974694135,Training,N#Cc1nc(C)cc(n1)N1CCC(CC1)C1CCN(CC1)c1ncc(nc1)C
+Sertraline derivative 57,5.281498311,Training,CNCc1cc(Cl)ccc1Oc1ccc(c(c1)C)C
+NOP receptor antagonist (30),6.468521083,Training,Oc1ccc2c(c1)CC(NC2)CN1CCC2(CC1)CCc1c2cccc1
+CHEMBL494230,7.638272164,Training,Cc1c(CNC(C)C)nn(-c2ccc(Cl)cc2Cl)c1-c1ccc(Cl)cc1
+CCR8 antagonist (23),4.779891912,Training,Nc1nccc(c1)C(=O)N1CCC2(CC1)CCN(CC2)Cc1cccc2c1OC(O2)(C)C
+h5-HT2A antagonist 23,5.853871964,Training,FC1CCNCC1c1c([nH]c2c1ccc(c2)Cl)c1ccccc1
+CHEMBL4560282,5.844663963,Training,CC(C)Cc1cc(CNC(=O)C2C3CN(Cc4ccccc4)CC32)nn1-c1ccccc1
+Antipsychotic (12k),6.696803943,Training,O=C(NC1CCc2c1cc(CCN1CCN(CC1)c1nsc3c1cccc3)cc2)Cc1ccccc1
+Monoamine reuptake inhibitor (7),6.0,Training,CNCCC(c1cccc2c1cc[nH]2)c1ccccc1
+Ouabain,4.818,Training,CC6OC(OC4CC(O)C3(CO)C2C(O)CC1(C)C(CCC1(O)C2CCC3(O)C4)C5=CC(=O)OC5)C(O)C(O)C6O
+Cocaine,5.357,Training,COC(=O)C1C(CC2CCC1N2C)OC(=O)c3ccccc3
+CHEMBL17423,5.959999286,Training,COc1ccc(C(=O)N2CCN(c3ccc4c(c3)CCC(=O)N4)CC2)cc1OC
+Histamine H3 antagonist (50),4.0,Training,O=C(NS(=O)(=O)c1ccc(cc1)OCCCCN1CCCCC1)Nc1cc(Cl)ccc1Cl
+Etamicastat,3.920818754,Training,NCCc1c[nH]c(=S)n1[C@H]1COc2c(C1)cc(cc2F)F
+erbB2 kinase inhibitor 10,5.0,Training,O=C([C@@H](Oc1cccc2c1c(ncn2)Nc1ccc(c(c1)Cl)OCc1ccccn1)C)N(C)C
+CHEMBL4098143,5.508638306,Training,Cn1nc(N2CCC3(CCN(C[C@H](O)c4ccc(-n5cnnn5)nn4)CC3)C2=O)ccc1=O
+Adenosine A(2A) receptor antagonist (1e),4.602059991,Training,COc1cccc2c1nc(N)n1c2nc(n1)CN1CCN(C[C@H]1C)c1ccccn1
+CHEMBL521509,4.777283529,Training,O=C(NC1CC1)c1cn(-c2cccc(C#Cc3cccnc3)c2)c2ncccc2c1=O
+CHEMBL464804,5.15739076,Training,CC(=O)c1cccc(-c2cccc(-n3cc(C(=O)NC(C)C)c(=O)c4cccnc43)c2)c1
+5-HT receptor antagonist 16,5.300162274,Training,Cc1ccc2c(n1)cccc2N1CCN(CC1)CCCc1cccc2c1OCC(=O)N2C
+Bacterial topoisomerase inhibitor (3),4.0,Training,O=C1COc2c(N1)nc(cc2)CNC1CCN(CC1)CCN1C(=O)COc2c1cc(O)cc2
+NMDA antagonist (7f),6.142667504,Training,Oc1ccc2c(c1)[nH]c(n2)Cc1ccc(cc1)Oc1ccccc1
+Antimalarial agent (3),5.408935393,Training,CCN(Cc1ccc(cc1O)Nc1ccnc2c1ccc(c2)Cl)CC
+CHEMBL1779004,5.66756154,Training,COc1cc(F)ccc1-c1cccc(CNC2CCCC2)c1
+MCHR1 antagonist (4b),6.443697499,Training,Clc1ccc2c(c1)c(NC1CCN(CC1)Cc1ccc3c(c1)OCO3)nc(=O)n2C
+CHEMBL565614,6.552841969,Training,O/N=C(\c1ccc(CN2CCC3(CC2)OCc2cc(F)ncc23)cc1)c1ccc(F)c(F)c1
+MCHR1 antagonist 16f,4.638272164,Training,Fc1ccc2c(c1)oc(cc2=O)C(=O)NC1CCN(CC1)C1CCc2c1ccc(c2)C(=O)NCCN1CCCCC1
+DPP-4 inhibitor (8h),5.742321425,Training,COCc1ccc2c(c1)n(C)c(=O)c1c2nc(n1Cc1ccccc1Cl)N1CCC[C@H](C1)N
+Antihistamine 43,4.459670525,Training,CNC1CN(C1)c1nc(N)nc2c1ncc(c2)CC
+Antitubercular agent (49),4.477555766,Training,COc1ccc(cc1)c1noc(n1)C1=CC2(c3c1cccc3)CCN(CC2)Cc1onc(n1)C
+Na(V)1.7 channel blocker (1),5.200659451,Training,CCCCOc1ccc(cc1)C(=O)NC1COc2c(C1)c(ccc2)N1CCN(CC1)C
+Dompe set (18),5.0,Training,O=C(C(c1ccc(cc1)OS(=O)(=O)C(F)(F)F)(F)C)NS(=O)(=O)C
+CCR2 antagonist 12d,5.207608311,Training,COc1nccc(c1)C1CCC(CC1)N1CC(C1)NC(=O)CNC(=O)c1cccc(c1)C(F)(F)F
+Diacetylmorphine,3.369572125,Training,CC(=O)O[C@H]1C=C[C@@H]2[C@@]34[C@H]1Oc1c4c(C[C@H]2N(CC3)C)ccc1OC(=O)C
+CHEMBL520463,4.048662481,Training,CC(C)(O)c1ccc(C#Cc2cccc(-n3cc(C(=O)NC4CC4)c(=O)c4cccnc43)c2)c[n+]1[O-]
+NMDA antagonist (11),6.958607315,Training,c1ccc(cc1)COc1ccc(cc1)CCNc1ccncc1
+CHEMBL1258006,4.26760624,Training,O=C(N[C@@H]1C2CCN(CC2)[C@H]1Cc1cccnc1)c1cc2ccccc2o1
+Dopamine D3 antagonist 15,6.602059991,Training,Cc1onc(c1)c1ccc2c(c1)CCN(CC2)CCCSc1nnc(n1C)c1ccccn1
+Histamine H3 antagonist (35),4.0,Training,O=C(NS(=O)(=O)c1ccc(cc1)OCCCN1CCCC1)Nc1ccc(cc1)C(F)(F)F
+CHEMBL223219,5.469800302,Training,CN1CCN(Cc2ccc3c(c2)Cc2c(-c4csc(C#CCOc5cccnc5)c4)n[nH]c2-3)CC1
+Bepridil,7.585,Training,CC(C)COCC(CN(CC1=CC=CC=C1)C1=CC=CC=C1)N1CCCC1
+Histamine H3 antagonist (36i),4.200659451,Training,Fc1ccc(c(c1)F)C(=O)N1CCN(C(=O)C1)c1ccc(cc1)OC1CCN(CC1)C(C)C
+Somatostatin receptor antagonist 58,6.366531544,Training,CCOc1cc(CN2CCC(CC2)Nc2nc3c(o2)ccc(c3)C(=O)N)cc(c1F)OCC
+PPARalpha agonist (17),5.13667714,Training,OC(=O)CN(C(=O)Oc1ccc(cc1)C)Cc1cccc(c1)OCc1nc(oc1C)c1cccc(c1)Cl
+CHEMBL1834633,5.022276395,Training,NC(=O)Cc1ccc([C@H]2CC[C@@H](N3CC(NC(=O)CNc4n[nH]c5ccc(C(F)(F)F)cc45)C3)CC2)cc1
+CHEMBL485620,4.300162274,Training,CC(C)(O)c1ccc(-c2cccc(-n3cc(C(=O)NC4CC4)c(=O)c4cccnc43)c2)c[n+]1[O-]
+PDE4 inhibitor (16),4.866461092,Training,O=C(c1cn(c2cccc(c2)c2ccc(nc2)S(=O)(=O)C)c2c(c1=O)cccn2)NC1CC1
+Floroquinolone derivative 20,3.823908741,Training,N#CCC(C1CCN(C1)c1c(F)cc2c(c1OC)n(cc(c2=O)C(=O)O)C1CC1)N
+CHEMBL3822943,5.193820026,Training,CCOc1nn(C2CCN(C(C)=O)CC2)cc1Nc1ncc(Cl)c(-c2cnn3ccccc23)n1
+Cannabinoid agonist (50),7.22184875,Training,O=C(C1CC1c1ccc(cc1)C(F)(F)F)N1CCN(CC1)S(=O)(=O)c1cc(cc(c1)C(F)(F)F)C(C(F)(F)F)O
+CHEMBL1951914,4.619788758,Training,CCN(C(=O)Cc1ccc(S(C)(=O)=O)cc1)C1CCN(CC[C@@H](c2cc(F)cc(F)c2)C2CCN(S(C)(=O)=O)CC2)CC1
+GHSR agonist (3h),5.0,Training,CC1CN(CCN1C(=O)c1ccc2c(c1)[nH]cc2)C(=O)c1ccc(cc1)c1ccccc1F
+CHEMBL1922933,5.431798276,Training,CCCCC[C@@H](Cc1ccc(C(=O)NCCC(=O)O)cc1)C(=O)c1cc2cc(Cl)ccc2n1-c1cccc(C(F)(F)F)c1
+Prolyl hydrolase inhibitor (6l),5.15490196,Training,COc1ncnc(c1)N1C(=O)N(C(=O)C21CCN(CC2)Cc1ncccc1C)c1ccc(cc1)c1cccc(c1)C(=O)O
+Sertindole derivative (9),5.0,Training,Fc1ccc(cc1)n1cc(c2c1ccc(c2)Cl)C(C)C
+nNOS inhibitor (1),5.327902142,Training,CN1CCC[C@H]1CCN1CCCc2c1ccc(c2)NC(=N)c1cccs1
+MCHR1 antagonist (6),4.15490196,Training,COc1cc(ccc1OCCN1CCCC1=O)n1cnc2c(c1=O)sc(c2)c1ccc(cc1)Cl
+NNRTI (12),4.0,Training,N#Cc1cc(C)cc(c1)Oc1c(CC)[nH]nc1CC
+Somatostatin receptor antagonist 16,7.0,Training,CCOc1cc(ccc1OC)CN1CCC(CC1)Nc1nc2c(o1)cccc2
+Dopamine (D3) antagonist (7),6.200659451,Training,Cn1c(nnc1C(CCCN1CC2[C@@](C1)(C2)c1ccc(cc1)C(F)(F)F)(C)C)c1ccccc1
+CHEMBL2380447,5.096910013,Training,COc1cccc(-c2cccc(C3(C)COCC(N)=N3)c2)c1
+Dompe set (10),5.0,Training,CC(c1ccc(cc1)OS(=O)(=O)C(F)(F)F)C(=O)NCCN1CCCC1
+GHSr-A1 antagonist (22),4.866461092,Training,COc1ccc2c(n1)c(ccc2)Oc1ccc2c(n1)c(=O)n(c(n2)C)CC1CCCN(C1)C(C)C
+CHEMBL1089343,4.559090918,Training,Cc1[nH]c2ccccc2c1C1CCCN(Cc2ccc(/C=C/C(=O)NO)cc2)C1
+Histamine receptor H3R agonist 18,5.431798276,Training,O=C(N1CCc2c(C1)sc(n2)c1ccc(cc1)OC1CC(C1)N1CCCCC1)N1CCOCC1
+Histamine H3 antagonist (37e),5.031517051,Training,N#Cc1ccc(cc1)C(=O)N1CCN(C(=O)C1)c1ccc(cc1)OC1CCN(CC1)C1CCC1
+GPR119 agonists (18),4.522878745,Training,C[C@@H]1CN(CCN1c1ncc(cn1)OCc1ccc(cc1F)CS(=O)(=N)C)c1onc(n1)C(F)(F)F
+Dopamine (D3) antagonist (40),6.0,Training,Cn1c(CCCCCN2CC3[C@@](C2)(C3)c2ccc(cc2)C(F)(F)F)nnc1c1ccccc1
+Floroquinolone derivative 27,3.823908741,Training,N#CCC(C1CCN(C1)c1ccc2c(c1OC)n(cc(c2=O)C(=O)O)C1CC1)N
+TRV1 antagonist (8f),5.301029996,Training,OC1CCCC(C1)NC(=O)c1noc(c1CNCC1CC1)c1ccc(cc1)C(F)(F)F
+Clofilium analogue (26),6.623423043,Training,CCCCCCCN(CC#CC(c1ccccc1)c1ccccc1)CC
+p38alpha mitogen-activated protein kinase (3f),4.443697499,Training,Cc1ccc(cc1c1cc2cnn(c2n(c1=O)C)c1c(F)cccc1F)C(=O)NC1CC1
+CHEMBL3775810,7.0,Training,Cn1c(SCCCN2CC3CCN(c4ccc(C(F)(F)F)cc4)C3C2)nnc1-c1ccncn1
+CHEMBL3805396,5.197910742,Training,O=c1ccc(OCCCN2CCCCC2)nn1-c1ccc(Cl)c(Cl)c1
+CHEMBL3577939,5.568636236,Training,CC(C)CC[C@@H]1C[C@H](N(C)C(C)C)CC[C@@H]1NC(=O)CNC(=O)c1cccc(C(F)(F)F)c1
+CCR8 antagonist (11),6.346787486,Training,O=C(c1ccncc1)N1CCC2(CC1)CCN(CC2)Cc1cccc(c1)Oc1ccccc1
+CHEMBL4207309,4.602059991,Training,CCc1nn2c(C)cc(C)nc2c1Cc1ccc(/C=C/CN2CCNCC2=O)cc1
+CHEMBL3422237,5.795880017,Training,Cc1cc([C@H]2C[C@H]3CSC(N)=N[C@@]3(c3ccc(F)cc3F)CO2)on1
+MCHR1 antagonist (59),7.180456064,Training,COc1ccc(cc1)C1CN(CC1CC(=O)Nc1cccc(c1)Cl)CCc1ccc(c(c1)OC)OC
+CHEMBL564501,5.761953897,Training,O=C(NC1CCN(Cc2ccn(-c3ccc(C(F)(F)F)cc3)c2)CC1)N1CCCC1Cc1cccnc1
+MAP kinase inhibitor (22),4.698970004,Training,Fc1ccc(c(c1)F)c1cccc2n1ccc(=O)c2c1cc(ccc1F)c1ocnn1
+CHEMBL1813049,5.387216143,Training,CC(=O)Nc1cccc(Nc2ncnc(N3CCC(Oc4ccc(C(F)(F)F)cc4)CC3)n2)c1C
+H1-antihistamine (11g),4.924453039,Training,CN(CCC1=C(Cc2cnccn2)c2c(C1)cc(cc2)C)C
+NMDA antagonist 14d,4.522878745,Training,O=C(NC1CCC(CC1)(O)c1ccc(c(c1)F)O)CCc1ccccc1
+sstr3 antagonist (8),5.531062194,Training,CC(c1c[nH]c(n1)C1NC(C2CCOCC2)c2c(C1)c1ccccc1[nH]2)(C)C
+CHEMBL3221123,4.087777943,Training,CCNC(=O)Nc1cccc(CNc2cc(C(F)(F)F)cc3ncc(N4CCN(C)CC4)cc23)c1
+Antihistamine 27,5.610833916,Training,CNC1CN(C1)c1nc(N)nc2c1ccc(c2)CC
+Sertraline derivative 4,5.254144805,Training,CNCc1cc(F)ccc1Oc1ccc(c(c1)Cl)Cl
+Tyrosine kinase inhibitor (29),4.795880017,Training,NCC(=O)N1CCN(CC1)c1ccc(c(c1)OC)Nc1ncc(c(n1)c1cnc2n1cccc2)Cl
+MCHR1 antagonist 42,5.251811973,Training,Fc1ccc2c(c1)oc(cc2=O)C(=O)NC1CCN(CC1)Cc1ccc2c(c1)OC(O2)(F)F
+FLAP inhibitor (15b),4.494850022,Training,Nc1cnc(cn1)COc1ccc(cc1)C1(CCCO1)c1ccc(nc1)C(=O)NCC(O)(C)C
+NK1 antagonist (8c),5.522878745,Training,O=C1CN(CCN1c1ccccc1Cl)C1CCC(CC1)(c1ccccc1)N1CCC(C1=O)(C)c1cc(cc(c1)C(F)(F)F)C(F)(F)F
+DPP-4 inhibitor (26),4.408935393,Training,FC1CCN(C1)C(=O)C(C(C1CCC(CC1)N(C(=O)C1CC1)C)C)N
+Dronedarone,7.228,Training,CCCCN(CCCC)CCCOC1=CC=C(C=C1)C(=O)C1=C(CCCC)OC2=C1C=C(NS(C)(=O)=O)C=C2
+CHEMBL4208552,5.408935393,Training,CC1=C[C@@](CF)(c2cc(NC(=O)c3ccc(C#N)cn3)ccc2F)N=C(N)O1
+KDR kinase inhibitor 88,5.0,Training,COCCOCC#Cc1scc(c1)c1n[nH]c2c1Cc1c2cc(cc1)CN1CCN(CC1)C
+MCH-R1 antagonist 22,5.134896025,Training,O=C(NC1CCN(CC1)Cc1ccn(c1)c1ccc(cc1)C(F)(F)F)NC[C@@H]1CCCC[C@H]1O
+HSD inhibitor (8e),4.0,Training,O=C(C1SCCN1S(=O)(=O)c1ccc(cc1)C)NC1C2CC3CC1CC(C2)(C3)C(=O)N
+CHEMBL1779008,5.175874166,Training,COc1cc(F)ccc1-c1cncc(CNC(C)C)c1
+Triazolam,4.300162274,Training,Clc1ccc2c(c1)C(=NCc1n2c(C)nn1)c1ccccc1Cl
+GlyT1 inhibitor (46),5.161150909,Training,Fc1cc(ccc1N1CCN(CC1)C(=O)c1cc(ccc1OC(C(F)(F)F)C)S(=O)(=O)C)C(F)(F)F
+KDR kinase inhibitor 61,6.346787486,Training,CN1CCN(CC1)Cc1ccc2c(c1)Cc1c2[nH]nc1c1csc(c1)C#CCCOc1ccccc1
+VEGFR-2 inhibitor (28),5.244125144,Training,O=C(n1ccc2c1ncc(c2)Oc1ncnc2c1CNC2)Nc1noc(c1)C(C)(C)C
+CHEMBL3792966,4.48148606,Training,Cc1c(CCN2CCN(C(=O)Cc3ccc(-n4cnnn4)cn3)CC2)ccc2c1COC2=O
+p38 MAP kinase inhibitor (33),5.0,Training,CN(CCOc1nc2c(c(n1)c1ccccc1Cl)CNC(=O)N2c1c(Cl)cccc1Cl)C
+CHEMBL4633241,5.318758763,Training,COc1cc(-c2cncc(-c3ccc(C4CCN(C)CC4)cc3)c2C)cc(OC)c1OC
+CHEMBL2017593,5.251811973,Training,Cc1nc(N2CCC(O)(C3CC3)CC2)nc2ccc(NC(=O)/C=C/c3ccc(Cl)cc3)cc12
+MCH-R1 antagonist (2f),7.769551079,Training,Fc1ncc2c(c1)COC12CCN(CC1)Cc1ccc(cc1)C(=O)c1ccc(c(c1)F)F
+Antimalarial drug candidate 4,4.958607315,Training,COc1ccc(cn1)c1cc(cnc1N)c1ccc(cc1)S(=O)(=O)NC
+HDAC inhibitor (10c),4.397940009,Training,ONC(=O)CCCCCCC(=O)Nc1ccc2c(c1)c(ncc2)Nc1ccc(cc1)C
+CHEMBL1095158,5.27572413,Training,Cc1c[nH]nc1C(=O)N[C@@H]1CC(C)(C)Oc2nc(-c3ccc(Cl)cc3Cl)c(-c3ccc(Cl)cc3)cc21
+CHEMBL3609625,5.04769199,Training,COc1cc(-c2cn(C3CCc4ccccc4N(CC(F)F)C3=O)nn2)ccc1-n1cnc(C)c1
+CHEMBL4169550,5.283996656,Training,O=C(NC[C@H]1[C@@H]2CN(C(=O)OCc3cc(C(F)(F)F)cc(C(F)(F)F)c3)C[C@H]12)c1ccc2[nH]c(=O)oc2c1
+CHEMBL1779016,4.730487056,Training,COc1cc(F)ccc1-c1cncc(CNC(=O)C2CCC2)c1
+SNRI (6j),5.068033885,Training,COc1cccc(c1CC(c1ccccc1)N1CCNCC1)F
+W-7,5.455931956,Training,NCCCCCCNS(=O)(=O)c1cccc2c1cccc2Cl
+Serotonin receptor (5-HT) antagonist (13),6.301029996,Training,Cc1ccc2c(n1)cccc2N1CCN(CC1)CCc1cccc2c1OCc1n2nnn1
+NMDA antagonist (17c),6.397940009,Training,CCCS(=O)(=O)Nc1ccc2c(c1)[nH]c(n2)Cc1ccc(cc1)Oc1ccccc1
+Adenosine A2A antagonist (28),6.552841969,Training,O=C(Nc1nc(nc(c1)n1nc(cc1C)C)c1ccc(o1)C)COc1ccccc1CCN1CCOCC1
+Dopamine (D3) antagonist (28),6.494850022,Training,COc1ccc(cc1)c1nnc(n1C)CCCCN1CC2[C@@](C1)(C2)c1ccc(cc1)C(F)(F)F
+Histamine H3 receptor antagonist (40),5.055517328,Training,O=C1N(CCN2CCCC2)CCc2c1ccc(c2)c1ccc(cc1)C(=O)N1CCCC1
+N-type Ca channel blocker (3),7.0,Training,Fc1ccc(cc1)C(c1ccc(cc1)F)CCCCCN1CCN(CC1)Cc1cc(c(c(c1)C(C)(C)C)O)C(C)(C)C
+KDR kinase inhibitor (3k),5.522878745,Training,N#Cc1cnc(s1)Nc1ncnc(c1)N1CCNCCC1
+Histamine H3 antagonist (20i),4.795880017,Training,Fc1ccc(c(c1)F)C(=O)N1CCN(C(=O)C1)c1ccc(cc1)OCCCN1CCCC1
+"CB1 receptor agonist (13g, enantiomer 1)",6.420216403,Training,OCCC(=O)NC1CC(C)(C)Oc2c1cc(c1ccc(cc1)Cl)c(n2)c1ccc(cc1Cl)Cl
+CCR5 antagonist (6i),4.522878745,Training,O=C1N(C[C@H](N1C1CCN(CC1)Cc1ccc(nc1)Sc1ccc(cc1)C(=O)O)c1ccccc1)C1CCOCC1
+Dopamine (D3) antagonist (8),5.899629455,Training,Cn1c(nnc1C(CCCN1CC2[C@@](C1)(C2)c1ccc(cc1)C(F)(F)F)(F)F)c1ccccc1
+CHEMBL494462,5.102372909,Training,CCN(CC)C(=O)c1ccc(C2=CC3(CCNCC3)Oc3ccccc32)cc1
+Akt kinase inhibitor 62,4.236572006,Training,OCCCC(c1ccc(cc1)Cl)NC(=O)C1(N)CCCN(C1)c1ncnc2c1cc[nH]2
+Histamine H1 receptor antagonist (28),5.600326279,Training,CN1CCC[C@H]1Cn1nc(Cc2ccc(cc2)Cl)c2c(c1=O)nccc2
+sstr3 antagonist (9a),5.793174124,Training,CCOC(=O)c1ccc(nc1)[C@@]1(N[C@H](Cc2c1[nH]c1c2cccc1)c1[nH]cc(n1)c1ccc(cc1)F)c1cnn(c1)C
+MCH-R1 antagonist (32),4.500312917,Training,CCCCC(c1ccc(=O)[nH]c1)NC(=O)CC1CCN(CC1)Cc1ccn(c1)c1ccc(cc1)C(F)(F)F
+CHEMBL3794155,5.031517051,Training,O=C1OCc2cc(CCN3CCN(C(=O)Cc4ccc(-n5cnnn5)nc4)CC3)ccc21
+Triple reuptake inhibitor (21b),5.363512104,Training,CCN1CC2[C@@](C1)(CCCC2)c1ccc(c(c1)Cl)Cl
+Delta opiod receptor agonist 27,5.460923901,Training,CCN(C(=O)c1scc(c1)C1=CC2(CCNCC2)Oc2c1cccc2)CC
+CCR2 antagonist 16f,4.619788758,Training,O=C(NC1CN(C1)C1CC[C@](CC1)(O)c1cccnc1)CNc1nn(c2c1cc(cc2)C(F)(F)F)C
+S-Ropivacaine,4.553,Training,CCCN1CCCC[C@@H]1C(=O)Nc1c(C)cccc1C
+Opioid receptor antagonist (6q),5.180456064,Training,NC(=O)c1cccc(c1)OC1CC2CCC(C1)N2Cc1ccc(cc1)CS(=O)(=O)C
+CHEMBL2409181,4.958607315,Training,CC(=O)Nc1cc(Nc2cc(NC3CCC3)n3ncc(C#N)c3n2)ccc1C
+CHEMBL1829621,5.207608311,Training,COc1cc([C@H]2CC[C@H](N3CC(NC(=O)CNC(=O)c4cccc(C(F)(F)F)c4)C3)CC2)ccn1
+MCH-R1 antagonist 4f,4.886056648,Training,Fc1ccc(cc1)CCN1CCN(C(=O)C1)[C@H]1CCc2c(C1)ccc(c2)CN1CCN(CC1)S(=O)(=O)C
+Histamine H3 agonist (2f),5.0,Training,Cc1nc2ccccc2c(=O)n1c1ccc(cc1)OC1CCN(CC1)C1CCC1
+CCR5 antagonist (39b),5.420216403,Training,CC[C@@H]([C@@H](N1C[C@@H]([C@H](C1)c1cccc(c1)F)CN1CCC(CC1)c1cc(nn1CC)Cc1ccc(cc1)OCC(F)(F)F)C(=O)O)C
+BMCL_03_13_1829-1835_5,4.125,Training,OC(=O)c1ccc(cc1)-n1cc(C2CCN(CC2)CCN2CCNC2=O)c2cc(Cl)ccc12
+GPR119 agonist (12),5.187086643,Training,O=C(N(C1CCN(CC1)Cc1ccc(cc1)c1noc(n1)C)C)Cc1ccc(cc1)n1cnnn1
+Leukotriene A4 hydrolase inhibitor (11k),5.744727495,Training,O=C1CCCCN1C1CCN(CC1)CCOc1ccc(cc1)Oc1nc2c(s1)cccc2
+CHEMBL243900,6.499996932,Training,Cc1cc(-c2ccc3c(c2)CCN(CCCSc2nnc(C(F)(F)F)n2C)CC3)no1
+NK3 antagonist (8c),6.494850022,Training,COC(=O)N(c1ccccc1)NC(=O)c1c(CN2CCN(CC2)C)c(nc2c1cccc2)c1ccccc1
+CHEMBL2424933,3.68613278,Training,O=c1cnc2ccc(F)c3c2n1C[C@@]3(O)CN1CCC(NCc2cc3c(cn2)OCCO3)CC1
+CHEMBL513585,7.065501549,Training,Cc1ccccc1C1CCN(C[C@@H]2CCc3c(C)cccc3[C@@H](O)C2)CC1
+KDR kinase inhibitor 66,5.469800302,Training,CN1CCN(CC1)Cc1ccc2c(c1)Cc1c2[nH]nc1c1csc(c1)C#CCOc1cccnc1
+CHEMBL471299,4.769551079,Training,Cc1nn(-c2c(Cl)cccc2NS(C)(=O)=O)cc1CN1CCC2(CC1)OCc1ccccc12
+Calcium channel blocker (26d),5.322393047,Training,N#CC1(CCN(CC1)Cc1ccccc1C(F)(F)F)CNC(=O)c1cc(OC)cc(c1)OC
+Tyrosine kinase inhibitor (18),5.337242168,Training,COc1cc(ccc1Nc1ncc(c(n1)c1cnc2n1cccc2)Cl)N1CCNCC1
+Adenosine A(2A) receptor antagonist (2e),4.619788758,Training,COc1cccc2c1nc(N)n1c2nc(n1)CN1CCN(C[C@H]1C)c1nsnc1Cl
+Histamine receptor H3R agonist 33,4.522878745,Training,CC(N1CCN(CC1)C(=O)c1ccc(cc1)OC1CC(C1)N1CCCCC1)C
+CHEMBL2440387,3.378460227,Training,COc1ccc2c(c1)c(/C=N/NS(=O)(=O)c1ccc(C)cc1)cn2CC(=O)Nc1ccc(Cl)cc1
+DPP-4 inhibitor (25),4.045757491,Training,FC1CCN(C1)C(=O)C(C(C1CCC(CC1)N(C(=O)C)C)C)N
+CHEMBL2326691,5.0,Training,CN1CCCCC(c2ccc(Cl)c(Cl)c2)C1
+Factor Xa inhibitor 13,7.769551079,Training,CCOC(=O)C1CCN(CC1)C(=N)c1ccc(cc1)C(=O)Nc1ccc(cc1C(=O)Nc1ccc(cn1)Cl)Cl
+CHEMBL2207280,5.899998417,Training,O=C(NC[C@@H](O)CN1CCC(Oc2ccc(Cl)c(Cl)c2)CC1)c1c[nH]c(=O)c2ccc(F)cc12
+CCR5 inhibitor (3),5.721246399,Training,CONC(=O)N(C1CCN(CC1)[C@@H](CCNC(=O)c1c(C)cc(nc1Cl)Cl)C)Cc1cscc1
+CHEMBL2180033,4.906578315,Training,CC1=NC(c2cccc(-c3cncc(Cl)c3)c2)(C2CC2)N=C1N
+CCR2 (48),5.0,Training,O=C(NC1CCN(C1)CCN1CCN(CC1)C(=O)c1ccccc1F)CNC(=O)c1cccc(c1)C(F)(F)F
+NMDA receptor antagonist (6b),5.66756154,Training,COc1cc(F)ccc1c1cccc(c1)CNC1CCCC1
+Histamine H3 agonist (5q),5.0,Training,Cc1nc2ncccc2c(=O)n1c1ccc(cc1)OC1CCN(CC1)C1CCC1
+CHEMBL3099950,6.397940009,Training,NC(=O)Nc1ccc(F)cc1OC[C@@H](O)CN1CCC2(CC1)Cc1cc(Cl)ccc1O2
+erbB2 kinase inhibitor 8,5.0,Training,O=C([C@H](Oc1cccc2c1c(ncn2)Nc1ccc(c(c1)Cl)OCc1ccccn1)C)N1CCOCC1
+p38 MAP kinase inhibitor (20),5.045757491,Training,Clc1ccccc1c1nc(nc2c1CNC(=O)N2c1c(Cl)cccc1Cl)S(=O)(=O)C
+H3-histamine antagonist (71),5.346787486,Training,CC1CCCN1CCc1ccc2c(c1)ccc(n2)c1cnn(c1C)c1ccc(nn1)N(C)C
+Fluoroquinolone C4,3.096910013,Training,Fc1cc2c(cc1N1CCNCC1)n(cc(c2=O)C(=O)O)c1ccccc1F
+CCR2 antagonist 12g,5.0,Training,O=C(NC1CN(C1)C1CCC(CC1)c1ccc(cn1)O)CNC(=O)c1cccc(c1)C(F)(F)F
+CHEMBL3913540,5.920818754,Training,C[C@@H]1C[C@H](N)CN(c2ccncc2Nc2ncc3ccc(-c4ncccc4F)nn23)C1
+CHEMBL4080659,4.823908741,Training,NC(CF)(CF)c1nc(-c2ccc(OC(F)(F)F)cc2)c[nH]1
+CHEMBL2164391,4.853871964,Training,O=C(NCc1ccc(CC(F)(F)F)cc1)C1c2ccccc2C(=O)N1CCc1ccccn1
+NMDA receptor antagonist (6e),5.661543506,Training,COc1cc(F)ccc1c1cncc(c1)CNC1CCCCC1
+CHEMBL4066520,5.045757491,Training,CC(C)(N)c1nc(-c2cccc(OC(F)(F)F)c2)c[nH]1
+NXL-101,4.628932138,Training,COc1ccc2c(c1)c([C@H](CC[C@@H]1CCN(C[C@@H]1C(=O)O)CCSc1cccs1)O)c(cn2)F
+KDR kinase inhibitor (3j),6.0,Training,N#Cc1cnc(s1)Nc1ncnc(c1)N1CCCC(CC1)N
+CHEMBL1834718,4.920818754,Training,NC(=O)n1nc(NCC(=O)NC2CN([C@H]3CC[C@@H](c4ccc5c(c4)OCO5)CC3)C2)c2cc(C(F)(F)F)ccc21
+NOP/ORL1 receptor antagonist (25),4.508638306,Training,FC1CCC(C1)NCc1nc(n(c1C)c1ccc(nc1)C)c1ncccc1Cl
+Levofloxacin (ofloxacin),3.366531544,Training,CN1CCN(CC1)c1c(F)cc2c3c1OC[C@@H](n3cc(c2=O)C(=O)O)C
+mTOR inhibitor (27),4.522878745,Training,O=C(Nc1ccc(cc1)c1nc(nc(n1)N1C2COCC1CC2)C1CCOCC1)Nc1ccc(cc1)C(=O)N1CCN(CC1)C(C)C
+CHEMBL2409180,4.721246399,Training,CC(=O)Nc1cc(Nc2cc(NC3CC3)n3ncc(C#N)c3n2)ncc1C
+Floroquinolone derivative 32,3.823908741,Training,N#CCC(C1CCN(C1)c1c(F)cc2c3c1OCC(n3cc(c2=O)C(=O)O)C)N
+CHEMBL3955505,6.279997898,Training,Cc1ncoc1-c1nnc(SCCCN2CC[C@@]3(C[C@H]3c3ccc(C(F)(F)F)cc3F)C2)n1C
+HIP-PHD inhibitor (6ee),5.091514981,Training,O=c1[nH]cnc(c1)N1C(=O)N(C(=O)C21CCN(CC2)Cc1ncccc1C)c1ccc(cc1)c1ccc(cc1)c1cc[nH]n1
+Antimalarial drug candidate 3,5.013228266,Training,COc1ccc(cn1)c1cc(cnc1N)c1ccc(cc1)S(=O)(=O)N(C)C
+Opiod receptor agonist (22),5.26760624,Training,CCOC(=O)Nc1cccc(c1)[C@@H](c1ccc(cc1)C(=O)N(CC)CC)N1CCN(CC1)Cc1ncsc1
+CHEMBL4087396,5.970616222,Training,CCOC(=O)C1=C(CN2CCS(=O)(=O)CC2)NC(c2nccs2)=NC1c1ccc(F)cc1Br
+CHEMBL3963243,5.480000159,Training,Cn1c(SCCCN2CC[C@]3(C[C@@H]3c3ccc(C(F)(F)F)cc3)C2)nnc1C1CCN(C(N)=O)CC1
+CHEMBL3093962,7.236572006,Training,CCCCCCCN1CCC(Cc2ccccc2)CC1
+Antipsychotic (13a),5.657182685,Training,CC(=O)NC1CCc2c1ccc(c2)CCN1CCN(CC1)c1nsc2c1cccc2
+Neuropeptide Y receptor antagonist (3i),5.0,Training,COc1ccc(cc1)[C@@H](C(F)F)N[C@@H]1CC[C@H](C(C1)(C)C)C(=O)N1CCC(CC1)(c1ccccc1)C(=O)N1CCCC1
+ORL1 antagonist (27),4.522878745,Training,FC1CCCC1NCc1nn(c(c1C)c1ccc(nc1)C)c1ncccc1Cl
+NK1 inhibitor (5j),6.148741651,Training,O=C(C(c1cc(cc(c1)C(F)(F)F)C(F)(F)F)C)N[C@@]1(CCC(CC1)N1CCC2(CC1)COCC2)c1ccccc1
+CHEMBL2171016,5.400000186,Training,Cc1c(Cl)ccc(OC2CCN(C3CCN(S(=O)(=O)NC(=O)c4ccccc4)CC3)CC2)c1Cl
+CHEMBL4209058,6.455931956,Training,Cl.FCCOc1ccc(CCN2CCC(CCc3ccccc3)CC2)cc1
+NBTI (62),5.769551079,Training,O=C1COc2c(N1)nc(cc2)CNC12CCC(CC1)(OC2)CCc1c(F)cnc2c1nc(N(C)C)c(c2)C(F)(F)F
+CHEMBL2023917,5.100000128,Training,O=C(Nc1ccc(-c2nnc(NCCCN3CCCCC3)o2)cc1)c1c(F)cccc1F
+Epoxide hydrolase inhibitor (2h),4.522878745,Training,O=C(N1CCC(CC1)c1onc(n1)c1ncccn1)NC1CC1c1ccccc1
+MCH-R1 antagonist (4a),5.0,Training,CCO/N=C(\c1ccc(c(c1)F)F)/c1ccc(cn1)CN1CC[C@]2(CC1)OCc1c2cn(C)c(=O)c1
+Clofilium analogue (20),5.106793247,Training,CCCCN(CC#CCc1ccccc1)CC
+Hsp90 inhibitor (15),4.612610174,Training,CC(=O)N1CCN2C(C1)CNc1cc(n3c(CCC2)c(C)c2c3CC(CC2=O)(C)C)ccc1C(=O)N
+Desipramine,5.857,Training,CNCCCN1c2ccccc2CCc2ccccc12
+Antimalarial (29),4.522878745,Training,Fc1ccc(cc1)c1nc2n(c1Nc1ccc(cc1)C)CCN(C2(C)C)C(=O)C(N)(C)C
+5-LO inhibitor (S-2l),4.886056648,Training,CCC(C(F)(F)F)(c1nnn(c1)Cc1ccc2c(c1)sc(c2c1ccc(cc1)F)C(=O)N)O
+CCR5 antagonist 6,6.886056648,Training,O=C(C1CCC1)NC(c1ccccc1)CCN1CCC(CC1)n1cnc(n1)Cc1ccccc1
+CHEMBL1834794,4.568636236,Training,Cn1nc(NCC(=O)NC2CN([C@H]3CC[C@@H](c4nccs4)CC3)C2)c2cc(C(F)(F)F)ccc21
+CHEMBL402450,1.69,Training,COC(=O)CCCN1CCC(CN2CCC(Oc3ccc(CO)c(Cl)c3)CC2)CC1
+CHEMBL3902262,4.677780705,Training,CC(C)Cc1cc(CNS(=O)(=O)c2ccccc2)nn1-c1ccccc1
+HDAC inhibitor (34),5.060480747,Training,O=C1NCC2(C1)CCN(CC2)c1ccc(cn1)C(=O)Nc1cc(ccc1N)c1cccs1
+CHEMBL2059323,5.721246399,Training,O=C1COc2ccccc2N1CCCN1CCC(n2c(=O)[nH]c3cc(F)ccc32)CC1
+Histamine H3 antagonist (17),4.0,Training,NS(=O)(=O)c1ccc(cc1)OCCCCN1CCCC1
+Neuronal nicotinic receptor ligand (16a),4.657577319,Training,CN1CC2CC1CN2c1ncc(cn1)c1ccccc1
+Antipsychotic (12m),7.455931956,Training,O=C(c1ccco1)NC1CCc2c1cc(CCN1CCN(CC1)c1nsc3c1cccc3)cc2
+H3-histamine antagonist (32),5.677780705,Training,CC1CCCN1CCc1ccc2c(c1)ccc(n2)c1cocc1
+CHEMBL4448494,5.0,Training,Cc1nc2c(F)cc(-c3nc(Nc4ccc5c(n4)CCN(CCN(C)C)C5)ncc3F)cc2n1C(C)C
+DPP4 inhibitor (3s),4.096910013,Training,NCc1c(C)nc2c(c1c1ccc(cc1Cl)Cl)CN(C2=O)CC(=O)N
+Antipsychotic (17a),6.086186148,Training,O=c1oc2cc(OCCCCN3CCC(CC3)c3noc4c3ccc(c4)F)ccc2c(c1)c1ccccc1
+MCH-R1 antagonist (29),6.0,Training,CCCCC(c1ccc(nc1)OC)NC(=O)CC1CCN(CC1)Cc1ccn(c1)c1ccc(cc1)C(F)(F)F
+5-HT antagonist (7d),6.124938737,Training,Fc1ccc(cc1)OC1CN(C1)c1c2CCNCCc2nc2n1ncc2
+CHEMBL3220878,5.89279003,Training,C[C@H](N)C(=O)N1CCN(c2cnc3cc(C(F)(F)F)cc(NCc4cccc([N+](=O)[O-])c4)c3c2)CC1
+p38 MAP kinase inhibiror 11,6.102372909,Training,Fc1ccc(cc1)c1n[nH]c(c1c1ccncc1)C1CCN(CC1)C(=O)C
+"CB1 receptor agonist (17a, enantiomer 1)",7.397940009,Training,OCC(=O)NC1CC(C)(C)N(c2c1cc(c1ccc(cc1)Cl)c(n2)c1ccc(cc1Cl)Cl)C
+FTase inhibitor (18),5.494850022,Training,N#Cc1ccc(cc1)Cn1cncc1CNC1CCN(C1=O)c1ccncc1
+NK1 inhibitor (5l),6.30980392,Training,CC(c1cc(cc(c1)C(F)(F)F)C(F)(F)F)C(=O)N[C@@]1(CCC(CC1)N1CCC2(CC1)CCOC2=O)c1ccccc1
+Histamine H3 agonist (6c),5.065501549,Training,Cc1nc2ccccc2c(=O)n1c1ccc(cc1)OCCCN1CCCCC1
+CHEMBL2177113,5.455931956,Training,NC1=NC(c2cccc(-c3cncnc3)c2)(c2ccnc(C3CC3)c2)c2cccc(F)c21
+nAChR agonist (20),5.397940009,Training,Clc1cc(ccc1c1nnc(o1)NCCCN1CCCCC1)NC(=O)c1ccccc1F
+MCHR1 antagonist 53,4.692503962,Training,Fc1ccc2c(c1)oc(cc2=O)C(=O)NC1CCN(CC1)Cc1ccc(cc1)C(=O)C
+Kv1.5 inhibitor (1f),4.301029996,Training,COc1ccc(cc1)CCn1ncc(n1)C(=O)c1ccc(c(c1)C)C
+H1-antihistamine 9o,6.110138279,Training,CN(CCN(C1CCN(CC1)c1nc2c(n1Cc1ccc(cc1)F)cccc2)C)C
+CHEMBL1760248,5.084072788,Training,COc1ccc([C@H]2CN(CCC3(O)CCOCC3)C[C@@H]2CC(=O)Nc2cccc(Cl)c2)cc1
+Nav 1.7 inhibitor (24),5.420216403,Training,CC(=O)Nc1cccc(c1)Nc1ncnc(n1)N1CCc2c(C1)cccc2
+Dopamine (D3) antagonist (35),6.397940009,Training,Fc1ccc(c(c1)F)c1nnc(n1C)CCCCN1CC2[C@@](C1)(C2)c1ccc(cc1)C(F)(F)F
+Histamine H3 agonist (rac-5e),5.15490196,Training,COc1cccc2c1OC(c1ccc(cc1)OCCCN1CCCC1)C(S2(=O)=O)C
+DPP-IV inhibitor (4h),5.37675071,Training,N#Cc1c(N2CCCC(C2)N)n(c2c1ncn(c2=O)Cc1ccnc2c1cccc2)CC=C(C)C
+CHEMBL4162255,5.167491087,Training,CCC[C@@H](CCO)Nc1nc(N)nc2ccccc12
+HDAC inhibitor (15d),4.508638306,Training,CC(N1CCN(CC1)Cc1cnc(c(c1)F)c1ccc(cc1)C(=O)Nc1ccccc1N)C
+NRI (11g),5.12090412,Training,CCSc1ccccc1C(=O)N(C1CNCC1)CC1CCC1
+CHEMBL1813057,4.886056648,Training,C[C@@H]1CCCN1CCCOc1ccc(-c2ccc(=O)n(C)n2)cc1
+Factor Xa inhibitor (26),5.0,Training,CCS(=O)(=O)N1CC(C(C1)C(=O)Nc1ccc(cn1)Cl)C(=O)Nc1ccc(cc1F)n1ccccc1=O
+CHEMBL2180835,5.336299075,Training,COc1ccc(-c2cc(NC(=O)CCCN3CCCCC3)[nH]n2)cc1
+CHEMBL551615,4.869666232,Training,CCN1CCc2cc(C3=CC4(CCNCC4)Oc4ccccc43)ccc2C1=O
+CHEMBL2164387,5.065501549,Training,O=C(NCc1ccc(C(F)(F)F)cc1)C1c2ccccc2C(=O)N1CCc1ccccn1
+CHEMBL2059315,4.337242168,Training,O=C1COc2ccccc2N1CCCN1CCC(n2c(=O)[nH]c3cnccc32)CC1
+CHEMBL3317856,6.230622674,Training,O=c1ccc2ncc(=O)n3c2n1C[C@H]3CN1CCC(NCc2cc3c(cn2)OCCC3)CC1
+NBTI (67),5.779891912,Training,N#Cc1ccc2c(n1)c(CCC13CCC(CC1)(CO3)NCc1ccc3c(n1)NC(=O)CO3)c(cn2)C#N
+Akt kinase inhibitor 36,5.585026652,Training,Clc1ccc(cc1)C(C1CC1)NC(=O)C1(N)CCCN(C1)c1ncnc2c1cc[nH]2
+mTOR kinase inhibitor (28),4.494850022,Training,CS(=O)(=O)Cc1cc(nc(n1)c1ccc2c(c1)cc[nH]2)N1CC2CCC(C1)O2
+Fluoxetine,6.155,Training,CNCC[C@@H](Oc1ccc(cc1)C(F)(F)F)c1ccccc1
+CHEMBL3892956,4.552841969,Training,Cc1ccc(CN2CC[C@@H](N3CC[C@@H](c4ccc(O)cc4)[C@H](F)C3)C2=O)cc1
+CHEMBL2158823,4.499999953,Training,O=C(O)c1cccc(N2CCC(CN3CCC(Oc4ccc(Cl)c(Cl)c4)CC3)CC2)c1
+CHEMBL3634821,5.223298816,Training,Fc1ccc2c(C3CCN(CCCOc4ccc(Cc5nc6ccccc6o5)cc4)CC3)noc2c1
+5-LO inhibitor (2f),5.420216403,Training,CCC(C(F)(F)F)(c1nnn(c1)Cc1ccc2c(c1)sc(c2c1ccccc1)C(O)C)O
+CHEMBL243709,5.700000504,Training,Cc1cc(-c2ccc3c(c2)CCN(CCCSc2nnc(-c4ccccc4)n2C)CC3)no1
+CCR2 antagonist (16),5.920818754,Training,CCC1COCCC1NC1CCC(C1)(C(C)C)C(=O)N1CCN(CC1)c1nccc(c1)C(F)(F)F
+AMPA modulator (14a),5.698970004,Training,N#Cc1ccc(cc1)c1ccc(cc1)[C@H]1CN(C[C@@H]1NS(=O)(=O)C(C)C)C
+MCHR1 antagonist 21,5.443697499,Training,Clc1ccc2c(c1)oc(cc2=O)C(=O)NC1CCN(CC1)Cc1ccc2c(c1)OCO2
+NK1 inhibitor (5a),5.721246399,Training,O=C(C(c1cc(cc(c1)C(F)(F)F)C(F)(F)F)C)N[C@@]1(CCC(CC1)N(C)C)c1ccccc1
+Nav1.7 inhibitor (10),7.301029996,Training,Clc1ccc(cc1)Oc1ccc(cc1)Nc1nccc(c1)N
+CHEMBL1235773,5.698970004,Training,COc1ccc2ncc(C#N)c(CCN3CCC(NCc4cc5c(cn4)OCS5)CC3)c2c1
+Raltegavir,4.301029996,Training,Fc1ccc(cc1)CNC(=O)c1nc(n(c(=O)c1O)C)C(NC(=O)c1nnc(o1)C)(C)C
+CHEMBL2180528,5.15490196,Training,CC(C)[C@@H](NC(=O)c1ccccc1)C(=O)N1CCC(c2ccc(Cl)cc2)CC1
+5-HT2C receptor agonists 18,4.522878745,Training,C[C@@H]1CNC[C@@H]2N1c1nc(COCC3CC3)ccc1C2
+Desethyl amodiaquine,5.022276395,Training,CCNCc1cc(ccc1O)Nc1ccnc2c1ccc(c2)Cl
+Antitubercular agent (58),5.259637311,Training,c1ccc(nc1)c1noc(n1)C1=CC2(c3c1cccc3)CCN(CC2)CC1CCCO1
+CHEMBL4175534,5.800000875,Training,COCCNCCC(=O)N[C@H]1c2ccccc2C[C@@H]1NC(=O)c1cc2ccccc2n1C
+Histamine H3 antagonist (52),4.0,Training,CCOC(=O)C1CCN(CC1)CCCCOc1ccc(cc1)S(=O)(=O)NC(=O)Nc1ccccc1
+Levobupivacaine,5.0,Training,CCCCN1CCCC[C@H]1C(=O)NC1=C(C)C=CC=C1C
+Amitriptyline,5.744,Training,CN(C)CC\C=C1\c2ccccc2CCc2ccccc12
+CHEMBL3983077,4.455931956,Training,CCc1[nH]ncc1Cn1cc(-c2ccc(Cl)c(OC(F)F)c2)cn1
+PDE4 inhibitor (15),4.468521083,Training,O=C(c1cn(c2cccc(c2)c2cccnc2)c2c(c1=O)cccn2)NC1CC1
+Histamine 5-HT6 antagonist 12aa,6.022276395,Training,COc1ccc(cc1NC1CCN(CC1)C)S(=O)(=O)n1ccc2c1cccc2
+CHEMBL3775036,6.799998135,Training,Cn1cc(-c2nnc(SCCCN3CC4CCN(c5ccc(C(F)(F)F)cc5)C4C3)n2C)cn1
+CHEMBL1829630,5.823908741,Training,N#Cc1cccc([C@]2(O)CC[C@@H](N3CC(NC(=O)CNC(=O)c4cccc(C(F)(F)F)c4)C3)CC2)c1
+Neuropeptide Y receptor antagonist (1b),5.468521083,Training,Fc1ccc(cc1)C1(CNC(=N1)c1cnccn1)c1ccc(cc1)F
+Pentobarbital,2.801342913,Training,CCCC(C1(CC)C(=O)NC(=O)NC1=O)C
+CHEMBL3972449,5.017728767,Training,Cc1cc(OC(F)F)cnc1C(=O)Nc1csc([C@]23CO[C@@H](C)C[C@H]2CSC(N)=N3)n1
+CHEMBL1098847,5.575118363,Training,CC(=O)N[C@H]1CC(C)(C)Oc2nc(-c3ccc(Cl)cc3Cl)c(-c3ccc(Cl)cc3)cc21
+Calcium channel blocker (25),5.899629455,Training,O=C(c1cc(Cl)cc(c1)Cl)NCC1CCN(CC1)CCOC(C)(C)C
+Prolyl hydrolase inhibitor (4g),4.698970004,Training,OC(=O)C1CN(CCC21NC(=O)N(C2=O)c1ccc(cc1)c1ccccc1)Cc1ncccc1C
+BACE1 inhibitor (44),5.557520231,Training,NC1=N[C@@]2(CO1)c1cc(ccc1Oc1c2cc(cc1F)c1ccccn1)c1cccnc1F
+Glucagon receptor antagonist (26),5.292429824,Training,OC(=O)CCNC(=O)c1ccc(cc1)Cn1nc(cc1c1ccc(cc1)OC(F)(F)F)c1cc(Cl)cc(c1)Cl
+Na(v) 1.7 inhibitor (46),4.22184875,Training,Cc1scc(n1)CN1CCC(CC1)Oc1ncnc2c1ccn2Cc1ccccc1
+CHEMBL518922,4.958607315,Training,CC1(c2ccccc2)CCN(C[C@@H]2CCc3cccnc3[C@@H](O)C2)CC1
+CHEMBL565007,6.0,Training,COc1ccc2c(c1)S(=O)(=O)C(C)C(c1ccc(OCCCN3CCCC3)cc1)O2
+CHEMBL1835069,5.100000128,Training,Cc1cccc(Nc2nc(N[C@@H]3CC(F)(F)CC[C@@H]3N)ncc2C(N)=O)c1
+NMDA antagonist 9,5.795880017,Training,O=C1COc2c(N1)ccc(c2)[C@@H]([C@H](N1CC[C@](CC1)(O)c1ccc(cc1)F)C)O
+Histamine H3 receptor antagonist 9aa,5.853871964,Training,Clc1ccc(cc1)Oc1ccc(cn1)C(=O)N1CCCN(CC1)C1CCC1
+P2Y14 antagonist (18r),6.698970004,Training,CCc1cccc(c1)NC(=O)N1CCc2c(C1)c(nc(n2)c1cnccc1C#N)c1ccccc1C
+CHEMBL2390995,5.623423043,Training,O=C(/C=C/c1ccc2c(c1)C(=O)CC1(CCN(Cc3ccc(F)cc3)CC1)O2)NO
+MCHR1 antagonist (60),7.537602002,Training,COc1ccc(cc1)C1CN(CC1CC(=O)N(c1cccc(c1)Cl)C)CCc1ccc(c(c1)OC)OC
+CHEMBL2069513,6.619788758,Training,CNC(=O)N1CCC(C2N[C@@H](c3nc(-c4ccccc4)c[nH]3)Cc3c2[nH]c2ccccc32)CC1
+Sertraline derivative 30,6.630784143,Training,COc1ccc(c(c1)Oc1ccc(c(c1)Cl)Cl)CN(C)C
+CHEMBL1289218,5.853871964,Training,CC(C)[C@@H](Nc1nc2cc[nH]c(=O)c2c2cnccc12)C(F)(F)F
+GPR119 agonist (50),4.522878745,Training,Clc1cnc(nc1)N1CCC(CC1)CCCC1CC1CCCOc1ccc(c(c1)F)C(=O)NC1CC1
+CHEMBL1627,6.610833916,Training,CNC(=O)C(CCN1CCC(O)(c2ccc(Cl)cc2)CC1)(c1ccccc1)c1ccccc1
+CHEMBL3416024,5.091514981,Training,NC(=O)c1ncc(N[C@@H]2CCCC[C@@H]2N)nc1Nc1cccc2cc[nH]c12
+MCH-R1 antagonist 5b,5.292429824,Training,CN(Cc1ccc2c(c1)CC[C@@H](C2)N(C(=O)c1ccc(nc1)c1ccc(cc1)Cl)C)C
+Histamine H3 antagonist (nag16d),5.958607315,Training,O=c1n(c2ccc(cc2)OCCCN2CCCC2)c(nc2c1cccc2)c1ccccc1
+CHEMBL3221125,6.970616222,Training,CN1CCN(c2cnc3cc(C(F)(F)F)cc(NCc4cccc5nonc45)c3c2)CC1
+CHEMBL206249,5.180456064,Training,CN(C(=O)N1CC(c2cc(F)ccc2F)=CC1c1cccc(O)c1)C1CCNCC1
+CHEMBL3936854,4.280668713,Training,Cn1cc(Cn2cc(-c3ccc(Cl)c(OC(F)F)c3)cn2)cn1
+Antihistamine 32,4.57024772,Training,CCc1cnc2c(c1)nc(nc2N1CCN(CC1)C)N
+Akt kinase inhibitor 55,4.477555766,Training,CC(=O)NCC(c1ccc(cc1)Cl)NC(=O)C1(N)CCCN(C1)c1ncnc2c1cc[nH]2
+CHEMBL3823522,5.0,Training,COc1nn(C2CCN(C(C)=O)CC2)cc1Nc1ncc(Cl)c(-c2cnn3ccccc23)n1
+PKCtheta (6b),4.522878745,Training,N#Cc1cncc(c1Nc1ccc2c(c1C)cc[nH]2)c1cc2c(o1)ccc(c2)CN1CCN(CC1)C
+Bacterial topoisomerase inhibitor (9b),3.477555766,Training,O=C1COc2c(N1)nc(nc2)CNC1CCC(CC1)[C@H](Cn1c(=O)cc(c2c1cc(F)cc2)C)N
+CHEMBL2440410,5.331614083,Training,COC(=O)C(Cc1c[nH]c2ccccc12)NS(=O)(=O)c1ccc(Br)cc1
+HIP-PHD inhibitor (6v),5.045757491,Training,O=C1N(c2ccc(cc2)n2cccn2)C(=O)C2(N1c1nc[nH]c(=O)c1)CCN(CC2)Cc1ncccc1C
+Kinase inhibitor (8c),4.0,Training,CCOc1nc(cc(c1C#N)N)C(=O)NCc1ccc(cc1)S(=O)(=O)C
+Histamine 5-HT6 antagonist 18c,5.0,Training,COc1ccc(cc1NC1CCN(CC1)C)S(=O)(=O)n1cc(c2c1ncc(c2)Cl)C
+AMPA modulator (34),4.899629455,Training,Fc1ccc(cn1)c1ccc(cc1)C1COCC1NS(=O)(=O)C(C)C
+Kv1.5 inhibitor (13a),4.045757491,Training,Fc1ccc(cc1)[C@@H]1CCCN1C(=O)C1=C(C)Nc2n([C@H]1c1ccc(c(c1)Cl)Cl)nc(c2)C
+Litoxetine derivative (33),4.995678626,Training,Fc1ccc2c(c1)ccc(c2C)CCN1CCNCC1
+CHEMBL1834648,5.13076828,Training,C=CCO[C@H]1CC[C@@H](N2CC(NC(=O)CNc3n[nH]c4ccc(C(F)(F)F)cc34)C2)CC1
+NRI (11x),4.732828272,Training,CC(c1ccccc1C(=O)N(C1CCNC1)C1CCCC1)C
+CHEMBL2164361,5.366531544,Training,CC(C)(Cc1ccccn1)N1C(=O)c2ccccc2C1C(=O)NCc1ccc(OC(F)(F)F)cc1
+CCR2 antagonist 16j,4.356547324,Training,O=C(NC1CN(C1)C1CC[C@](CC1)(O)c1cncs1)CNc1nn(c2c1cc(cc2)C(F)(F)F)C
+CHEMBL2023922,4.600000075,Training,CCc1cc(-c2nnc(NCCCN3CCCCC3)o2)ccc1NC(=O)c1ccccc1F
+SARM (22),5.332547047,Training,O=C1C=CC2(C(N1C)CCC1C2CCC2(C1CC(=Cc1cnc(nc1)C1CC1)C2O)C)C
+CHEMBL466448,5.356547324,Training,CCN1CCN(c2cc3[nH]c(S[C@]4(C)CC[C@@H](c5nnn(C)n5)CC4)nc3cc2Cl)CC1
+Prenylamine,6.229,Training,CC(CC1=CC=CC=C1)NCCC(C1=CC=CC=C1)C1=CC=CC=C1
+Floroquinolone derivative 26,4.0,Training,N#CCCNC(C1CCN(C1)c1ccc2c(c1OC)n(cc(c2=O)C(=O)O)C1CC1)C
+Fluvoxamine,5.42,Training,COCCCC\C(c1ccc(cc1)C(F)(F)F)=N/OCCN
+CHEMBL3805898,7.602059991,Training,O=[N+]([O-])c1ccc(NCCCCN2CCC(Nc3nc4ccccc4n3Cc3ccc(F)cc3)CC2)c2nonc12
+CHEMBL3593779,4.542118103,Training,C[C@H]1CN(c2ccc(C#N)cn2)CC[C@H]1Nc1c(C(N)=O)cnc2[nH]ccc12
+Kinesin spindle protein inhibitor 34,4.602059991,Training,NC(C(=O)O)CSC(c1ccc(c(c1)C)C)(c1ccccc1)c1ccccc1
+CHEMBL1094521,6.920818754,Training,C[C@H](O)C(=O)NC1CC(C)(C)Oc2nc(-c3ccc(Cl)cc3Cl)c(-c3ccc(Cl)cc3)cc21
+mTOR inhibitor 3,4.886056648,Training,OCCNCc1cccc(c1)c1ccc2c(n1)nc(nc2N1CCOCC1)N1C[C@H](C)O[C@H](C1)C
+Dompe set (5),5.0,Training,CC(Cc1ccc(cc1)C(C(=O)NS(=O)(=O)C)C)C
+CHEMBL3946995,5.675717545,Training,O=C(N[C@H]1CC[C@H](CCN2CCN(c3nsc4ccccc34)CC2)CC1)c1ccco1
+PDE5 inhibitor 13,5.747146969,Training,CCCOCCn1c2cc(ncc2nc(c1=O)N1CCN(CC1)CCO)c1ccc(nc1)OC
+Smoothened antagonist (22),4.619788758,Training,CCNC1(CCCC1)CNC(=O)N1CCC(CC1)c1onc(n1)c1ccc2c(n1)cccc2
+Histamine H3 antagonist (19l),4.200659451,Training,O=C1CN(CCN1c1ccc(cc1)OCCCN1CCCCC1)C(=O)c1cnn2c1nccc2
+Histone deacylase inhibitor (11f),5.175223538,Training,CCCN(Cc1ccc(cc1)C=CC(=O)NO)CCc1c[nH]c2c1cccc2
