@@ -1,8 +1,3 @@
-# -*- coding:utf-8 -*-
-"""
-作者：毕宸浩
-日期：2024年04月23日
-"""
 import torch.nn as nn
 from torch_geometric.nn.conv import GraphConv,GATConv
 import torch
