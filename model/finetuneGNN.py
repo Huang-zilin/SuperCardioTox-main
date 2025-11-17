@@ -1,8 +1,3 @@
-# -*- coding:utf-8 -*-
-"""
-作者：毕宸浩
-日期：2024年04月24日
-"""
 import torch.nn as nn
 from torch_geometric.nn import GraphConv,GCNConv,GatedGraphConv,TAGConv,ARMAConv,SGConv,ResGatedGraphConv,LEConv,FAConv,SAGEConv,GATConv,GATv2Conv,TransformerConv,AGNNConv,MFConv,FeaStConv
 from torch_geometric.nn import ClusterGCNConv,GENConv,SuperGATConv,EGConv,GeneralConv
